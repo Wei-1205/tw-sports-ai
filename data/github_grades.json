@@ -1,6 +1,6 @@
 {
   "space-3105": {
-    "attempts": 1,
+    "attempts": 2,
     "date": "2027-01-01",
     "sport": "網球",
     "away_team": "尤莉亞.普汀塞娃",
@@ -9,7 +9,7 @@
     "confidence": 49,
     "pick": "尤莉亞.普汀塞娃客勝",
     "predicted_score": "1:2",
-    "checked_at": "2027-01-01T13:28:01.556614+08:00",
+    "checked_at": "2027-01-01T13:33:44.667654+08:00",
     "graded": {
       "direction": null,
       "total": null,

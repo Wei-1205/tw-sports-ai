@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-01T13:28:01.556614+08:00",
+  "generated_at": "2027-01-01T13:33:44.667654+08:00",
   "verification": {
     "status": "verified",
     "note": "",
-    "checked_at": "2027-01-01T13:28:01.556614+08:00",
+    "checked_at": "2027-01-01T13:33:44.667654+08:00",
     "verified_count": 29,
     "rejected_count": 0,
     "rejected": [],
@@ -21,7 +21,7 @@
     "batch_label": "中午12點批次（中午12點–隔天凌晨12點前）",
     "window": "12:00-23:59（含上午已開賽待對答案 1 場）",
     "fetched_at": "2027-01-01T12:54:00+08:00",
-    "exported_at": "2027-01-01T13:17:00+08:00",
+    "exported_at": "2027-01-01T13:33:09.594917+08:00",
     "scope_note": "與運彩分析空間比賽列表一致：今天共 29 場（中午批次未開賽 28 場＋上午已開賽待對答案 1 場）；已核查完成 13 場與查不到/不確定 4 場（皆 2026-12-31）另列於 graded_recent / uncertain，不計入 expected_count。",
     "source": "台灣運彩 sportslottery.com.tw"
   },
@@ -185,7 +185,7 @@
   "graded_recent": [],
   "uncertain": [
     {
-      "attempts": 1,
+      "attempts": 2,
       "date": "2027-01-01",
       "sport": "網球",
       "away_team": "尤莉亞.普汀塞娃",
@@ -194,7 +194,7 @@
       "confidence": 49,
       "pick": "尤莉亞.普汀塞娃客勝",
       "predicted_score": "1:2",
-      "checked_at": "2027-01-01T13:28:01.556614+08:00",
+      "checked_at": "2027-01-01T13:33:44.667654+08:00",
       "graded": {
         "direction": null,
         "total": null,
@@ -206,11 +206,11 @@
     }
   ],
   "data_coverage": {
-    "both": 2,
+    "both": 10,
     "one": 0,
-    "none": 27,
+    "none": 19,
     "sources_used": {
-      "TheSportsDB": 2
+      "TheSportsDB": 10
     },
     "note": "both=兩隊都查到免費 API 戰績，one=一隊，none=查不到（資料不足、信心壓低）"
   },
@@ -924,7 +924,7 @@
         "pick": "川崎雷霆勇者主勝",
         "side": "home",
         "odds": 1.33,
-        "confidence": 56,
+        "confidence": 68,
         "period_scores": [
           {
             "label": "第1節",
@@ -947,9 +947,9 @@
             "home": 23
           }
         ],
-        "trend": "預期得分 76.3:92.0（總分約 168.3），獨贏看川崎雷霆勇者主勝（63.9%），大小分大分（門檻 168），讓分/受讓看川崎雷霆勇者讓分。",
-        "reasoning": "GitHub 獨立運算：免費 API 查過 ESPN 公開 API、TheSportsDB，查不到可配對的公開戰績數字（秋田北部喜悅（Akita Northern Happinets）在查過的來源找不到可配對戰績；川崎雷霆勇者（Kawasaki Brave Thunders）在查過的來源找不到可配對戰績），資料不足、信心壓低，不編造戰績。三方機率 客 36.1%／主 63.9%，預期得分 客 76.3／主 92.0，預計比分 76:92；大小分依預期總分 168.3 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
-        "prob": 0.6386,
+        "trend": "預期得分 76.6:90.7（總分約 167.3），獨贏看川崎雷霆勇者主勝（63.9%），大小分小分（門檻 168），讓分/受讓看川崎雷霆勇者讓分。",
+        "reasoning": "GitHub 獨立運算：免費 API 戰績：Akita Northern Happinets 近1場 0勝0和1敗、場均得 69.0、失 79.0、主場 0勝0和1敗（TheSportsDB）；Kawasaki Brave Thunders 近1場 0勝0和1敗、場均得 80.0、失 90.0、主場 0勝0和1敗（TheSportsDB）。三方機率 客 36.1%／主 63.9%，預期得分 客 76.6／主 90.7，預計比分 77:91；大小分依預期總分 167.3 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
+        "prob": 0.6387,
         "prob_away": 36.1,
         "prob_draw": null,
         "prob_home": 63.9,
@@ -959,31 +959,54 @@
           "note": "盤口線查不到，依預測分差方向估計，非官方線"
         },
         "total": {
-          "pick": "大分",
+          "pick": "小分",
           "threshold": 168,
-          "expected_total": 168.3,
-          "prob": 0.5008,
+          "expected_total": 167.3,
+          "prob": 0.5019,
           "note": "門檻為模型基準，非運彩官方盤口線"
         },
-        "predicted_score": "76:92",
-        "expected_score": "76.3:92.0",
+        "predicted_score": "77:91",
+        "expected_score": "76.6:90.7",
         "corners": null,
-        "basis": "資料基礎：台灣運彩賠率去水機率＋球類基準；免費 API 查過 ESPN 公開 API、TheSportsDB 無可配對戰績，資料不足。",
+        "basis": "資料基礎：台灣運彩賠率去水機率＋TheSportsDB 真實戰績（查過：ESPN 公開 API、TheSportsDB）。",
         "data_sources": {
-          "status": "none",
+          "status": "both",
           "checked_sources": [
             "ESPN 公開 API",
             "TheSportsDB"
           ],
-          "sources_used": [],
+          "sources_used": [
+            "TheSportsDB"
+          ],
           "away_en": "Akita Northern Happinets",
           "home_en": "Kawasaki Brave Thunders",
-          "away": null,
-          "home": null,
-          "notes": [
-            "秋田北部喜悅（Akita Northern Happinets）在查過的來源找不到可配對戰績",
-            "川崎雷霆勇者（Kawasaki Brave Thunders）在查過的來源找不到可配對戰績"
-          ]
+          "away": {
+            "team_en": "Akita Northern Happinets",
+            "league": "Japanese B1 League",
+            "source": "TheSportsDB",
+            "games": 1,
+            "wins": 0,
+            "draws": 0,
+            "losses": 1,
+            "avg_for": 69.0,
+            "avg_against": 79.0,
+            "streak": "",
+            "summary": "Akita Northern Happinets 近1場 0勝0和1敗、場均得 69.0、失 79.0、主場 0勝0和1敗（TheSportsDB）"
+          },
+          "home": {
+            "team_en": "Kawasaki Brave Thunders",
+            "league": "Japanese B1 League",
+            "source": "TheSportsDB",
+            "games": 1,
+            "wins": 0,
+            "draws": 0,
+            "losses": 1,
+            "avg_for": 80.0,
+            "avg_against": 90.0,
+            "streak": "",
+            "summary": "Kawasaki Brave Thunders 近1場 0勝0和1敗、場均得 80.0、失 90.0、主場 0勝0和1敗（TheSportsDB）"
+          },
+          "notes": []
         }
       },
       "cross_analysis": {
@@ -1113,7 +1136,7 @@
         "pick": "大埔主勝",
         "side": "home",
         "odds": 1.17,
-        "confidence": 64,
+        "confidence": 73,
         "period_scores": [
           {
             "label": "上半場",
@@ -1126,12 +1149,12 @@
             "home": 1
           }
         ],
-        "trend": "預期得分 0.9:1.5（總分約 2.4），獨贏看大埔主勝（72.1%），大小分小分（門檻 2.8），讓分/受讓看大埔讓分。",
-        "reasoning": "GitHub 獨立運算：免費 API 查過 ESPN 公開 API、OpenLigaDB、TheSportsDB，查不到可配對的公開戰績數字（南華（South China）在查過的來源找不到可配對戰績；大埔（Tai Po）在查過的來源找不到可配對戰績），資料不足、信心壓低，不編造戰績。三方機率 客 11.4%／和 16.5%／主 72.1%，和局機率 16.5%，已逐場評估，未高於選邊故不選和局。預期得分 客 0.9／主 1.5，預計比分 1:2；大小分依預期總分 2.4 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
-        "prob": 0.7207,
-        "prob_away": 11.4,
+        "trend": "預期得分 1.1:1.4（總分約 2.5），獨贏看大埔主勝（68.9%），大小分小分（門檻 2.8），讓分/受讓看大埔讓分。",
+        "reasoning": "GitHub 獨立運算：免費 API 戰績：South China 近1場 1勝0和0敗、場均得 2.0、失 0.0、主場 1勝0和0敗（TheSportsDB）；Tai Po 近1場 0勝1和0敗、場均得 2.0、失 2.0、主場 0勝1和0敗（TheSportsDB）。戰績強度差使客勝機率調整 +3.1 個百分點（賠率去水客 11.4%／主 72.1%）。三方機率 客 14.5%／和 16.5%／主 68.9%，和局機率 16.5%，已逐場評估，未高於選邊故不選和局。預期得分 客 1.1／主 1.4，預計比分 1:2；大小分依預期總分 2.5 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
+        "prob": 0.6895,
+        "prob_away": 14.5,
         "prob_draw": 16.5,
-        "prob_home": 72.1,
+        "prob_home": 68.9,
         "spread": {
           "pick": "大埔讓分",
           "line": null,
@@ -1140,35 +1163,58 @@
         "total": {
           "pick": "小分",
           "threshold": 2.8,
-          "expected_total": 2.4,
-          "prob": 0.5655,
+          "expected_total": 2.5,
+          "prob": 0.5543,
           "note": "門檻為模型基準，非運彩官方盤口線"
         },
         "predicted_score": "1:2",
-        "expected_score": "0.9:1.5",
+        "expected_score": "1.1:1.4",
         "corners": {
           "pick": "大角球",
           "estimated_total": 10.1,
           "line": null,
           "note": "模型估算，非運彩官方角球盤口"
         },
-        "basis": "資料基礎：台灣運彩賠率去水機率＋球類基準；免費 API 查過 ESPN 公開 API、OpenLigaDB、TheSportsDB 無可配對戰績，資料不足。",
+        "basis": "資料基礎：台灣運彩賠率去水機率＋TheSportsDB 真實戰績（查過：ESPN 公開 API、OpenLigaDB、TheSportsDB）。",
         "data_sources": {
-          "status": "none",
+          "status": "both",
           "checked_sources": [
             "ESPN 公開 API",
             "OpenLigaDB",
             "TheSportsDB"
           ],
-          "sources_used": [],
+          "sources_used": [
+            "TheSportsDB"
+          ],
           "away_en": "South China",
           "home_en": "Tai Po",
-          "away": null,
-          "home": null,
-          "notes": [
-            "南華（South China）在查過的來源找不到可配對戰績",
-            "大埔（Tai Po）在查過的來源找不到可配對戰績"
-          ]
+          "away": {
+            "team_en": "South China",
+            "league": "Hong Kong First Division",
+            "source": "TheSportsDB",
+            "games": 1,
+            "wins": 1,
+            "draws": 0,
+            "losses": 0,
+            "avg_for": 2.0,
+            "avg_against": 0.0,
+            "streak": "",
+            "summary": "South China 近1場 1勝0和0敗、場均得 2.0、失 0.0、主場 1勝0和0敗（TheSportsDB）"
+          },
+          "home": {
+            "team_en": "Tai Po",
+            "league": "Hong-Kong Premier League",
+            "source": "TheSportsDB",
+            "games": 1,
+            "wins": 0,
+            "draws": 1,
+            "losses": 0,
+            "avg_for": 2.0,
+            "avg_against": 2.0,
+            "streak": "",
+            "summary": "Tai Po 近1場 0勝1和0敗、場均得 2.0、失 2.0、主場 0勝1和0敗（TheSportsDB）"
+          },
+          "notes": []
         }
       },
       "cross_analysis": {
@@ -1176,7 +1222,7 @@
         "agree": true,
         "space_side": "home",
         "github_side": "home",
-        "prob_diff_pp": 13.1,
+        "prob_diff_pp": 10.0,
         "note": "兩邊同方向，列共識場次（信心加權呈現，實際效果靠對答案統計驗證，不保證提高勝率）。"
       },
       "source": {
@@ -3525,7 +3571,7 @@
         "pick": "首爾SK騎士客勝",
         "side": "away",
         "odds": 1.66,
-        "confidence": 43,
+        "confidence": 55,
         "period_scores": [
           {
             "label": "第1節",
@@ -3548,9 +3594,9 @@
             "home": 21
           }
         ],
-        "trend": "預期得分 82.6:85.4（總分約 168.0），獨贏看首爾SK騎士客勝（51.5%），大小分小分（門檻 168），讓分/受讓看蔚山現代太陽神受讓。",
-        "reasoning": "GitHub 獨立運算：免費 API 查過 ESPN 公開 API、TheSportsDB，查不到可配對的公開戰績數字（首爾SK騎士（Seoul SK Knights）在查過的來源找不到可配對戰績；蔚山現代太陽神（Ulsan Hyundai Mobis Phoebus）在查過的來源找不到可配對戰績），資料不足、信心壓低，不編造戰績。三方機率 客 51.5%／主 48.5%，預期得分 客 82.6／主 85.4，預計比分 83:85；大小分依預期總分 168.0 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
-        "prob": 0.5146,
+        "trend": "預期得分 82.7:85.2（總分約 167.9），獨贏看首爾SK騎士客勝（51.5%），大小分小分（門檻 168），讓分/受讓看蔚山現代太陽神受讓。",
+        "reasoning": "GitHub 獨立運算：免費 API 戰績：Seoul SK Knights 近1場 0勝0和1敗、場均得 79.0、失 86.0、主場 0勝0和1敗（TheSportsDB）；Ulsan Hyundai Mobis Phoebus 近1場 0勝0和1敗、場均得 81.0、失 89.0、主場 0勝0和1敗（TheSportsDB）。三方機率 客 51.5%／主 48.5%，預期得分 客 82.7／主 85.2，預計比分 83:85；大小分依預期總分 167.9 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
+        "prob": 0.5147,
         "prob_away": 51.5,
         "prob_draw": null,
         "prob_home": 48.5,
@@ -3562,29 +3608,52 @@
         "total": {
           "pick": "小分",
           "threshold": 168,
-          "expected_total": 168.0,
-          "prob": 0.5001,
+          "expected_total": 167.9,
+          "prob": 0.5002,
           "note": "門檻為模型基準，非運彩官方盤口線"
         },
         "predicted_score": "83:85",
-        "expected_score": "82.6:85.4",
+        "expected_score": "82.7:85.2",
         "corners": null,
-        "basis": "資料基礎：台灣運彩賠率去水機率＋球類基準；免費 API 查過 ESPN 公開 API、TheSportsDB 無可配對戰績，資料不足。",
+        "basis": "資料基礎：台灣運彩賠率去水機率＋TheSportsDB 真實戰績（查過：ESPN 公開 API、TheSportsDB）。",
         "data_sources": {
-          "status": "none",
+          "status": "both",
           "checked_sources": [
             "ESPN 公開 API",
             "TheSportsDB"
           ],
-          "sources_used": [],
+          "sources_used": [
+            "TheSportsDB"
+          ],
           "away_en": "Seoul SK Knights",
           "home_en": "Ulsan Hyundai Mobis Phoebus",
-          "away": null,
-          "home": null,
-          "notes": [
-            "首爾SK騎士（Seoul SK Knights）在查過的來源找不到可配對戰績",
-            "蔚山現代太陽神（Ulsan Hyundai Mobis Phoebus）在查過的來源找不到可配對戰績"
-          ]
+          "away": {
+            "team_en": "Seoul SK Knights",
+            "league": "Korean Basketball League",
+            "source": "TheSportsDB",
+            "games": 1,
+            "wins": 0,
+            "draws": 0,
+            "losses": 1,
+            "avg_for": 79.0,
+            "avg_against": 86.0,
+            "streak": "",
+            "summary": "Seoul SK Knights 近1場 0勝0和1敗、場均得 79.0、失 86.0、主場 0勝0和1敗（TheSportsDB）"
+          },
+          "home": {
+            "team_en": "Ulsan Hyundai Mobis Phoebus",
+            "league": "Korean Basketball League",
+            "source": "TheSportsDB",
+            "games": 1,
+            "wins": 0,
+            "draws": 0,
+            "losses": 1,
+            "avg_for": 81.0,
+            "avg_against": 89.0,
+            "streak": "",
+            "summary": "Ulsan Hyundai Mobis Phoebus 近1場 0勝0和1敗、場均得 81.0、失 89.0、主場 0勝0和1敗（TheSportsDB）"
+          },
+          "notes": []
         }
       },
       "cross_analysis": {
@@ -3887,7 +3956,7 @@
         "pick": "澳科精英主勝",
         "side": "home",
         "odds": 1.65,
-        "confidence": 44,
+        "confidence": 60,
         "period_scores": [
           {
             "label": "上半場",
@@ -3900,12 +3969,12 @@
             "home": 1
           }
         ],
-        "trend": "預期得分 1.1:1.3（總分約 2.5），獨贏看澳科精英主勝（52.3%），大小分小分（門檻 2.8），讓分/受讓看澳門賓菲加受讓。",
-        "reasoning": "GitHub 獨立運算：免費 API 查過 ESPN 公開 API、OpenLigaDB、TheSportsDB，查不到可配對的公開戰績數字（澳門賓菲加（Benfica Macau）在查過的來源找不到可配對戰績；澳科精英（CPK）在查過的來源找不到可配對戰績），資料不足、信心壓低，不編造戰績。三方機率 客 24.0%／和 23.7%／主 52.3%，和局機率 23.7%，已逐場評估，未高於選邊故不選和局。預期得分 客 1.1／主 1.3，預計比分 1:2；大小分依預期總分 2.5 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
-        "prob": 0.5235,
-        "prob_away": 24.0,
+        "trend": "預期得分 1.2:1.5（總分約 2.7），獨贏看澳科精英主勝（56.5%），大小分小分（門檻 2.8），讓分/受讓看澳門賓菲加受讓。",
+        "reasoning": "GitHub 獨立運算：免費 API 戰績：Benfica de Macau 近1場 0勝0和1敗、場均得 4.0、失 5.0、主場 0勝0和1敗（TheSportsDB）；Must IPO 近1場 1勝0和0敗、場均得 1.0、失 0.0、主場 1勝0和0敗（TheSportsDB）。戰績強度差使客勝機率調整 -4.1 個百分點（賠率去水客 24.0%／主 52.3%）。三方機率 客 19.9%／和 23.7%／主 56.5%，和局機率 23.7%，已逐場評估，未高於選邊故不選和局。預期得分 客 1.2／主 1.5，預計比分 1:2；大小分依預期總分 2.7 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
+        "prob": 0.5647,
+        "prob_away": 19.9,
         "prob_draw": 23.7,
-        "prob_home": 52.3,
+        "prob_home": 56.5,
         "spread": {
           "pick": "澳門賓菲加受讓",
           "line": null,
@@ -3914,35 +3983,58 @@
         "total": {
           "pick": "小分",
           "threshold": 2.8,
-          "expected_total": 2.5,
-          "prob": 0.5591,
+          "expected_total": 2.7,
+          "prob": 0.5154,
           "note": "門檻為模型基準，非運彩官方盤口線"
         },
         "predicted_score": "1:2",
-        "expected_score": "1.1:1.3",
+        "expected_score": "1.2:1.5",
         "corners": {
           "pick": "大角球",
-          "estimated_total": 10.1,
+          "estimated_total": 10.3,
           "line": null,
           "note": "模型估算，非運彩官方角球盤口"
         },
-        "basis": "資料基礎：台灣運彩賠率去水機率＋球類基準；免費 API 查過 ESPN 公開 API、OpenLigaDB、TheSportsDB 無可配對戰績，資料不足。",
+        "basis": "資料基礎：台灣運彩賠率去水機率＋TheSportsDB 真實戰績（查過：ESPN 公開 API、OpenLigaDB、TheSportsDB）。",
         "data_sources": {
-          "status": "none",
+          "status": "both",
           "checked_sources": [
             "ESPN 公開 API",
             "OpenLigaDB",
             "TheSportsDB"
           ],
-          "sources_used": [],
+          "sources_used": [
+            "TheSportsDB"
+          ],
           "away_en": "Benfica Macau",
           "home_en": "CPK",
-          "away": null,
-          "home": null,
-          "notes": [
-            "澳門賓菲加（Benfica Macau）在查過的來源找不到可配對戰績",
-            "澳科精英（CPK）在查過的來源找不到可配對戰績"
-          ]
+          "away": {
+            "team_en": "Benfica de Macau",
+            "league": "Macau Liga de Elite",
+            "source": "TheSportsDB",
+            "games": 1,
+            "wins": 0,
+            "draws": 0,
+            "losses": 1,
+            "avg_for": 4.0,
+            "avg_against": 5.0,
+            "streak": "",
+            "summary": "Benfica de Macau 近1場 0勝0和1敗、場均得 4.0、失 5.0、主場 0勝0和1敗（TheSportsDB）"
+          },
+          "home": {
+            "team_en": "Must IPO",
+            "league": "Macau Liga de Elite",
+            "source": "TheSportsDB",
+            "games": 1,
+            "wins": 1,
+            "draws": 0,
+            "losses": 0,
+            "avg_for": 1.0,
+            "avg_against": 0.0,
+            "streak": "",
+            "summary": "Must IPO 近1場 1勝0和0敗、場均得 1.0、失 0.0、主場 1勝0和0敗（TheSportsDB）"
+          },
+          "notes": []
         }
       },
       "cross_analysis": {
@@ -3950,7 +4042,7 @@
         "agree": false,
         "space_side": "away",
         "github_side": "home",
-        "prob_diff_pp": 16.3,
+        "prob_diff_pp": 20.5,
         "note": "兩邊方向不同，標出分歧，理由見兩邊各自說明。"
       },
       "source": {
@@ -4074,66 +4166,89 @@
         "pick": "東京電擊主勝",
         "side": "home",
         "odds": 1.45,
-        "confidence": 51,
+        "confidence": 66,
         "period_scores": [
           {
             "label": "第1節",
-            "away": 20,
-            "home": 22
+            "away": 19,
+            "home": 23
           },
           {
             "label": "第2節",
-            "away": 20,
-            "home": 22
+            "away": 19,
+            "home": 23
           },
           {
             "label": "第3節",
-            "away": 20,
-            "home": 22
+            "away": 19,
+            "home": 23
           },
           {
             "label": "第4節",
-            "away": 20,
-            "home": 22
+            "away": 19,
+            "home": 23
           }
         ],
-        "trend": "預期得分 78.4:89.8（總分約 168.2），獨贏看東京電擊主勝（58.8%），大小分大分（門檻 168），讓分/受讓看群馬雷鶴受讓。",
-        "reasoning": "GitHub 獨立運算：免費 API 查過 ESPN 公開 API、TheSportsDB，查不到可配對的公開戰績數字（群馬雷鶴（Gunma Crane Thunders）在查過的來源找不到可配對戰績；東京電擊（Alvark Tokyo）在查過的來源找不到可配對戰績），資料不足、信心壓低，不編造戰績。三方機率 客 41.2%／主 58.8%，預期得分 客 78.4／主 89.8，預計比分 78:90；大小分依預期總分 168.2 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
-        "prob": 0.5881,
-        "prob_away": 41.2,
+        "trend": "預期得分 77.0:91.4（總分約 168.4），獨贏看東京電擊主勝（62.2%），大小分大分（門檻 168），讓分/受讓看東京電擊讓分。",
+        "reasoning": "GitHub 獨立運算：免費 API 戰績：Gunma Crane Thunders 近1場 0勝0和1敗、場均得 81.0、失 91.0、主場 0勝0和1敗（TheSportsDB）；Alvark Tokyo 近1場 1勝0和0敗、場均得 94.0、失 74.0、主場 1勝0和0敗（TheSportsDB）。戰績強度差使客勝機率調整 -3.4 個百分點（賠率去水客 41.2%／主 58.8%）。三方機率 客 37.8%／主 62.2%，預期得分 客 77.0／主 91.4，預計比分 77:91；大小分依預期總分 168.4 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
+        "prob": 0.6221,
+        "prob_away": 37.8,
         "prob_draw": null,
-        "prob_home": 58.8,
+        "prob_home": 62.2,
         "spread": {
-          "pick": "群馬雷鶴受讓",
+          "pick": "東京電擊讓分",
           "line": null,
           "note": "盤口線查不到，依預測分差方向估計，非官方線"
         },
         "total": {
           "pick": "大分",
           "threshold": 168,
-          "expected_total": 168.2,
-          "prob": 0.5005,
+          "expected_total": 168.4,
+          "prob": 0.5012,
           "note": "門檻為模型基準，非運彩官方盤口線"
         },
-        "predicted_score": "78:90",
-        "expected_score": "78.4:89.8",
+        "predicted_score": "77:91",
+        "expected_score": "77.0:91.4",
         "corners": null,
-        "basis": "資料基礎：台灣運彩賠率去水機率＋球類基準；免費 API 查過 ESPN 公開 API、TheSportsDB 無可配對戰績，資料不足。",
+        "basis": "資料基礎：台灣運彩賠率去水機率＋TheSportsDB 真實戰績（查過：ESPN 公開 API、TheSportsDB）。",
         "data_sources": {
-          "status": "none",
+          "status": "both",
           "checked_sources": [
             "ESPN 公開 API",
             "TheSportsDB"
           ],
-          "sources_used": [],
+          "sources_used": [
+            "TheSportsDB"
+          ],
           "away_en": "Gunma Crane Thunders",
           "home_en": "Alvark Tokyo",
-          "away": null,
-          "home": null,
-          "notes": [
-            "群馬雷鶴（Gunma Crane Thunders）在查過的來源找不到可配對戰績",
-            "東京電擊（Alvark Tokyo）在查過的來源找不到可配對戰績"
-          ]
+          "away": {
+            "team_en": "Gunma Crane Thunders",
+            "league": "Japanese B1 League",
+            "source": "TheSportsDB",
+            "games": 1,
+            "wins": 0,
+            "draws": 0,
+            "losses": 1,
+            "avg_for": 81.0,
+            "avg_against": 91.0,
+            "streak": "",
+            "summary": "Gunma Crane Thunders 近1場 0勝0和1敗、場均得 81.0、失 91.0、主場 0勝0和1敗（TheSportsDB）"
+          },
+          "home": {
+            "team_en": "Alvark Tokyo",
+            "league": "Japanese B1 League",
+            "source": "TheSportsDB",
+            "games": 1,
+            "wins": 1,
+            "draws": 0,
+            "losses": 0,
+            "avg_for": 94.0,
+            "avg_against": 74.0,
+            "streak": "",
+            "summary": "Alvark Tokyo 近1場 1勝0和0敗、場均得 94.0、失 74.0、主場 1勝0和0敗（TheSportsDB）"
+          },
+          "notes": []
         }
       },
       "cross_analysis": {
@@ -4141,7 +4256,7 @@
         "agree": true,
         "space_side": "home",
         "github_side": "home",
-        "prob_diff_pp": -9.2,
+        "prob_diff_pp": -5.8,
         "note": "兩邊同方向，列共識場次（信心加權呈現，實際效果靠對答案統計驗證，不保證提高勝率）。"
       },
       "source": {
@@ -4265,32 +4380,32 @@
         "pick": "塔斯馬尼亞跳蟻主勝",
         "side": "home",
         "odds": 1.33,
-        "confidence": 56,
+        "confidence": 68,
         "period_scores": [
           {
             "label": "第1節",
-            "away": 19,
+            "away": 20,
             "home": 23
           },
           {
             "label": "第2節",
-            "away": 19,
+            "away": 20,
             "home": 23
           },
           {
             "label": "第3節",
-            "away": 19,
+            "away": 20,
             "home": 23
           },
           {
             "label": "第4節",
-            "away": 19,
+            "away": 20,
             "home": 23
           }
         ],
-        "trend": "預期得分 76.3:92.0（總分約 168.3），獨贏看塔斯馬尼亞跳蟻主勝（63.9%），大小分大分（門檻 168），讓分/受讓看塔斯馬尼亞跳蟻讓分。",
-        "reasoning": "GitHub 獨立運算：免費 API 查過 ESPN 公開 API、TheSportsDB，查不到可配對的公開戰績數字（伯斯野貓（Perth Wildcats）在查過的來源找不到可配對戰績；塔斯馬尼亞跳蟻（Tasmania JackJumpers）在查過的來源找不到可配對戰績），資料不足、信心壓低，不編造戰績。三方機率 客 36.1%／主 63.9%，預期得分 客 76.3／主 92.0，預計比分 76:92；大小分依預期總分 168.3 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
-        "prob": 0.6386,
+        "trend": "預期得分 79.2:93.5（總分約 172.7），獨贏看塔斯馬尼亞跳蟻主勝（63.9%），大小分大分（門檻 168），讓分/受讓看塔斯馬尼亞跳蟻讓分。",
+        "reasoning": "GitHub 獨立運算：免費 API 戰績：Perth Wildcats 近1場 0勝0和1敗、場均得 113.0、失 123.0、主場 0勝0和1敗（TheSportsDB）；Tasmania JackJumpers 近1場 0勝0和1敗、場均得 92.0、失 98.0、主場 0勝0和1敗（TheSportsDB）。三方機率 客 36.1%／主 63.9%，預期得分 客 79.2／主 93.5，預計比分 79:94；大小分依預期總分 172.7 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
+        "prob": 0.6388,
         "prob_away": 36.1,
         "prob_draw": null,
         "prob_home": 63.9,
@@ -4302,29 +4417,52 @@
         "total": {
           "pick": "大分",
           "threshold": 168,
-          "expected_total": 168.3,
-          "prob": 0.5008,
+          "expected_total": 172.7,
+          "prob": 0.5141,
           "note": "門檻為模型基準，非運彩官方盤口線"
         },
-        "predicted_score": "76:92",
-        "expected_score": "76.3:92.0",
+        "predicted_score": "79:94",
+        "expected_score": "79.2:93.5",
         "corners": null,
-        "basis": "資料基礎：台灣運彩賠率去水機率＋球類基準；免費 API 查過 ESPN 公開 API、TheSportsDB 無可配對戰績，資料不足。",
+        "basis": "資料基礎：台灣運彩賠率去水機率＋TheSportsDB 真實戰績（查過：ESPN 公開 API、TheSportsDB）。",
         "data_sources": {
-          "status": "none",
+          "status": "both",
           "checked_sources": [
             "ESPN 公開 API",
             "TheSportsDB"
           ],
-          "sources_used": [],
+          "sources_used": [
+            "TheSportsDB"
+          ],
           "away_en": "Perth Wildcats",
           "home_en": "Tasmania JackJumpers",
-          "away": null,
-          "home": null,
-          "notes": [
-            "伯斯野貓（Perth Wildcats）在查過的來源找不到可配對戰績",
-            "塔斯馬尼亞跳蟻（Tasmania JackJumpers）在查過的來源找不到可配對戰績"
-          ]
+          "away": {
+            "team_en": "Perth Wildcats",
+            "league": "Australian NBL",
+            "source": "TheSportsDB",
+            "games": 1,
+            "wins": 0,
+            "draws": 0,
+            "losses": 1,
+            "avg_for": 113.0,
+            "avg_against": 123.0,
+            "streak": "",
+            "summary": "Perth Wildcats 近1場 0勝0和1敗、場均得 113.0、失 123.0、主場 0勝0和1敗（TheSportsDB）"
+          },
+          "home": {
+            "team_en": "Tasmania JackJumpers",
+            "league": "Australian NBL",
+            "source": "TheSportsDB",
+            "games": 1,
+            "wins": 0,
+            "draws": 0,
+            "losses": 1,
+            "avg_for": 92.0,
+            "avg_against": 98.0,
+            "streak": "",
+            "summary": "Tasmania JackJumpers 近1場 0勝0和1敗、場均得 92.0、失 98.0、主場 0勝0和1敗（TheSportsDB）"
+          },
+          "notes": []
         }
       },
       "cross_analysis": {
@@ -4788,7 +4926,7 @@
         "pick": "台中磐石客勝",
         "side": "away",
         "odds": 1.57,
-        "confidence": 47,
+        "confidence": 55,
         "period_scores": [
           {
             "label": "上半場",
@@ -4801,12 +4939,12 @@
             "home": 1
           }
         ],
-        "trend": "預期得分 1.6:0.9（總分約 2.5），獨贏看台中磐石客勝（54.8%），大小分小分（門檻 2.8），讓分/受讓看台北競技受讓。",
-        "reasoning": "GitHub 獨立運算：免費 API 查過 ESPN 公開 API、OpenLigaDB、TheSportsDB，查不到可配對的公開戰績數字（台中磐石（Taichung Rock）在查過的來源找不到可配對戰績；台北競技（AC Taipei）在查過的來源找不到可配對戰績），資料不足、信心壓低，不編造戰績。三方機率 客 54.8%／和 23.9%／主 21.3%，和局機率 23.9%，已逐場評估，未高於選邊故不選和局。預期得分 客 1.6／主 0.9，預計比分 2:1；大小分依預期總分 2.5 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
-        "prob": 0.5483,
-        "prob_away": 54.8,
+        "trend": "預期得分 1.5:1.1（總分約 2.7），獨贏看台中磐石客勝（50.9%），大小分小分（門檻 2.8），讓分/受讓看台北競技受讓。",
+        "reasoning": "GitHub 獨立運算：免費 API 戰績：Taichung Rock 近1場 0勝0和1敗、場均得 2.0、失 3.0、主場 0勝0和1敗（TheSportsDB）；AC Taipei 近1場 1勝0和0敗、場均得 2.0、失 1.0、主場 1勝0和0敗（TheSportsDB）。戰績強度差使客勝機率調整 -4.0 個百分點（賠率去水客 54.8%／主 21.3%）。三方機率 客 50.9%／和 23.9%／主 25.2%，和局機率 23.9%，已逐場評估，未高於選邊故不選和局。預期得分 客 1.5／主 1.1，預計比分 2:1；大小分依預期總分 2.7 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
+        "prob": 0.5087,
+        "prob_away": 50.9,
         "prob_draw": 23.9,
-        "prob_home": 21.3,
+        "prob_home": 25.2,
         "spread": {
           "pick": "台北競技受讓",
           "line": null,
@@ -4815,35 +4953,58 @@
         "total": {
           "pick": "小分",
           "threshold": 2.8,
-          "expected_total": 2.5,
-          "prob": 0.547,
+          "expected_total": 2.7,
+          "prob": 0.5222,
           "note": "門檻為模型基準，非運彩官方盤口線"
         },
         "predicted_score": "2:1",
-        "expected_score": "1.6:0.9",
+        "expected_score": "1.5:1.1",
         "corners": {
           "pick": "大角球",
-          "estimated_total": 10.1,
+          "estimated_total": 10.2,
           "line": null,
           "note": "模型估算，非運彩官方角球盤口"
         },
-        "basis": "資料基礎：台灣運彩賠率去水機率＋球類基準；免費 API 查過 ESPN 公開 API、OpenLigaDB、TheSportsDB 無可配對戰績，資料不足。",
+        "basis": "資料基礎：台灣運彩賠率去水機率＋TheSportsDB 真實戰績（查過：ESPN 公開 API、OpenLigaDB、TheSportsDB）。",
         "data_sources": {
-          "status": "none",
+          "status": "both",
           "checked_sources": [
             "ESPN 公開 API",
             "OpenLigaDB",
             "TheSportsDB"
           ],
-          "sources_used": [],
+          "sources_used": [
+            "TheSportsDB"
+          ],
           "away_en": "Taichung Rock",
           "home_en": "AC Taipei",
-          "away": null,
-          "home": null,
-          "notes": [
-            "台中磐石（Taichung Rock）在查過的來源找不到可配對戰績",
-            "台北競技（AC Taipei）在查過的來源找不到可配對戰績"
-          ]
+          "away": {
+            "team_en": "Taichung Rock",
+            "league": "Taiwan Football Premier League",
+            "source": "TheSportsDB",
+            "games": 1,
+            "wins": 0,
+            "draws": 0,
+            "losses": 1,
+            "avg_for": 2.0,
+            "avg_against": 3.0,
+            "streak": "",
+            "summary": "Taichung Rock 近1場 0勝0和1敗、場均得 2.0、失 3.0、主場 0勝0和1敗（TheSportsDB）"
+          },
+          "home": {
+            "team_en": "AC Taipei",
+            "league": "Taiwan Football Premier League",
+            "source": "TheSportsDB",
+            "games": 1,
+            "wins": 1,
+            "draws": 0,
+            "losses": 0,
+            "avg_for": 2.0,
+            "avg_against": 1.0,
+            "streak": "",
+            "summary": "AC Taipei 近1場 1勝0和0敗、場均得 2.0、失 1.0、主場 1勝0和0敗（TheSportsDB）"
+          },
+          "notes": []
         }
       },
       "cross_analysis": {
@@ -4851,7 +5012,7 @@
         "agree": false,
         "space_side": "home",
         "github_side": "away",
-        "prob_diff_pp": -7.2,
+        "prob_diff_pp": -11.1,
         "note": "兩邊方向不同，標出分歧，理由見兩邊各自說明。"
       },
       "source": {
@@ -4969,7 +5130,7 @@
         "pick": "新北航源FC客勝",
         "side": "away",
         "odds": 1.08,
-        "confidence": 72,
+        "confidence": 83,
         "period_scores": [
           {
             "label": "上半場",
@@ -4982,12 +5143,12 @@
             "home": 1
           }
         ],
-        "trend": "預期得分 1.9:0.7（總分約 2.6），獨贏看新北航源FC客勝（80.2%），大小分小分（門檻 2.8），讓分/受讓看新北航源FC讓分。",
-        "reasoning": "GitHub 獨立運算：免費 API 查過 ESPN 公開 API、OpenLigaDB、TheSportsDB，查不到可配對的公開戰績數字（新北航源FC（Hang Yuen）在查過的來源找不到可配對戰績；銘傳大學（Ming Chuan University）在查過的來源找不到可配對戰績），資料不足、信心壓低，不編造戰績。三方機率 客 80.2%／和 11.9%／主 7.9%，和局機率 11.9%，已逐場評估，未高於選邊故不選和局。預期得分 客 1.9／主 0.7，預計比分 2:1；大小分依預期總分 2.6 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
-        "prob": 0.8025,
-        "prob_away": 80.2,
+        "trend": "預期得分 1.8:0.8（總分約 2.6），獨贏看新北航源FC客勝（79.0%），大小分小分（門檻 2.8），讓分/受讓看新北航源FC讓分。",
+        "reasoning": "GitHub 獨立運算：免費 API 戰績：New Taipei Hang Yuen 近1場 0勝0和1敗、場均得 0.0、失 1.0、主場 0勝0和1敗（TheSportsDB）；Ming Chuan University 近1場 0勝0和1敗、場均得 2.0、失 3.0、主場 0勝0和1敗（TheSportsDB）。戰績強度差使客勝機率調整 -1.2 個百分點（賠率去水客 80.2%／主 7.9%）。三方機率 客 79.0%／和 11.9%／主 9.1%，和局機率 11.9%，已逐場評估，未高於選邊故不選和局。預期得分 客 1.8／主 0.8，預計比分 2:1；大小分依預期總分 2.6 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
+        "prob": 0.79,
+        "prob_away": 79.0,
         "prob_draw": 11.9,
-        "prob_home": 7.9,
+        "prob_home": 9.1,
         "spread": {
           "pick": "新北航源FC讓分",
           "line": null,
@@ -4997,34 +5158,57 @@
           "pick": "小分",
           "threshold": 2.8,
           "expected_total": 2.6,
-          "prob": 0.5394,
+          "prob": 0.5323,
           "note": "門檻為模型基準，非運彩官方盤口線"
         },
         "predicted_score": "2:1",
-        "expected_score": "1.9:0.7",
+        "expected_score": "1.8:0.8",
         "corners": {
           "pick": "大角球",
           "estimated_total": 10.2,
           "line": null,
           "note": "模型估算，非運彩官方角球盤口"
         },
-        "basis": "資料基礎：台灣運彩賠率去水機率＋球類基準；免費 API 查過 ESPN 公開 API、OpenLigaDB、TheSportsDB 無可配對戰績，資料不足。",
+        "basis": "資料基礎：台灣運彩賠率去水機率＋TheSportsDB 真實戰績（查過：ESPN 公開 API、OpenLigaDB、TheSportsDB）。",
         "data_sources": {
-          "status": "none",
+          "status": "both",
           "checked_sources": [
             "ESPN 公開 API",
             "OpenLigaDB",
             "TheSportsDB"
           ],
-          "sources_used": [],
+          "sources_used": [
+            "TheSportsDB"
+          ],
           "away_en": "Hang Yuen",
           "home_en": "Ming Chuan University",
-          "away": null,
-          "home": null,
-          "notes": [
-            "新北航源FC（Hang Yuen）在查過的來源找不到可配對戰績",
-            "銘傳大學（Ming Chuan University）在查過的來源找不到可配對戰績"
-          ]
+          "away": {
+            "team_en": "New Taipei Hang Yuen",
+            "league": "Taiwan Mulan Football League",
+            "source": "TheSportsDB",
+            "games": 1,
+            "wins": 0,
+            "draws": 0,
+            "losses": 1,
+            "avg_for": 0.0,
+            "avg_against": 1.0,
+            "streak": "",
+            "summary": "New Taipei Hang Yuen 近1場 0勝0和1敗、場均得 0.0、失 1.0、主場 0勝0和1敗（TheSportsDB）"
+          },
+          "home": {
+            "team_en": "Ming Chuan University",
+            "league": "_No League Soccer",
+            "source": "TheSportsDB",
+            "games": 1,
+            "wins": 0,
+            "draws": 0,
+            "losses": 1,
+            "avg_for": 2.0,
+            "avg_against": 3.0,
+            "streak": "",
+            "summary": "Ming Chuan University 近1場 0勝0和1敗、場均得 2.0、失 3.0、主場 0勝0和1敗（TheSportsDB）"
+          },
+          "notes": []
         }
       },
       "cross_analysis": {
@@ -5032,7 +5216,7 @@
         "agree": true,
         "space_side": "away",
         "github_side": "away",
-        "prob_diff_pp": 8.2,
+        "prob_diff_pp": 7.0,
         "note": "兩邊同方向，列共識場次（信心加權呈現，實際效果靠對答案統計驗證，不保證提高勝率）。"
       },
       "source": {
