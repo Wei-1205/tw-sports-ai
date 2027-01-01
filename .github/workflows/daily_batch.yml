@@ -13,7 +13,7 @@ on:
 
 permissions:
   contents: write
-  concurrency:
+concurrency:
     group: daily-sports-ai-batch
     cancel-in-progress: false
 
