@@ -1,0 +1,43 @@
+name: Daily Sports AI Batch
+
+on:
+  schedule:
+    # UTC 04:00 = 台灣時間中午 12:00 自動執行
+    - cron: "0 4 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run sports engine
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+          TZ: Asia/Taipei
+        run: python scripts/sports_engine.py
+
+      - name: Commit updated data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: update daily analysis & accuracy weights"
+            git push
+          fi
