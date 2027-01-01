@@ -8,11 +8,36 @@
     "roi_flat": 0.0
   },
   "markets": {
-    "moneyline": { "weight": 1.0, "min_edge": 0.03, "total": 0, "hits": 0 },
-    "spread":    { "weight": 1.0, "min_edge": 0.03, "total": 0, "hits": 0 },
-    "total":     { "weight": 1.0, "min_edge": 0.03, "total": 0, "hits": 0 },
-    "corners":   { "weight": 0.7, "min_edge": 0.05, "total": 0, "hits": 0 },
-    "correct_score": { "weight": 0.6, "min_edge": 0.06, "total": 0, "hits": 0 }
+    "moneyline": {
+      "weight": 1.0,
+      "min_edge": 0.03,
+      "total": 0,
+      "hits": 0
+    },
+    "spread": {
+      "weight": 1.0,
+      "min_edge": 0.03,
+      "total": 0,
+      "hits": 0
+    },
+    "total": {
+      "weight": 1.0,
+      "min_edge": 0.03,
+      "total": 0,
+      "hits": 0
+    },
+    "corners": {
+      "weight": 0.7,
+      "min_edge": 0.05,
+      "total": 0,
+      "hits": 0
+    },
+    "correct_score": {
+      "weight": 0.6,
+      "min_edge": 0.06,
+      "total": 0,
+      "hits": 0
+    }
   },
   "sports": {}
 }

@@ -1,0 +1,82 @@
+{
+  "generated_at": "2027-01-01T03:00:29.924966+00:00",
+  "stats": {
+    "total_settled": 0,
+    "hits": 0,
+    "accuracy": 0.0,
+    "roi_flat": 0.0
+  },
+  "market_weights": {
+    "moneyline": {
+      "weight": 1.0,
+      "min_edge": 0.03,
+      "total": 0,
+      "hits": 0
+    },
+    "spread": {
+      "weight": 1.0,
+      "min_edge": 0.03,
+      "total": 0,
+      "hits": 0
+    },
+    "total": {
+      "weight": 1.0,
+      "min_edge": 0.03,
+      "total": 0,
+      "hits": 0
+    },
+    "corners": {
+      "weight": 0.7,
+      "min_edge": 0.05,
+      "total": 0,
+      "hits": 0
+    },
+    "correct_score": {
+      "weight": 0.6,
+      "min_edge": 0.06,
+      "total": 0,
+      "hits": 0
+    }
+  },
+  "games": [
+    {
+      "event_id": "DEMO-SOCCER-01",
+      "sport": "足球",
+      "league": "EPL",
+      "commence_time": "2027-01-01T03:00:29.924953+00:00",
+      "home_team": "Arsenal",
+      "away_team": "Chelsea",
+      "confidence_tier": "高信心",
+      "markets": {
+        "moneyline": {
+          "pick": "Arsenal 主勝",
+          "odds": 1.68,
+          "prob": 0.61
+        },
+        "spread": {
+          "pick": "Arsenal -0.75",
+          "odds": 1.92,
+          "prob": 0.56
+        },
+        "total": {
+          "pick": "大分 2.5",
+          "odds": 1.85,
+          "prob": 0.57
+        },
+        "corners": {
+          "line": 9.5,
+          "pick": "大 9.5 角球",
+          "est_total": 10.2,
+          "prob": 0.56
+        },
+        "correct_score": {
+          "pick": "2-1",
+          "prob": 0.11,
+          "note": "xG 估算 主 1.85 / 客 0.95"
+        }
+      },
+      "settled": false,
+      "result": null
+    }
+  ]
+}
