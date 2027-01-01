@@ -1,6 +1,6 @@
 {
   "space-3105": {
-    "attempts": 2,
+    "attempts": 3,
     "date": "2027-01-01",
     "sport": "網球",
     "away_team": "尤莉亞.普汀塞娃",
@@ -9,7 +9,469 @@
     "confidence": 49,
     "pick": "尤莉亞.普汀塞娃客勝",
     "predicted_score": "1:2",
-    "checked_at": "2027-01-01T13:33:44.667654+08:00",
+    "checked_at": "2027-01-01T20:00:11.491195+08:00",
+    "graded": {
+      "direction": null,
+      "total": null,
+      "spread": null,
+      "corners": null,
+      "score": null
+    },
+    "note": "查不到實際比分（免費 API 無此場結果），不計入準確度分母"
+  },
+  "1043": {
+    "attempts": 1,
+    "date": "2027-01-01",
+    "sport": "足球",
+    "away_team": "東方",
+    "home_team": "北區",
+    "commence_time": "2027-01-01T13:30:00+08:00",
+    "confidence": 52,
+    "pick": "北區主勝",
+    "predicted_score": "1:2",
+    "checked_at": "2027-01-01T20:00:11.491195+08:00",
+    "actual_score": "3:3",
+    "actual_corners": null,
+    "result_source": "TheSportsDB",
+    "graded": {
+      "direction": false,
+      "total": false,
+      "spread": true,
+      "corners": null,
+      "score": false
+    }
+  },
+  "1046": {
+    "attempts": 1,
+    "date": "2027-01-01",
+    "sport": "足球",
+    "away_team": "理文",
+    "home_team": "傑志",
+    "commence_time": "2027-01-01T14:00:00+08:00",
+    "confidence": 60,
+    "pick": "傑志主勝",
+    "predicted_score": "1:2",
+    "checked_at": "2027-01-01T20:00:11.491195+08:00",
+    "graded": {
+      "direction": null,
+      "total": null,
+      "spread": null,
+      "corners": null,
+      "score": null
+    },
+    "note": "查不到實際比分（免費 API 無此場結果），不計入準確度分母"
+  },
+  "310": {
+    "attempts": 1,
+    "date": "2027-01-01",
+    "sport": "籃球",
+    "away_team": "秋田北部喜悅",
+    "home_team": "川崎雷霆勇者",
+    "commence_time": "2027-01-01T14:05:00+08:00",
+    "confidence": 56,
+    "pick": "川崎雷霆勇者主勝",
+    "predicted_score": "76:92",
+    "checked_at": "2027-01-01T20:00:11.491195+08:00",
+    "graded": {
+      "direction": null,
+      "total": null,
+      "spread": null,
+      "corners": null,
+      "score": null
+    },
+    "note": "查不到實際比分（免費 API 無此場結果），不計入準確度分母"
+  },
+  "1049": {
+    "attempts": 1,
+    "date": "2027-01-01",
+    "sport": "足球",
+    "away_team": "南華",
+    "home_team": "大埔",
+    "commence_time": "2027-01-01T14:30:00+08:00",
+    "confidence": 64,
+    "pick": "大埔主勝",
+    "predicted_score": "1:2",
+    "checked_at": "2027-01-01T20:00:11.491195+08:00",
+    "graded": {
+      "direction": null,
+      "total": null,
+      "spread": null,
+      "corners": null,
+      "score": null
+    },
+    "note": "查不到實際比分（免費 API 無此場結果），不計入準確度分母"
+  },
+  "1108": {
+    "attempts": 1,
+    "date": "2027-01-01",
+    "sport": "足球",
+    "away_team": "南京城市U17",
+    "home_team": "武漢江城U17",
+    "commence_time": "2027-01-01T15:00:00+08:00",
+    "confidence": 62,
+    "pick": "南京城市U17客勝",
+    "predicted_score": "2:1",
+    "checked_at": "2027-01-01T20:00:11.491195+08:00",
+    "graded": {
+      "direction": null,
+      "total": null,
+      "spread": null,
+      "corners": null,
+      "score": null
+    },
+    "note": "查不到實際比分（免費 API 無此場結果），不計入準確度分母"
+  },
+  "1105": {
+    "attempts": 1,
+    "date": "2027-01-01",
+    "sport": "足球",
+    "away_team": "遼寧鐵人U17",
+    "home_team": "雲南玉昆U17",
+    "commence_time": "2027-01-01T15:00:00+08:00",
+    "confidence": 33,
+    "pick": "遼寧鐵人U17客勝",
+    "predicted_score": "2:1",
+    "checked_at": "2027-01-01T20:00:11.491195+08:00",
+    "graded": {
+      "direction": null,
+      "total": null,
+      "spread": null,
+      "corners": null,
+      "score": null
+    },
+    "note": "查不到實際比分（免費 API 無此場結果），不計入準確度分母"
+  },
+  "1102": {
+    "attempts": 1,
+    "date": "2027-01-01",
+    "sport": "足球",
+    "away_team": "陝西聯合U17",
+    "home_team": "梅州客家U17",
+    "commence_time": "2027-01-01T15:00:00+08:00",
+    "confidence": 52,
+    "pick": "梅州客家U17主勝",
+    "predicted_score": "1:2",
+    "checked_at": "2027-01-01T20:00:11.491195+08:00",
+    "graded": {
+      "direction": null,
+      "total": null,
+      "spread": null,
+      "corners": null,
+      "score": null
+    },
+    "note": "查不到實際比分（免費 API 無此場結果），不計入準確度分母"
+  },
+  "1099": {
+    "attempts": 1,
+    "date": "2027-01-01",
+    "sport": "足球",
+    "away_team": "青島西海岸U17",
+    "home_team": "上海海港U17",
+    "commence_time": "2027-01-01T15:00:00+08:00",
+    "confidence": 44,
+    "pick": "上海海港U17主勝",
+    "predicted_score": "1:2",
+    "checked_at": "2027-01-01T20:00:11.491195+08:00",
+    "graded": {
+      "direction": null,
+      "total": null,
+      "spread": null,
+      "corners": null,
+      "score": null
+    },
+    "note": "查不到實際比分（免費 API 無此場結果），不計入準確度分母"
+  },
+  "1096": {
+    "attempts": 1,
+    "date": "2027-01-01",
+    "sport": "足球",
+    "away_team": "成都蓉城U17",
+    "home_team": "北京國安U17",
+    "commence_time": "2027-01-01T15:00:00+08:00",
+    "confidence": 30,
+    "pick": "北京國安U17主勝",
+    "predicted_score": "1:2",
+    "checked_at": "2027-01-01T20:00:11.491195+08:00",
+    "graded": {
+      "direction": null,
+      "total": null,
+      "spread": null,
+      "corners": null,
+      "score": null
+    },
+    "note": "查不到實際比分（免費 API 無此場結果），不計入準確度分母"
+  },
+  "1093": {
+    "attempts": 1,
+    "date": "2027-01-01",
+    "sport": "足球",
+    "away_team": "天津津門虎U17",
+    "home_team": "上海申花U17",
+    "commence_time": "2027-01-01T15:00:00+08:00",
+    "confidence": 60,
+    "pick": "上海申花U17主勝",
+    "predicted_score": "1:2",
+    "checked_at": "2027-01-01T20:00:11.491195+08:00",
+    "graded": {
+      "direction": null,
+      "total": null,
+      "spread": null,
+      "corners": null,
+      "score": null
+    },
+    "note": "查不到實際比分（免費 API 無此場結果），不計入準確度分母"
+  },
+  "1090": {
+    "attempts": 1,
+    "date": "2027-01-01",
+    "sport": "足球",
+    "away_team": "深圳新鵬城U17",
+    "home_team": "長春亞泰U17",
+    "commence_time": "2027-01-01T15:00:00+08:00",
+    "confidence": 47,
+    "pick": "深圳新鵬城U17客勝",
+    "predicted_score": "2:1",
+    "checked_at": "2027-01-01T20:00:11.491195+08:00",
+    "graded": {
+      "direction": null,
+      "total": null,
+      "spread": null,
+      "corners": null,
+      "score": null
+    },
+    "note": "查不到實際比分（免費 API 無此場結果），不計入準確度分母"
+  },
+  "1087": {
+    "attempts": 1,
+    "date": "2027-01-01",
+    "sport": "足球",
+    "away_team": "河南隊U17",
+    "home_team": "武漢三鎮U17",
+    "commence_time": "2027-01-01T15:00:00+08:00",
+    "confidence": 57,
+    "pick": "武漢三鎮U17主勝",
+    "predicted_score": "1:2",
+    "checked_at": "2027-01-01T20:00:11.491195+08:00",
+    "graded": {
+      "direction": null,
+      "total": null,
+      "spread": null,
+      "corners": null,
+      "score": null
+    },
+    "note": "查不到實際比分（免費 API 無此場結果），不計入準確度分母"
+  },
+  "1084": {
+    "attempts": 1,
+    "date": "2027-01-01",
+    "sport": "足球",
+    "away_team": "河北隊U17",
+    "home_team": "山東泰山U17",
+    "commence_time": "2027-01-01T15:00:00+08:00",
+    "confidence": 69,
+    "pick": "山東泰山U17主勝",
+    "predicted_score": "1:2",
+    "checked_at": "2027-01-01T20:00:11.491195+08:00",
+    "graded": {
+      "direction": null,
+      "total": null,
+      "spread": null,
+      "corners": null,
+      "score": null
+    },
+    "note": "查不到實際比分（免費 API 無此場結果），不計入準確度分母"
+  },
+  "1081": {
+    "attempts": 1,
+    "date": "2027-01-01",
+    "sport": "足球",
+    "away_team": "大連英博U17",
+    "home_team": "青島海牛U17",
+    "commence_time": "2027-01-01T15:00:00+08:00",
+    "confidence": 53,
+    "pick": "大連英博U17客勝",
+    "predicted_score": "2:1",
+    "checked_at": "2027-01-01T20:00:11.491195+08:00",
+    "graded": {
+      "direction": null,
+      "total": null,
+      "spread": null,
+      "corners": null,
+      "score": null
+    },
+    "note": "查不到實際比分（免費 API 無此場結果），不計入準確度分母"
+  },
+  "1075": {
+    "attempts": 1,
+    "date": "2027-01-01",
+    "sport": "足球",
+    "away_team": "石家莊功夫U17",
+    "home_team": "浙江職業U17",
+    "commence_time": "2027-01-01T15:00:00+08:00",
+    "confidence": 43,
+    "pick": "浙江職業U17主勝",
+    "predicted_score": "1:2",
+    "checked_at": "2027-01-01T20:00:11.491195+08:00",
+    "graded": {
+      "direction": null,
+      "total": null,
+      "spread": null,
+      "corners": null,
+      "score": null
+    },
+    "note": "查不到實際比分（免費 API 無此場結果），不計入準確度分母"
+  },
+  "1072": {
+    "attempts": 1,
+    "date": "2027-01-01",
+    "sport": "足球",
+    "away_team": "廣東廣州豹U17",
+    "home_team": "重慶銅梁龍U17",
+    "commence_time": "2027-01-01T15:00:00+08:00",
+    "confidence": 52,
+    "pick": "重慶銅梁龍U17主勝",
+    "predicted_score": "1:2",
+    "checked_at": "2027-01-01T20:00:11.491195+08:00",
+    "graded": {
+      "direction": null,
+      "total": null,
+      "spread": null,
+      "corners": null,
+      "score": null
+    },
+    "note": "查不到實際比分（免費 API 無此場結果），不計入準確度分母"
+  },
+  "1069": {
+    "attempts": 1,
+    "date": "2027-01-01",
+    "sport": "足球",
+    "away_team": "傑志青年隊(女)",
+    "home_team": "傑志青年隊",
+    "commence_time": "2027-01-01T15:00:00+08:00",
+    "confidence": 77,
+    "pick": "傑志青年隊主勝",
+    "predicted_score": "1:2",
+    "checked_at": "2027-01-01T20:00:11.491195+08:00",
+    "graded": {
+      "direction": null,
+      "total": null,
+      "spread": null,
+      "corners": null,
+      "score": null
+    },
+    "note": "查不到實際比分（免費 API 無此場結果），不計入準確度分母"
+  },
+  "314": {
+    "attempts": 1,
+    "date": "2027-01-01",
+    "sport": "籃球",
+    "away_team": "首爾SK騎士",
+    "home_team": "蔚山現代太陽神",
+    "commence_time": "2027-01-01T15:30:00+08:00",
+    "confidence": 43,
+    "pick": "首爾SK騎士客勝",
+    "predicted_score": "83:85",
+    "checked_at": "2027-01-01T20:00:11.491195+08:00",
+    "graded": {
+      "direction": null,
+      "total": null,
+      "spread": null,
+      "corners": null,
+      "score": null
+    },
+    "note": "查不到實際比分（免費 API 無此場結果），不計入準確度分母"
+  },
+  "1055": {
+    "attempts": 1,
+    "date": "2027-01-01",
+    "sport": "足球",
+    "away_team": "青鋒",
+    "home_team": "加義",
+    "commence_time": "2027-01-01T15:30:00+08:00",
+    "confidence": 61,
+    "pick": "青鋒客勝",
+    "predicted_score": "2:1",
+    "checked_at": "2027-01-01T20:00:11.491195+08:00",
+    "graded": {
+      "direction": null,
+      "total": null,
+      "spread": null,
+      "corners": null,
+      "score": null
+    },
+    "note": "查不到實際比分（免費 API 無此場結果），不計入準確度分母"
+  },
+  "1052": {
+    "attempts": 1,
+    "date": "2027-01-01",
+    "sport": "足球",
+    "away_team": "澳門賓菲加",
+    "home_team": "澳科精英",
+    "commence_time": "2027-01-01T15:30:00+08:00",
+    "confidence": 44,
+    "pick": "澳科精英主勝",
+    "predicted_score": "1:2",
+    "checked_at": "2027-01-01T20:00:11.491195+08:00",
+    "graded": {
+      "direction": null,
+      "total": null,
+      "spread": null,
+      "corners": null,
+      "score": null
+    },
+    "note": "查不到實際比分（免費 API 無此場結果），不計入準確度分母"
+  },
+  "317": {
+    "attempts": 1,
+    "date": "2027-01-01",
+    "sport": "籃球",
+    "away_team": "群馬雷鶴",
+    "home_team": "東京電擊",
+    "commence_time": "2027-01-01T16:05:00+08:00",
+    "confidence": 51,
+    "pick": "東京電擊主勝",
+    "predicted_score": "78:90",
+    "checked_at": "2027-01-01T20:00:11.491195+08:00",
+    "graded": {
+      "direction": null,
+      "total": null,
+      "spread": null,
+      "corners": null,
+      "score": null
+    },
+    "note": "查不到實際比分（免費 API 無此場結果），不計入準確度分母"
+  },
+  "326": {
+    "attempts": 1,
+    "date": "2027-01-01",
+    "sport": "籃球",
+    "away_team": "伯斯野貓",
+    "home_team": "塔斯馬尼亞跳蟻",
+    "commence_time": "2027-01-01T16:30:00+08:00",
+    "confidence": 68,
+    "pick": "塔斯馬尼亞跳蟻主勝",
+    "predicted_score": "79:94",
+    "checked_at": "2027-01-01T20:00:11.491195+08:00",
+    "graded": {
+      "direction": null,
+      "total": null,
+      "spread": null,
+      "corners": null,
+      "score": null
+    },
+    "note": "查不到實際比分（免費 API 無此場結果），不計入準確度分母"
+  },
+  "2004": {
+    "attempts": 1,
+    "date": "2027-01-01",
+    "sport": "網球",
+    "away_team": "B.班西琪",
+    "home_team": "M.赫瓦林斯卡",
+    "commence_time": "2027-01-01T17:00:00+08:00",
+    "confidence": 54,
+    "pick": "B.班西琪客勝",
+    "predicted_score": "2:1",
+    "checked_at": "2027-01-01T20:00:11.491195+08:00",
     "graded": {
       "direction": null,
       "total": null,
