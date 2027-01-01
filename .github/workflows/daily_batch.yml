@@ -7,9 +7,15 @@ on:
     # UTC 16:00 = 台灣時間凌晨 00:00 自動執行
     - cron: "0 16 * * *"
   workflow_dispatch: {}
+  push:
+    paths:
+      - "data/tw_slate.json"
 
 permissions:
   contents: write
+  concurrency:
+    group: daily-sports-ai-batch
+    cancel-in-progress: false
 
 jobs:
   analyze:
