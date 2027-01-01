@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-02T00:48:38.281230+08:00",
+  "generated_at": "2027-01-02T05:56:53.706062+08:00",
   "verification": {
     "status": "verified",
     "note": "",
-    "checked_at": "2027-01-02T00:48:38.281230+08:00",
+    "checked_at": "2027-01-02T05:56:53.706062+08:00",
     "verified_count": 29,
     "rejected_count": 0,
     "rejected": [],
@@ -31,7 +31,7 @@
   "github_accuracy_summary": {
     "source": "GitHub 自己預測對答案（免費 API 查實際比分），不使用空間準確度",
     "graded_matches": 1,
-    "uncertain_matches": 23,
+    "uncertain_matches": 32,
     "cumulative_categories": {
       "direction": {
         "hit": 0,
@@ -63,13 +63,13 @@
       "hit": 0,
       "graded": 1,
       "accuracy": 0.0,
-      "uncertain": 23
+      "uncertain": 32
     },
     "last28": {
       "hit": 0,
       "graded": 1,
       "accuracy": 0.0,
-      "uncertain": 23
+      "uncertain": 32
     },
     "last7_categories": {
       "direction": {
@@ -156,7 +156,7 @@
       {
         "sport": "足球",
         "matches": 1,
-        "uncertain": 17,
+        "uncertain": 19,
         "categories": {
           "direction": {
             "hit": 0,
@@ -192,28 +192,28 @@
         "hit": 0,
         "graded": 1,
         "accuracy": 0.0,
-        "uncertain": 23
+        "uncertain": 32
       },
       {
         "label": "信心 55-64",
         "hit": 0,
         "graded": 0,
         "accuracy": null,
-        "uncertain": 23
+        "uncertain": 32
       },
       {
         "label": "信心 65-74",
         "hit": 0,
         "graded": 0,
         "accuracy": null,
-        "uncertain": 23
+        "uncertain": 32
       },
       {
         "label": "信心 75-100",
         "hit": 0,
         "graded": 0,
         "accuracy": null,
-        "uncertain": 23
+        "uncertain": 32
       }
     ],
     "note": "查不到實際比分的場次不計入分母、不編造。"
@@ -243,6 +243,186 @@
     }
   ],
   "uncertain": [
+    {
+      "attempts": 1,
+      "date": "2027-01-02",
+      "sport": "聯合式橄欖球",
+      "away_team": "布里斯托熊",
+      "home_team": "格洛斯特",
+      "commence_time": "2027-01-02T03:45:00+08:00",
+      "confidence": 59,
+      "pick": "格洛斯特主勝",
+      "predicted_score": "5:3",
+      "checked_at": "2027-01-02T05:56:53.706062+08:00",
+      "graded": {
+        "direction": null,
+        "total": null,
+        "spread": null,
+        "corners": null,
+        "score": null
+      },
+      "note": "查不到實際比分（免費 API 無此場結果），不計入準確度分母"
+    },
+    {
+      "attempts": 1,
+      "date": "2027-01-02",
+      "sport": "冰球",
+      "away_team": "佛羅里達美洲豹",
+      "home_team": "納許維爾掠奪者",
+      "commence_time": "2027-01-02T03:00:00+08:00",
+      "confidence": 48,
+      "pick": "佛羅里達美洲豹客勝",
+      "predicted_score": "4:3",
+      "checked_at": "2027-01-02T05:56:53.706062+08:00",
+      "graded": {
+        "direction": null,
+        "total": null,
+        "spread": null,
+        "corners": null,
+        "score": null
+      },
+      "note": "查不到實際比分（免費 API 無此場結果），不計入準確度分母"
+    },
+    {
+      "attempts": 1,
+      "date": "2027-01-02",
+      "sport": "冰球",
+      "away_team": "夏洛特西洋棋",
+      "home_team": "多倫多馬里士",
+      "commence_time": "2027-01-02T03:00:00+08:00",
+      "confidence": 46,
+      "pick": "多倫多馬里士主勝",
+      "predicted_score": "3:4",
+      "checked_at": "2027-01-02T05:56:53.706062+08:00",
+      "graded": {
+        "direction": null,
+        "total": null,
+        "spread": null,
+        "corners": null,
+        "score": null
+      },
+      "note": "查不到實際比分（免費 API 無此場結果），不計入準確度分母"
+    },
+    {
+      "attempts": 1,
+      "date": "2027-01-02",
+      "sport": "冰球",
+      "away_team": "奧林匹亞",
+      "home_team": "克拉根福KAC",
+      "commence_time": "2027-01-02T02:15:00+08:00",
+      "confidence": 46,
+      "pick": "克拉根福KAC主勝",
+      "predicted_score": "3:4",
+      "checked_at": "2027-01-02T05:56:53.706062+08:00",
+      "graded": {
+        "direction": null,
+        "total": null,
+        "spread": null,
+        "corners": null,
+        "score": null
+      },
+      "note": "查不到實際比分（免費 API 無此場結果），不計入準確度分母"
+    },
+    {
+      "attempts": 1,
+      "date": "2027-01-02",
+      "sport": "足球",
+      "away_team": "雪菲爾德聯",
+      "home_team": "伯恩利",
+      "commence_time": "2027-01-02T01:30:00+08:00",
+      "confidence": 43,
+      "pick": "雪菲爾德聯客勝",
+      "predicted_score": "2:1",
+      "checked_at": "2027-01-02T05:56:53.706062+08:00",
+      "graded": {
+        "direction": null,
+        "total": null,
+        "spread": null,
+        "corners": null,
+        "score": null
+      },
+      "note": "查不到實際比分（免費 API 無此場結果），不計入準確度分母"
+    },
+    {
+      "attempts": 1,
+      "date": "2027-01-02",
+      "sport": "足球",
+      "away_team": "卡納芬鎮",
+      "home_team": "科爾溫灣",
+      "commence_time": "2027-01-02T01:15:00+08:00",
+      "confidence": 31,
+      "pick": "科爾溫灣主勝",
+      "predicted_score": "1:2",
+      "checked_at": "2027-01-02T05:56:53.706062+08:00",
+      "graded": {
+        "direction": null,
+        "total": null,
+        "spread": null,
+        "corners": null,
+        "score": null
+      },
+      "note": "查不到實際比分（免費 API 無此場結果），不計入準確度分母"
+    },
+    {
+      "attempts": 1,
+      "date": "2027-01-02",
+      "sport": "冰球",
+      "away_team": "波扎諾",
+      "home_team": "普斯特里亞",
+      "commence_time": "2027-01-02T01:00:00+08:00",
+      "confidence": 54,
+      "pick": "普斯特里亞主勝",
+      "predicted_score": "3:4",
+      "checked_at": "2027-01-02T05:56:53.706062+08:00",
+      "graded": {
+        "direction": null,
+        "total": null,
+        "spread": null,
+        "corners": null,
+        "score": null
+      },
+      "note": "查不到實際比分（免費 API 無此場結果），不計入準確度分母"
+    },
+    {
+      "attempts": 1,
+      "date": "2027-01-02",
+      "sport": "冰球",
+      "away_team": "費倫茨瓦羅什",
+      "home_team": "菲拉赫",
+      "commence_time": "2027-01-02T01:00:00+08:00",
+      "confidence": 35,
+      "pick": "費倫茨瓦羅什客勝",
+      "predicted_score": "4:3",
+      "checked_at": "2027-01-02T05:56:53.706062+08:00",
+      "graded": {
+        "direction": null,
+        "total": null,
+        "spread": null,
+        "corners": null,
+        "score": null
+      },
+      "note": "查不到實際比分（免費 API 無此場結果），不計入準確度分母"
+    },
+    {
+      "attempts": 1,
+      "date": "2027-01-02",
+      "sport": "美式足球",
+      "away_team": "愛荷華大學",
+      "home_team": "聖母大學",
+      "commence_time": "2027-01-02T01:00:00+08:00",
+      "confidence": 65,
+      "pick": "聖母大學主勝",
+      "predicted_score": "19:26",
+      "checked_at": "2027-01-02T05:56:53.706062+08:00",
+      "graded": {
+        "direction": null,
+        "total": null,
+        "spread": null,
+        "corners": null,
+        "score": null
+      },
+      "note": "查不到實際比分（免費 API 無此場結果），不計入準確度分母"
+    },
     {
       "attempts": 1,
       "date": "2027-01-01",
@@ -684,7 +864,7 @@
       "note": "查不到實際比分（免費 API 無此場結果），不計入準確度分母"
     },
     {
-      "attempts": 4,
+      "attempts": 5,
       "date": "2027-01-01",
       "sport": "網球",
       "away_team": "尤莉亞.普汀塞娃",
@@ -693,7 +873,7 @@
       "confidence": 49,
       "pick": "尤莉亞.普汀塞娃客勝",
       "predicted_score": "1:2",
-      "checked_at": "2027-01-02T00:48:38.281230+08:00",
+      "checked_at": "2027-01-02T05:56:53.706062+08:00",
       "graded": {
         "direction": null,
         "total": null,
@@ -705,11 +885,11 @@
     }
   ],
   "data_coverage": {
-    "both": 9,
-    "one": 3,
-    "none": 14,
+    "both": 12,
+    "one": 2,
+    "none": 12,
     "sources_used": {
-      "TheSportsDB": 7,
+      "TheSportsDB": 12,
       "NHL 官方 API": 8
     },
     "note": "both=兩隊都查到免費 API 戰績，one=一隊，none=查不到（資料不足、信心壓低）"
@@ -1866,7 +2046,7 @@
         "pick": "克拉根福KAC主勝",
         "side": "home",
         "odds": 1.75,
-        "confidence": 38,
+        "confidence": 46,
         "period_scores": [
           {
             "label": "第1節",
@@ -1884,12 +2064,12 @@
             "home": 1
           }
         ],
-        "trend": "預期得分 2.7:3.3（總分約 6.0），獨贏看克拉根福KAC主勝（46.0%），大小分大分（門檻 5.9），讓分/受讓看奧林匹亞受讓。",
-        "reasoning": "GitHub 獨立運算：免費 API 查過 NHL 官方 API、ESPN 公開 API、TheSportsDB，查不到可配對的公開戰績數字（奧林匹亞（HK Olimpija）在查過的來源找不到可配對戰績；克拉根福KAC（EC KAC）在查過的來源找不到可配對戰績），資料不足、信心壓低，不編造戰績。三方機率 客 32.2%／和 21.8%／主 46.0%，和局機率 21.8%，已逐場評估，未高於選邊故不選和局。預期得分 客 2.7／主 3.3，預計比分 3:4；大小分依預期總分 6.0 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
-        "prob": 0.4602,
-        "prob_away": 32.2,
+        "trend": "預期得分 3.0:3.2（總分約 6.3），獨贏看克拉根福KAC主勝（42.3%），大小分大分（門檻 5.9），讓分/受讓看奧林匹亞受讓。",
+        "reasoning": "GitHub 獨立運算：免費 API 戰績：HK Olimpija 近1場 1勝0和0敗、場均得 5.0、失 4.0、主場 1勝0和0敗（TheSportsDB）；Klagenfurt 近1場 0勝0和1敗、場均得 3.0、失 5.0、主場 0勝0和1敗（TheSportsDB）。戰績強度差使客勝機率調整 +3.7 個百分點（賠率去水客 32.2%／主 46.0%）。三方機率 客 35.9%／和 21.8%／主 42.3%，和局機率 21.8%，已逐場評估，未高於選邊故不選和局。預期得分 客 3.0／主 3.2，預計比分 3:4；大小分依預期總分 6.3 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
+        "prob": 0.4233,
+        "prob_away": 35.9,
         "prob_draw": 21.8,
-        "prob_home": 46.0,
+        "prob_home": 42.3,
         "spread": {
           "pick": "奧林匹亞受讓",
           "line": null,
@@ -1898,30 +2078,53 @@
         "total": {
           "pick": "大分",
           "threshold": 5.9,
-          "expected_total": 6.0,
-          "prob": 0.5098,
+          "expected_total": 6.3,
+          "prob": 0.5302,
           "note": "門檻為模型基準，非運彩官方盤口線"
         },
         "predicted_score": "3:4",
-        "expected_score": "2.7:3.3",
+        "expected_score": "3.0:3.2",
         "corners": null,
-        "basis": "資料基礎：台灣運彩賠率去水機率＋球類基準；免費 API 查過 NHL 官方 API、ESPN 公開 API、TheSportsDB 無可配對戰績，資料不足。",
+        "basis": "資料基礎：台灣運彩賠率去水機率＋TheSportsDB 真實戰績（查過：NHL 官方 API、ESPN 公開 API、TheSportsDB）。",
         "data_sources": {
-          "status": "none",
+          "status": "both",
           "checked_sources": [
             "NHL 官方 API",
             "ESPN 公開 API",
             "TheSportsDB"
           ],
-          "sources_used": [],
+          "sources_used": [
+            "TheSportsDB"
+          ],
           "away_en": "HK Olimpija",
           "home_en": "EC KAC",
-          "away": null,
-          "home": null,
-          "notes": [
-            "奧林匹亞（HK Olimpija）在查過的來源找不到可配對戰績",
-            "克拉根福KAC（EC KAC）在查過的來源找不到可配對戰績"
-          ]
+          "away": {
+            "team_en": "HK Olimpija",
+            "league": "Austrian ICE Hockey League",
+            "source": "TheSportsDB",
+            "games": 1,
+            "wins": 1,
+            "draws": 0,
+            "losses": 0,
+            "avg_for": 5.0,
+            "avg_against": 4.0,
+            "streak": "",
+            "summary": "HK Olimpija 近1場 1勝0和0敗、場均得 5.0、失 4.0、主場 1勝0和0敗（TheSportsDB）"
+          },
+          "home": {
+            "team_en": "Klagenfurt",
+            "league": "Austrian ICE Hockey League",
+            "source": "TheSportsDB",
+            "games": 1,
+            "wins": 0,
+            "draws": 0,
+            "losses": 1,
+            "avg_for": 3.0,
+            "avg_against": 5.0,
+            "streak": "",
+            "summary": "Klagenfurt 近1場 0勝0和1敗、場均得 3.0、失 5.0、主場 0勝0和1敗（TheSportsDB）"
+          },
+          "notes": []
         }
       },
       "cross_analysis": {
@@ -1929,7 +2132,7 @@
         "agree": true,
         "space_side": "home",
         "github_side": "home",
-        "prob_diff_pp": 2.0,
+        "prob_diff_pp": -1.7,
         "note": "兩邊同方向，列共識場次（信心加權呈現，實際效果靠對答案統計驗證，不保證提高勝率）。"
       },
       "source": {
@@ -2279,7 +2482,7 @@
         "pick": "多倫多馬里士主勝",
         "side": "home",
         "odds": 1.9,
-        "confidence": 41,
+        "confidence": 46,
         "period_scores": [
           {
             "label": "第1節",
@@ -2297,12 +2500,12 @@
             "home": 1
           }
         ],
-        "trend": "預期得分 2.9:3.0（總分約 5.9），獨贏看多倫多馬里士主勝（39.1%），大小分大分（門檻 5.9），讓分/受讓看夏洛特西洋棋受讓。",
-        "reasoning": "GitHub 獨立運算：免費 API 戰績：Toronto Maple Leafs 近42場 13勝7和22敗、場均得 2.79、失 3.36（NHL 官方 API）。戰績強度差使客勝機率調整 +3.1 個百分點（賠率去水客 34.9%／主 42.2%）。只有一邊查到戰績，另一邊資料不足，信心保守。三方機率 客 37.9%／和 22.9%／主 39.1%，和局機率 22.9%，已逐場評估，未高於選邊故不選和局。預期得分 客 2.9／主 3.0，預計比分 3:4；大小分依預期總分 5.9 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
-        "prob": 0.3914,
-        "prob_away": 37.9,
+        "trend": "預期得分 2.7:3.2（總分約 5.9），獨贏看多倫多馬里士主勝（41.5%），大小分大分（門檻 5.9），讓分/受讓看夏洛特西洋棋受讓。",
+        "reasoning": "GitHub 獨立運算：免費 API 戰績：Charlotte Checkers 近1場 0勝0和1敗、場均得 0.0、失 4.0、主場 0勝0和1敗（TheSportsDB）；Toronto Maple Leafs 近42場 13勝7和22敗、場均得 2.79、失 3.36（NHL 官方 API）。戰績強度差使客勝機率調整 +0.7 個百分點（賠率去水客 34.9%／主 42.2%）。三方機率 客 35.6%／和 22.9%／主 41.5%，和局機率 22.9%，已逐場評估，未高於選邊故不選和局。預期得分 客 2.7／主 3.2，預計比分 3:4；大小分依預期總分 5.9 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
+        "prob": 0.415,
+        "prob_away": 35.6,
         "prob_draw": 22.9,
-        "prob_home": 39.1,
+        "prob_home": 41.5,
         "spread": {
           "pick": "夏洛特西洋棋受讓",
           "line": null,
@@ -2312,26 +2515,39 @@
           "pick": "大分",
           "threshold": 5.9,
           "expected_total": 5.9,
-          "prob": 0.5002,
+          "prob": 0.5011,
           "note": "門檻為模型基準，非運彩官方盤口線"
         },
         "predicted_score": "3:4",
-        "expected_score": "2.9:3.0",
+        "expected_score": "2.7:3.2",
         "corners": null,
-        "basis": "資料基礎：台灣運彩賠率去水機率＋NHL 官方 API 真實戰績（查過：NHL 官方 API、ESPN 公開 API、TheSportsDB）。",
+        "basis": "資料基礎：台灣運彩賠率去水機率＋NHL 官方 API、TheSportsDB 真實戰績（查過：NHL 官方 API、ESPN 公開 API、TheSportsDB）。",
         "data_sources": {
-          "status": "one",
+          "status": "both",
           "checked_sources": [
             "NHL 官方 API",
             "ESPN 公開 API",
             "TheSportsDB"
           ],
           "sources_used": [
-            "NHL 官方 API"
+            "NHL 官方 API",
+            "TheSportsDB"
           ],
           "away_en": "Charlotte Checkers",
           "home_en": "Toronto Marlies",
-          "away": null,
+          "away": {
+            "team_en": "Charlotte Checkers",
+            "league": "American AHL",
+            "source": "TheSportsDB",
+            "games": 1,
+            "wins": 0,
+            "draws": 0,
+            "losses": 1,
+            "avg_for": 0.0,
+            "avg_against": 4.0,
+            "streak": "",
+            "summary": "Charlotte Checkers 近1場 0勝0和1敗、場均得 0.0、失 4.0、主場 0勝0和1敗（TheSportsDB）"
+          },
           "home": {
             "team_en": "Toronto Maple Leafs",
             "league": "NHL",
@@ -2345,9 +2561,7 @@
             "streak": "",
             "summary": "Toronto Maple Leafs 近42場 13勝7和22敗、場均得 2.79、失 3.36（NHL 官方 API）"
           },
-          "notes": [
-            "夏洛特西洋棋（Charlotte Checkers）在查過的來源找不到可配對戰績"
-          ]
+          "notes": []
         }
       },
       "cross_analysis": {
@@ -2355,7 +2569,7 @@
         "agree": false,
         "space_side": "away",
         "github_side": "home",
-        "prob_diff_pp": -0.9,
+        "prob_diff_pp": 1.5,
         "note": "兩邊方向不同，標出分歧，理由見兩邊各自說明。"
       },
       "source": {
@@ -2464,39 +2678,62 @@
         "pick": "格洛斯特主勝",
         "side": "home",
         "odds": 1.35,
-        "confidence": 51,
+        "confidence": 59,
         "period_scores": [],
-        "trend": "預期得分 1.0:1.5（總分約 2.5），獨贏看格洛斯特主勝（59.1%），讓分/受讓看布里斯托熊受讓。",
-        "reasoning": "GitHub 獨立運算：免費 API 查過 ESPN 公開 API、TheSportsDB，查不到可配對的公開戰績數字（布里斯托熊（Bristol Bears）在查過的來源找不到可配對戰績；格洛斯特（Gloucester Rugby）在查過的來源找不到可配對戰績），資料不足、信心壓低，不編造戰績。三方機率 客 36.3%／和 4.6%／主 59.1%，和局機率 4.6%，已逐場評估，未高於選邊故不選和局。預期得分 客 1.0／主 1.5，預計比分 1:1；大小分依預期總分 2.5 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
-        "prob": 0.5914,
-        "prob_away": 36.3,
+        "trend": "預期得分 4.6:3.2（總分約 7.8），獨贏看格洛斯特主勝（55.0%），讓分/受讓看布里斯托熊受讓。",
+        "reasoning": "GitHub 獨立運算：免費 API 戰績：Bristol Bears 近1場 1勝0和0敗、場均得 36.0、失 14.0、主場 1勝0和0敗（TheSportsDB）；Gloucester 近1場 0勝0和1敗、場均得 24.0、失 37.0、主場 0勝0和1敗（TheSportsDB）。戰績強度差使客勝機率調整 +4.1 個百分點（賠率去水客 36.3%／主 59.1%）。三方機率 客 40.4%／和 4.6%／主 55.0%，和局機率 4.6%，已逐場評估，未高於選邊故不選和局。預期得分 客 4.6／主 3.2，預計比分 5:3；大小分依預期總分 7.8 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
+        "prob": 0.5502,
+        "prob_away": 40.4,
         "prob_draw": 4.6,
-        "prob_home": 59.1,
+        "prob_home": 55.0,
         "spread": {
           "pick": "布里斯托熊受讓",
           "line": null,
           "note": "盤口線查不到，依預測分差方向估計，非官方線"
         },
         "total": null,
-        "predicted_score": "1:1",
-        "expected_score": "1.0:1.5",
+        "predicted_score": "5:3",
+        "expected_score": "4.6:3.2",
         "corners": null,
-        "basis": "資料基礎：台灣運彩賠率去水機率＋球類基準；免費 API 查過 ESPN 公開 API、TheSportsDB 無可配對戰績，資料不足。",
+        "basis": "資料基礎：台灣運彩賠率去水機率＋TheSportsDB 真實戰績（查過：ESPN 公開 API、TheSportsDB）。",
         "data_sources": {
-          "status": "none",
+          "status": "both",
           "checked_sources": [
             "ESPN 公開 API",
             "TheSportsDB"
           ],
-          "sources_used": [],
+          "sources_used": [
+            "TheSportsDB"
+          ],
           "away_en": "Bristol Bears",
           "home_en": "Gloucester Rugby",
-          "away": null,
-          "home": null,
-          "notes": [
-            "布里斯托熊（Bristol Bears）在查過的來源找不到可配對戰績",
-            "格洛斯特（Gloucester Rugby）在查過的來源找不到可配對戰績"
-          ]
+          "away": {
+            "team_en": "Bristol Bears",
+            "league": "English Prem Rugby",
+            "source": "TheSportsDB",
+            "games": 1,
+            "wins": 1,
+            "draws": 0,
+            "losses": 0,
+            "avg_for": 36.0,
+            "avg_against": 14.0,
+            "streak": "",
+            "summary": "Bristol Bears 近1場 1勝0和0敗、場均得 36.0、失 14.0、主場 1勝0和0敗（TheSportsDB）"
+          },
+          "home": {
+            "team_en": "Gloucester",
+            "league": "English Prem Rugby",
+            "source": "TheSportsDB",
+            "games": 1,
+            "wins": 0,
+            "draws": 0,
+            "losses": 1,
+            "avg_for": 24.0,
+            "avg_against": 37.0,
+            "streak": "",
+            "summary": "Gloucester 近1場 0勝0和1敗、場均得 24.0、失 37.0、主場 0勝0和1敗（TheSportsDB）"
+          },
+          "notes": []
         }
       },
       "cross_analysis": {
@@ -2504,7 +2741,7 @@
         "agree": true,
         "space_side": "home",
         "github_side": "home",
-        "prob_diff_pp": -1.9,
+        "prob_diff_pp": -6.0,
         "note": "兩邊同方向，列共識場次（信心加權呈現，實際效果靠對答案統計驗證，不保證提高勝率）。"
       },
       "source": {
@@ -5461,20 +5698,43 @@
         "available": false,
         "note": "清單未顯示獨贏賠率（未開/鎖盤），GitHub 無法獨立分析，不編造。",
         "data_sources": {
-          "status": "none",
+          "status": "both",
           "checked_sources": [
             "ESPN 公開 API",
             "TheSportsDB"
           ],
-          "sources_used": [],
+          "sources_used": [
+            "TheSportsDB"
+          ],
           "away_en": "Philadelphia 76ers",
           "home_en": "Milwaukee Bucks",
-          "away": null,
-          "home": null,
-          "notes": [
-            "費城76人（Philadelphia 76ers）在查過的來源找不到可配對戰績",
-            "密爾瓦基公鹿（Milwaukee Bucks）在查過的來源找不到可配對戰績"
-          ]
+          "away": {
+            "team_en": "Philadelphia 76ers",
+            "league": "NBA",
+            "source": "TheSportsDB",
+            "games": 1,
+            "wins": 0,
+            "draws": 0,
+            "losses": 1,
+            "avg_for": 97.0,
+            "avg_against": 124.0,
+            "streak": "",
+            "summary": "Philadelphia 76ers 近1場 0勝0和1敗、場均得 97.0、失 124.0、主場 0勝0和1敗（TheSportsDB）"
+          },
+          "home": {
+            "team_en": "Milwaukee Bucks",
+            "league": "NBA",
+            "source": "TheSportsDB",
+            "games": 1,
+            "wins": 0,
+            "draws": 0,
+            "losses": 1,
+            "avg_for": 96.0,
+            "avg_against": 104.0,
+            "streak": "",
+            "summary": "Milwaukee Bucks 近1場 0勝0和1敗、場均得 96.0、失 104.0、主場 0勝0和1敗（TheSportsDB）"
+          },
+          "notes": []
         }
       },
       "cross_analysis": {
@@ -5807,20 +6067,43 @@
         "available": false,
         "note": "清單未顯示獨贏賠率（未開/鎖盤），GitHub 無法獨立分析，不編造。",
         "data_sources": {
-          "status": "none",
+          "status": "both",
           "checked_sources": [
             "ESPN 公開 API",
             "TheSportsDB"
           ],
-          "sources_used": [],
+          "sources_used": [
+            "TheSportsDB"
+          ],
           "away_en": "Dallas Mavericks",
           "home_en": "Houston Rockets",
-          "away": null,
-          "home": null,
-          "notes": [
-            "達拉斯獨行俠（Dallas Mavericks）在查過的來源找不到可配對戰績",
-            "休士頓火箭（Houston Rockets）在查過的來源找不到可配對戰績"
-          ]
+          "away": {
+            "team_en": "Dallas Mavericks",
+            "league": "NBA",
+            "source": "TheSportsDB",
+            "games": 1,
+            "wins": 1,
+            "draws": 0,
+            "losses": 0,
+            "avg_for": 115.0,
+            "avg_against": 99.0,
+            "streak": "",
+            "summary": "Dallas Mavericks 近1場 1勝0和0敗、場均得 115.0、失 99.0、主場 1勝0和0敗（TheSportsDB）"
+          },
+          "home": {
+            "team_en": "Houston Rockets",
+            "league": "NBA",
+            "source": "TheSportsDB",
+            "games": 1,
+            "wins": 0,
+            "draws": 0,
+            "losses": 1,
+            "avg_for": 102.0,
+            "avg_against": 119.0,
+            "streak": "",
+            "summary": "Houston Rockets 近1場 0勝0和1敗、場均得 102.0、失 119.0、主場 0勝0和1敗（TheSportsDB）"
+          },
+          "notes": []
         }
       },
       "cross_analysis": {
