@@ -160,8 +160,8 @@ def github_analyze(m):
     base_away, base_home = SPORT_BASELINE.get(sport, (1.2, 1.3))
     edge = prob.get("home", 0) - prob.get("away", 0)
     scale = max(base_home, base_away)
-    exp_away = max(0.0, base_away - edge * scale * 0.55)
-    exp_home = max(0.0, base_home + edge * scale * 0.55)
+    exp_away = max(0.0, base_away - edge * scale * 1.2)
+    exp_home = max(0.0, base_home + edge * scale * 1.2)
     if sport in ("足球", "五人制足球", "冰球", "棒球"):
         score = f"{round(exp_away)}:{round(exp_home)}"
     elif sport in ("網球", "排球", "飛鏢"):
@@ -185,7 +185,39 @@ def github_analyze(m):
         est = round(8.5 + total_exp * 0.65, 1)
         corners = {"pick": "大角球" if est >= 9.9 else "小角球", "estimated_total": est,
                    "line": None, "note": "模型估算，非運彩官方角球盤口"}
+    conf = int(round(max(25, min(85, probs[best] * 100))))
+    periods = []
+    if sport in ("足球", "五人制足球"):
+        periods = [{"label": "上半場", "away": round(exp_away*0.45), "home": round(exp_home*0.45)},
+                   {"label": "下半場", "away": max(0, round(exp_away)-round(exp_away*0.45)),
+                    "home": max(0, round(exp_home)-round(exp_home*0.45))}]
+    elif sport in ("籃球", "美式足球"):
+        periods = [{"label": f"第{i}節", "away": round(exp_away/4), "home": round(exp_home/4)} for i in range(1, 5)]
+    elif sport == "冰球":
+        periods = [{"label": f"第{i}節", "away": round(exp_away/3), "home": round(exp_home/3)} for i in range(1, 4)]
+    elif sport in ("網球", "排球", "飛鏢"):
+        periods = [{"label": f"第{i}盤" if sport == "網球" else f"第{i}局",
+                    "away": 6 if sport == "網球" and exp_away > exp_home else (4 if sport == "網球" else round(exp_away)),
+                    "home": 6 if sport == "網球" and exp_home >= exp_away else (4 if sport == "網球" else round(exp_home))}
+                   for i in (1, 2)]
+    draw_note = ""
+    if "draw" in prob:
+        draw_note = f"和局機率 {prob['draw']*100:.1f}%，已逐場評估" + ("，為最高機率故選和局。" if side == "draw" else "，未高於選邊故不選和局。")
+    trend = (f"預期得分 {exp_away:.1f}:{exp_home:.1f}（總分約 {total_exp:.1f}），"
+             f"獨贏看{pick}（{probs[best]*100:.1f}%）"
+             + (f"，大小分{total_pick['pick']}（門檻 {threshold}）" if total_pick else "")
+             + f"，讓分/受讓看{spread_pick['pick']}。")
+    reasoning = (f"GitHub 獨立運算：運彩賠率去水後三方機率 客 {prob.get('away',0)*100:.1f}%"
+                 + (f"／和 {prob['draw']*100:.1f}%" if "draw" in prob else "")
+                 + f"／主 {prob.get('home',0)*100:.1f}%，{draw_note}"
+                 f"依球類基準與機率差推估預期得分 客 {exp_away:.1f}／主 {exp_home:.1f}，"
+                 f"預計比分 {score}；大小分依預期總分 {total_exp:.1f} 相對門檻選邊；"
+                 f"讓分/受讓依預測分差方向（盤口線查不到，非官方線）。"
+                 f"資料基礎：僅運彩賠率去水機率＋球類基準，未查到可引用的公開戰績數字，"
+                 f"資料不足、信心壓低，不宣稱有戰績數據分析。")
     return {"available": True, "pick": pick, "side": side, "odds": pick_odds,
+            "confidence": conf, "period_scores": periods, "trend": trend,
+            "reasoning": reasoning,
             "prob": round(probs[best], 4),
             "prob_away": round(prob.get("away", 0) * 100, 1),
             "prob_draw": round(prob["draw"] * 100, 1) if "draw" in prob else None,
