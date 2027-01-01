@@ -1,18 +1,18 @@
 {
-  "generated_at": "2027-01-01T13:04:12.025166+08:00",
+  "generated_at": "2027-01-01T13:07:33.229268+08:00",
   "verification": {
-    "status": "rejected",
+    "status": "verified",
     "note": "",
-    "checked_at": "2027-01-01T13:04:12.025166+08:00",
-    "verified_count": 0,
-    "rejected_count": 1,
-    "rejected": [
-      {
-        "event_id": null,
-        "reason": "整批拒絕：sports_present ['排球', '足球', '籃球', '飛鏢', '網球'] 與清單球類 ['籃球', '網球', '足球', '飛鏢'] 不一致"
-      }
-    ],
-    "sports_counts": {},
+    "checked_at": "2027-01-01T13:07:33.229268+08:00",
+    "verified_count": 28,
+    "rejected_count": 0,
+    "rejected": [],
+    "sports_counts": {
+      "足球": 20,
+      "籃球": 4,
+      "飛鏢": 2,
+      "網球": 2
+    },
     "source": "台灣運彩 sportslottery.com.tw",
     "source_url": "https://www.sportslottery.com.tw/sportsbook/daily-coupons",
     "verified_date": "2027-01-01",
@@ -65,5 +65,1538 @@
       "hits": 0
     }
   },
-  "games": []
+  "games": [
+    {
+      "event_id": "1043",
+      "sport": "足球",
+      "league": "",
+      "country": "",
+      "commence_time": "2027-01-01T13:30:00+08:00",
+      "home_team": "北區",
+      "away_team": "東方",
+      "confidence_tier": "跳過",
+      "source": {
+        "verified_taiwan_sportslottery": true,
+        "source_url": "https://www.sportslottery.com.tw/sportsbook/daily-coupons",
+        "batch_id": "2027-01-01-noon-1253",
+        "fetched_at": "2027-01-01T12:54:00+08:00",
+        "odds_snapshot": {
+          "home": 1.6,
+          "draw": 3.3,
+          "away": 3.1
+        }
+      },
+      "markets": {
+        "moneyline": {
+          "pick": "北區 主勝",
+          "odds": 1.6,
+          "prob": 0.4998,
+          "note": "台灣運彩賠率去水估計"
+        },
+        "spread": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源讓分線，不編造"
+        },
+        "total": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源大小分線，不編造"
+        },
+        "corners": {
+          "line": 9.5,
+          "pick": "大 9.5 角球",
+          "est_total": 10.2,
+          "prob": 0.56,
+          "note": "模型基準 9.5，非運彩官方角球盤口"
+        },
+        "correct_score": {
+          "pick": "1-0",
+          "prob": 0.132,
+          "note": "模型估算（非運彩盤口）xG 主 1.69 / 客 0.86"
+        }
+      },
+      "settled": false,
+      "result": null
+    },
+    {
+      "event_id": "1046",
+      "sport": "足球",
+      "league": "",
+      "country": "",
+      "commence_time": "2027-01-01T14:00:00+08:00",
+      "home_team": "傑志",
+      "away_team": "理文",
+      "confidence_tier": "跳過",
+      "source": {
+        "verified_taiwan_sportslottery": true,
+        "source_url": "https://www.sportslottery.com.tw/sportsbook/daily-coupons",
+        "batch_id": "2027-01-01-noon-1253",
+        "fetched_at": "2027-01-01T12:54:00+08:00",
+        "odds_snapshot": {
+          "home": 1.65,
+          "draw": 3.5,
+          "away": 3.65
+        }
+      },
+      "markets": {
+        "moneyline": {
+          "pick": "傑志 主勝",
+          "odds": 1.65,
+          "prob": 0.5199,
+          "note": "台灣運彩賠率去水估計"
+        },
+        "spread": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源讓分線，不編造"
+        },
+        "total": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源大小分線，不編造"
+        },
+        "corners": {
+          "line": 9.5,
+          "pick": "大 9.5 角球",
+          "est_total": 10.2,
+          "prob": 0.56,
+          "note": "模型基準 9.5，非運彩官方角球盤口"
+        },
+        "correct_score": {
+          "pick": "1-0",
+          "prob": 0.1353,
+          "note": "模型估算（非運彩盤口）xG 主 1.75 / 客 0.81"
+        }
+      },
+      "settled": false,
+      "result": null
+    },
+    {
+      "event_id": "1049",
+      "sport": "足球",
+      "league": "",
+      "country": "",
+      "commence_time": "2027-01-01T14:30:00+08:00",
+      "home_team": "大埔",
+      "away_team": "南華",
+      "confidence_tier": "高信心",
+      "source": {
+        "verified_taiwan_sportslottery": true,
+        "source_url": "https://www.sportslottery.com.tw/sportsbook/daily-coupons",
+        "batch_id": "2027-01-01-noon-1253",
+        "fetched_at": "2027-01-01T12:54:00+08:00",
+        "odds_snapshot": {
+          "home": 1.17,
+          "draw": 5.1,
+          "away": 7.4
+        }
+      },
+      "markets": {
+        "moneyline": {
+          "pick": "大埔 主勝",
+          "odds": 1.17,
+          "prob": 0.7207,
+          "note": "台灣運彩賠率去水估計"
+        },
+        "spread": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源讓分線，不編造"
+        },
+        "total": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源大小分線，不編造"
+        },
+        "corners": {
+          "line": 9.5,
+          "pick": "大 9.5 角球",
+          "est_total": 10.3,
+          "prob": 0.56,
+          "note": "模型基準 9.5，非運彩官方角球盤口"
+        },
+        "correct_score": {
+          "pick": "2-0",
+          "prob": 0.1626,
+          "note": "模型估算（非運彩盤口）xG 主 2.2 / 客 0.5"
+        }
+      },
+      "settled": false,
+      "result": null
+    },
+    {
+      "event_id": "1069",
+      "sport": "足球",
+      "league": "",
+      "country": "",
+      "commence_time": "2027-01-01T15:00:00+08:00",
+      "home_team": "傑志青年隊",
+      "away_team": "傑志青年隊(女)",
+      "confidence_tier": "高信心",
+      "source": {
+        "verified_taiwan_sportslottery": true,
+        "source_url": "https://www.sportslottery.com.tw/sportsbook/daily-coupons",
+        "batch_id": "2027-01-01-noon-1253",
+        "fetched_at": "2027-01-01T12:54:00+08:00",
+        "odds_snapshot": {
+          "home": 1.01,
+          "draw": 8.6,
+          "away": 16.0
+        }
+      },
+      "markets": {
+        "moneyline": {
+          "pick": "傑志青年隊 主勝",
+          "odds": 1.01,
+          "prob": 0.8471,
+          "note": "台灣運彩賠率去水估計"
+        },
+        "spread": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源讓分線，不編造"
+        },
+        "total": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源大小分線，不編造"
+        },
+        "corners": {
+          "line": 9.5,
+          "pick": "大 9.5 角球",
+          "est_total": 10.4,
+          "prob": 0.56,
+          "note": "模型基準 9.5，非運彩官方角球盤口"
+        },
+        "correct_score": {
+          "pick": "2-0",
+          "prob": 0.1568,
+          "note": "模型估算（非運彩盤口）xG 主 2.46 / 客 0.5"
+        }
+      },
+      "settled": false,
+      "result": null
+    },
+    {
+      "event_id": "1072",
+      "sport": "足球",
+      "league": "",
+      "country": "",
+      "commence_time": "2027-01-01T15:00:00+08:00",
+      "home_team": "重慶銅梁龍U17",
+      "away_team": "廣東廣州豹U17",
+      "confidence_tier": "觀望",
+      "source": {
+        "verified_taiwan_sportslottery": true,
+        "source_url": "https://www.sportslottery.com.tw/sportsbook/daily-coupons",
+        "batch_id": "2027-01-01-noon-1253",
+        "fetched_at": "2027-01-01T12:54:00+08:00",
+        "odds_snapshot": {
+          "home": 1.42,
+          "draw": 3.75,
+          "away": 4.9
+        }
+      },
+      "markets": {
+        "moneyline": {
+          "pick": "重慶銅梁龍U17 主勝",
+          "odds": 1.42,
+          "prob": 0.5994,
+          "note": "台灣運彩賠率去水估計"
+        },
+        "spread": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源讓分線，不編造"
+        },
+        "total": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源大小分線，不編造"
+        },
+        "corners": {
+          "line": 9.5,
+          "pick": "大 9.5 角球",
+          "est_total": 10.2,
+          "prob": 0.56,
+          "note": "模型基準 9.5，非運彩官方角球盤口"
+        },
+        "correct_score": {
+          "pick": "1-0",
+          "prob": 0.1463,
+          "note": "模型估算（非運彩盤口）xG 主 1.95 / 客 0.64"
+        }
+      },
+      "settled": false,
+      "result": null
+    },
+    {
+      "event_id": "1075",
+      "sport": "足球",
+      "league": "",
+      "country": "",
+      "commence_time": "2027-01-01T15:00:00+08:00",
+      "home_team": "浙江職業U17",
+      "away_team": "石家莊功夫U17",
+      "confidence_tier": "跳過",
+      "source": {
+        "verified_taiwan_sportslottery": true,
+        "source_url": "https://www.sportslottery.com.tw/sportsbook/daily-coupons",
+        "batch_id": "2027-01-01-noon-1253",
+        "fetched_at": "2027-01-01T12:54:00+08:00",
+        "odds_snapshot": {
+          "home": 1.68,
+          "draw": 3.5,
+          "away": 3.55
+        }
+      },
+      "markets": {
+        "moneyline": {
+          "pick": "浙江職業U17 主勝",
+          "odds": 1.68,
+          "prob": 0.512,
+          "note": "台灣運彩賠率去水估計"
+        },
+        "spread": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源讓分線，不編造"
+        },
+        "total": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源大小分線，不編造"
+        },
+        "corners": {
+          "line": 9.5,
+          "pick": "大 9.5 角球",
+          "est_total": 10.2,
+          "prob": 0.56,
+          "note": "模型基準 9.5，非運彩官方角球盤口"
+        },
+        "correct_score": {
+          "pick": "1-0",
+          "prob": 0.1337,
+          "note": "模型估算（非運彩盤口）xG 主 1.73 / 客 0.83"
+        }
+      },
+      "settled": false,
+      "result": null
+    },
+    {
+      "event_id": "1081",
+      "sport": "足球",
+      "league": "",
+      "country": "",
+      "commence_time": "2027-01-01T15:00:00+08:00",
+      "home_team": "青島海牛U17",
+      "away_team": "大連英博U17",
+      "confidence_tier": "高信心",
+      "source": {
+        "verified_taiwan_sportslottery": true,
+        "source_url": "https://www.sportslottery.com.tw/sportsbook/daily-coupons",
+        "batch_id": "2027-01-01-noon-1253",
+        "fetched_at": "2027-01-01T12:54:00+08:00",
+        "odds_snapshot": {
+          "home": 4.85,
+          "draw": 4.1,
+          "away": 1.4
+        }
+      },
+      "markets": {
+        "moneyline": {
+          "pick": "大連英博U17 客勝",
+          "odds": 1.4,
+          "prob": 0.6135,
+          "note": "台灣運彩賠率去水估計"
+        },
+        "spread": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源讓分線，不編造"
+        },
+        "total": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源大小分線，不編造"
+        },
+        "corners": {
+          "line": 9.5,
+          "pick": "大 9.5 角球",
+          "est_total": 10.1,
+          "prob": 0.56,
+          "note": "模型基準 9.5，非運彩官方角球盤口"
+        },
+        "correct_score": {
+          "pick": "0-1",
+          "prob": 0.15,
+          "note": "模型估算（非運彩盤口）xG 主 0.74 / 客 1.67"
+        }
+      },
+      "settled": false,
+      "result": null
+    },
+    {
+      "event_id": "1084",
+      "sport": "足球",
+      "league": "",
+      "country": "",
+      "commence_time": "2027-01-01T15:00:00+08:00",
+      "home_team": "山東泰山U17",
+      "away_team": "河北隊U17",
+      "confidence_tier": "高信心",
+      "source": {
+        "verified_taiwan_sportslottery": true,
+        "source_url": "https://www.sportslottery.com.tw/sportsbook/daily-coupons",
+        "batch_id": "2027-01-01-noon-1253",
+        "fetched_at": "2027-01-01T12:54:00+08:00",
+        "odds_snapshot": {
+          "home": 1.11,
+          "draw": 6.3,
+          "away": 9.2
+        }
+      },
+      "markets": {
+        "moneyline": {
+          "pick": "山東泰山U17 主勝",
+          "odds": 1.11,
+          "prob": 0.7711,
+          "note": "台灣運彩賠率去水估計"
+        },
+        "spread": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源讓分線，不編造"
+        },
+        "total": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源大小分線，不編造"
+        },
+        "corners": {
+          "line": 9.5,
+          "pick": "大 9.5 角球",
+          "est_total": 10.3,
+          "prob": 0.56,
+          "note": "模型基準 9.5，非運彩官方角球盤口"
+        },
+        "correct_score": {
+          "pick": "2-0",
+          "prob": 0.1608,
+          "note": "模型估算（非運彩盤口）xG 主 2.3 / 客 0.5"
+        }
+      },
+      "settled": false,
+      "result": null
+    },
+    {
+      "event_id": "1087",
+      "sport": "足球",
+      "league": "",
+      "country": "",
+      "commence_time": "2027-01-01T15:00:00+08:00",
+      "home_team": "武漢三鎮U17",
+      "away_team": "河南隊U17",
+      "confidence_tier": "高信心",
+      "source": {
+        "verified_taiwan_sportslottery": true,
+        "source_url": "https://www.sportslottery.com.tw/sportsbook/daily-coupons",
+        "batch_id": "2027-01-01-noon-1253",
+        "fetched_at": "2027-01-01T12:54:00+08:00",
+        "odds_snapshot": {
+          "home": 1.33,
+          "draw": 4.35,
+          "away": 5.9
+        }
+      },
+      "markets": {
+        "moneyline": {
+          "pick": "武漢三鎮U17 主勝",
+          "odds": 1.33,
+          "prob": 0.6531,
+          "note": "台灣運彩賠率去水估計"
+        },
+        "spread": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源讓分線，不編造"
+        },
+        "total": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源大小分線，不編造"
+        },
+        "corners": {
+          "line": 9.5,
+          "pick": "大 9.5 角球",
+          "est_total": 10.2,
+          "prob": 0.56,
+          "note": "模型基準 9.5，非運彩官方角球盤口"
+        },
+        "correct_score": {
+          "pick": "2-0",
+          "prob": 0.1576,
+          "note": "模型估算（非運彩盤口）xG 主 2.06 / 客 0.54"
+        }
+      },
+      "settled": false,
+      "result": null
+    },
+    {
+      "event_id": "1090",
+      "sport": "足球",
+      "league": "",
+      "country": "",
+      "commence_time": "2027-01-01T15:00:00+08:00",
+      "home_team": "長春亞泰U17",
+      "away_team": "深圳新鵬城U17",
+      "confidence_tier": "觀望",
+      "source": {
+        "verified_taiwan_sportslottery": true,
+        "source_url": "https://www.sportslottery.com.tw/sportsbook/daily-coupons",
+        "batch_id": "2027-01-01-noon-1253",
+        "fetched_at": "2027-01-01T12:54:00+08:00",
+        "odds_snapshot": {
+          "home": 3.8,
+          "draw": 3.95,
+          "away": 1.57
+        }
+      },
+      "markets": {
+        "moneyline": {
+          "pick": "深圳新鵬城U17 客勝",
+          "odds": 1.57,
+          "prob": 0.5523,
+          "note": "台灣運彩賠率去水估計"
+        },
+        "spread": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源讓分線，不編造"
+        },
+        "total": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源大小分線，不編造"
+        },
+        "corners": {
+          "line": 9.5,
+          "pick": "大 9.5 角球",
+          "est_total": 10.1,
+          "prob": 0.56,
+          "note": "模型基準 9.5，非運彩官方角球盤口"
+        },
+        "correct_score": {
+          "pick": "0-1",
+          "prob": 0.1342,
+          "note": "模型估算（非運彩盤口）xG 主 0.9 / 客 1.54"
+        }
+      },
+      "settled": false,
+      "result": null
+    },
+    {
+      "event_id": "1093",
+      "sport": "足球",
+      "league": "",
+      "country": "",
+      "commence_time": "2027-01-01T15:00:00+08:00",
+      "home_team": "上海申花U17",
+      "away_team": "天津津門虎U17",
+      "confidence_tier": "高信心",
+      "source": {
+        "verified_taiwan_sportslottery": true,
+        "source_url": "https://www.sportslottery.com.tw/sportsbook/daily-coupons",
+        "batch_id": "2027-01-01-noon-1253",
+        "fetched_at": "2027-01-01T12:54:00+08:00",
+        "odds_snapshot": {
+          "home": 1.27,
+          "draw": 4.7,
+          "away": 6.4
+        }
+      },
+      "markets": {
+        "moneyline": {
+          "pick": "上海申花U17 主勝",
+          "odds": 1.27,
+          "prob": 0.6809,
+          "note": "台灣運彩賠率去水估計"
+        },
+        "spread": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源讓分線，不編造"
+        },
+        "total": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源大小分線，不編造"
+        },
+        "corners": {
+          "line": 9.5,
+          "pick": "大 9.5 角球",
+          "est_total": 10.2,
+          "prob": 0.56,
+          "note": "模型基準 9.5，非運彩官方角球盤口"
+        },
+        "correct_score": {
+          "pick": "2-0",
+          "prob": 0.1637,
+          "note": "模型估算（非運彩盤口）xG 主 2.11 / 客 0.5"
+        }
+      },
+      "settled": false,
+      "result": null
+    },
+    {
+      "event_id": "1096",
+      "sport": "足球",
+      "league": "",
+      "country": "",
+      "commence_time": "2027-01-01T15:00:00+08:00",
+      "home_team": "北京國安U17",
+      "away_team": "成都蓉城U17",
+      "confidence_tier": "跳過",
+      "source": {
+        "verified_taiwan_sportslottery": true,
+        "source_url": "https://www.sportslottery.com.tw/sportsbook/daily-coupons",
+        "batch_id": "2027-01-01-noon-1253",
+        "fetched_at": "2027-01-01T12:54:00+08:00",
+        "odds_snapshot": {
+          "home": 2.3,
+          "draw": 3.4,
+          "away": 2.35
+        }
+      },
+      "markets": {
+        "moneyline": {
+          "pick": "北京國安U17 主勝",
+          "odds": 2.3,
+          "prob": 0.3766,
+          "note": "台灣運彩賠率去水估計"
+        },
+        "spread": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源讓分線，不編造"
+        },
+        "total": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源大小分線，不編造"
+        },
+        "corners": {
+          "line": 9.5,
+          "pick": "大 9.5 角球",
+          "est_total": 10.1,
+          "prob": 0.56,
+          "note": "模型基準 9.5，非運彩官方角球盤口"
+        },
+        "correct_score": {
+          "pick": "1-1",
+          "prob": 0.1273,
+          "note": "模型估算（非運彩盤口）xG 主 1.36 / 客 1.14"
+        }
+      },
+      "settled": false,
+      "result": null
+    },
+    {
+      "event_id": "1099",
+      "sport": "足球",
+      "league": "",
+      "country": "",
+      "commence_time": "2027-01-01T15:00:00+08:00",
+      "home_team": "上海海港U17",
+      "away_team": "青島西海岸U17",
+      "confidence_tier": "觀望",
+      "source": {
+        "verified_taiwan_sportslottery": true,
+        "source_url": "https://www.sportslottery.com.tw/sportsbook/daily-coupons",
+        "batch_id": "2027-01-01-noon-1253",
+        "fetched_at": "2027-01-01T12:54:00+08:00",
+        "odds_snapshot": {
+          "home": 1.65,
+          "draw": 3.7,
+          "away": 3.55
+        }
+      },
+      "markets": {
+        "moneyline": {
+          "pick": "上海海港U17 主勝",
+          "odds": 1.65,
+          "prob": 0.5234,
+          "note": "台灣運彩賠率去水估計"
+        },
+        "spread": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源讓分線，不編造"
+        },
+        "total": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源大小分線，不編造"
+        },
+        "corners": {
+          "line": 9.5,
+          "pick": "大 9.5 角球",
+          "est_total": 10.2,
+          "prob": 0.56,
+          "note": "模型基準 9.5，非運彩官方角球盤口"
+        },
+        "correct_score": {
+          "pick": "1-0",
+          "prob": 0.1359,
+          "note": "模型估算（非運彩盤口）xG 主 1.74 / 客 0.81"
+        }
+      },
+      "settled": false,
+      "result": null
+    },
+    {
+      "event_id": "1102",
+      "sport": "足球",
+      "league": "",
+      "country": "",
+      "commence_time": "2027-01-01T15:00:00+08:00",
+      "home_team": "梅州客家U17",
+      "away_team": "陝西聯合U17",
+      "confidence_tier": "觀望",
+      "source": {
+        "verified_taiwan_sportslottery": true,
+        "source_url": "https://www.sportslottery.com.tw/sportsbook/daily-coupons",
+        "batch_id": "2027-01-01-noon-1253",
+        "fetched_at": "2027-01-01T12:54:00+08:00",
+        "odds_snapshot": {
+          "home": 1.44,
+          "draw": 3.85,
+          "away": 4.85
+        }
+      },
+      "markets": {
+        "moneyline": {
+          "pick": "梅州客家U17 主勝",
+          "odds": 1.44,
+          "prob": 0.5985,
+          "note": "台灣運彩賠率去水估計"
+        },
+        "spread": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源讓分線，不編造"
+        },
+        "total": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源大小分線，不編造"
+        },
+        "corners": {
+          "line": 9.5,
+          "pick": "大 9.5 角球",
+          "est_total": 10.2,
+          "prob": 0.56,
+          "note": "模型基準 9.5，非運彩官方角球盤口"
+        },
+        "correct_score": {
+          "pick": "1-0",
+          "prob": 0.1455,
+          "note": "模型估算（非運彩盤口）xG 主 1.94 / 客 0.65"
+        }
+      },
+      "settled": false,
+      "result": null
+    },
+    {
+      "event_id": "1105",
+      "sport": "足球",
+      "league": "",
+      "country": "",
+      "commence_time": "2027-01-01T15:00:00+08:00",
+      "home_team": "雲南玉昆U17",
+      "away_team": "遼寧鐵人U17",
+      "confidence_tier": "跳過",
+      "source": {
+        "verified_taiwan_sportslottery": true,
+        "source_url": "https://www.sportslottery.com.tw/sportsbook/daily-coupons",
+        "batch_id": "2027-01-01-noon-1253",
+        "fetched_at": "2027-01-01T12:54:00+08:00",
+        "odds_snapshot": {
+          "home": 2.6,
+          "draw": 3.4,
+          "away": 2.1
+        }
+      },
+      "markets": {
+        "moneyline": {
+          "pick": "遼寧鐵人U17 客勝",
+          "odds": 2.1,
+          "prob": 0.4123,
+          "note": "台灣運彩賠率去水估計"
+        },
+        "spread": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源讓分線，不編造"
+        },
+        "total": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源大小分線，不編造"
+        },
+        "corners": {
+          "line": 9.5,
+          "pick": "大 9.5 角球",
+          "est_total": 10.1,
+          "prob": 0.56,
+          "note": "模型基準 9.5，非運彩官方角球盤口"
+        },
+        "correct_score": {
+          "pick": "1-1",
+          "prob": 0.1285,
+          "note": "模型估算（非運彩盤口）xG 主 1.24 / 客 1.25"
+        }
+      },
+      "settled": false,
+      "result": null
+    },
+    {
+      "event_id": "1108",
+      "sport": "足球",
+      "league": "",
+      "country": "",
+      "commence_time": "2027-01-01T15:00:00+08:00",
+      "home_team": "武漢江城U17",
+      "away_team": "南京城市U17",
+      "confidence_tier": "高信心",
+      "source": {
+        "verified_taiwan_sportslottery": true,
+        "source_url": "https://www.sportslottery.com.tw/sportsbook/daily-coupons",
+        "batch_id": "2027-01-01-noon-1253",
+        "fetched_at": "2027-01-01T12:54:00+08:00",
+        "odds_snapshot": {
+          "home": 6.8,
+          "draw": 5.1,
+          "away": 1.22
+        }
+      },
+      "markets": {
+        "moneyline": {
+          "pick": "南京城市U17 客勝",
+          "odds": 1.22,
+          "prob": 0.7049,
+          "note": "台灣運彩賠率去水估計"
+        },
+        "spread": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源讓分線，不編造"
+        },
+        "total": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源大小分線，不編造"
+        },
+        "corners": {
+          "line": 9.5,
+          "pick": "大 9.5 角球",
+          "est_total": 10.1,
+          "prob": 0.56,
+          "note": "模型基準 9.5，非運彩官方角球盤口"
+        },
+        "correct_score": {
+          "pick": "0-1",
+          "prob": 0.1604,
+          "note": "模型估算（非運彩盤口）xG 主 0.6 / 客 1.84"
+        }
+      },
+      "settled": false,
+      "result": null
+    },
+    {
+      "event_id": "1052",
+      "sport": "足球",
+      "league": "",
+      "country": "",
+      "commence_time": "2027-01-01T15:30:00+08:00",
+      "home_team": "澳科精英",
+      "away_team": "澳門賓菲加",
+      "confidence_tier": "觀望",
+      "source": {
+        "verified_taiwan_sportslottery": true,
+        "source_url": "https://www.sportslottery.com.tw/sportsbook/daily-coupons",
+        "batch_id": "2027-01-01-noon-1253",
+        "fetched_at": "2027-01-01T12:54:00+08:00",
+        "odds_snapshot": {
+          "home": 1.65,
+          "draw": 3.65,
+          "away": 3.6
+        }
+      },
+      "markets": {
+        "moneyline": {
+          "pick": "澳科精英 主勝",
+          "odds": 1.65,
+          "prob": 0.5235,
+          "note": "台灣運彩賠率去水估計"
+        },
+        "spread": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源讓分線，不編造"
+        },
+        "total": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源大小分線，不編造"
+        },
+        "corners": {
+          "line": 9.5,
+          "pick": "大 9.5 角球",
+          "est_total": 10.2,
+          "prob": 0.56,
+          "note": "模型基準 9.5，非運彩官方角球盤口"
+        },
+        "correct_score": {
+          "pick": "1-0",
+          "prob": 0.1353,
+          "note": "模型估算（非運彩盤口）xG 主 1.75 / 客 0.81"
+        }
+      },
+      "settled": false,
+      "result": null
+    },
+    {
+      "event_id": "1055",
+      "sport": "足球",
+      "league": "",
+      "country": "",
+      "commence_time": "2027-01-01T15:30:00+08:00",
+      "home_team": "加義",
+      "away_team": "青鋒",
+      "confidence_tier": "高信心",
+      "source": {
+        "verified_taiwan_sportslottery": true,
+        "source_url": "https://www.sportslottery.com.tw/sportsbook/daily-coupons",
+        "batch_id": "2027-01-01-noon-1253",
+        "fetched_at": "2027-01-01T12:54:00+08:00",
+        "odds_snapshot": {
+          "home": 6.5,
+          "draw": 4.9,
+          "away": 1.23
+        }
+      },
+      "markets": {
+        "moneyline": {
+          "pick": "青鋒 客勝",
+          "odds": 1.23,
+          "prob": 0.6943,
+          "note": "台灣運彩賠率去水估計"
+        },
+        "spread": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源讓分線，不編造"
+        },
+        "total": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源大小分線，不編造"
+        },
+        "corners": {
+          "line": 9.5,
+          "pick": "大 9.5 角球",
+          "est_total": 10.1,
+          "prob": 0.56,
+          "note": "模型基準 9.5，非運彩官方角球盤口"
+        },
+        "correct_score": {
+          "pick": "0-1",
+          "prob": 0.1611,
+          "note": "模型估算（非運彩盤口）xG 主 0.6 / 客 1.83"
+        }
+      },
+      "settled": false,
+      "result": null
+    },
+    {
+      "event_id": "1058",
+      "sport": "足球",
+      "league": "",
+      "country": "",
+      "commence_time": "2027-01-01T18:30:00+08:00",
+      "home_team": "銘傳大學",
+      "away_team": "新北航源FC",
+      "confidence_tier": "高信心",
+      "source": {
+        "verified_taiwan_sportslottery": true,
+        "source_url": "https://www.sportslottery.com.tw/sportsbook/daily-coupons",
+        "batch_id": "2027-01-01-noon-1253",
+        "fetched_at": "2027-01-01T12:54:00+08:00",
+        "odds_snapshot": {
+          "home": 11.0,
+          "draw": 7.3,
+          "away": 1.08
+        }
+      },
+      "markets": {
+        "moneyline": {
+          "pick": "新北航源FC 客勝",
+          "odds": 1.08,
+          "prob": 0.8025,
+          "note": "台灣運彩賠率去水估計"
+        },
+        "spread": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源讓分線，不編造"
+        },
+        "total": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源大小分線，不編造"
+        },
+        "corners": {
+          "line": 9.5,
+          "pick": "大 9.5 角球",
+          "est_total": 10.2,
+          "prob": 0.56,
+          "note": "模型基準 9.5，非運彩官方角球盤口"
+        },
+        "correct_score": {
+          "pick": "0-2",
+          "prob": 0.1485,
+          "note": "模型估算（非運彩盤口）xG 主 0.6 / 客 2.02"
+        }
+      },
+      "settled": false,
+      "result": null
+    },
+    {
+      "event_id": "1103",
+      "sport": "足球",
+      "league": "",
+      "country": "",
+      "commence_time": "2027-01-01T18:30:00+08:00",
+      "home_team": "台北競技",
+      "away_team": "台中磐石",
+      "confidence_tier": "觀望",
+      "source": {
+        "verified_taiwan_sportslottery": true,
+        "source_url": "https://www.sportslottery.com.tw/sportsbook/daily-coupons",
+        "batch_id": "2027-01-01-noon-1253",
+        "fetched_at": "2027-01-01T12:54:00+08:00",
+        "odds_snapshot": {
+          "home": 4.05,
+          "draw": 3.6,
+          "away": 1.57
+        }
+      },
+      "markets": {
+        "moneyline": {
+          "pick": "台中磐石 客勝",
+          "odds": 1.57,
+          "prob": 0.5483,
+          "note": "台灣運彩賠率去水估計"
+        },
+        "spread": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源讓分線，不編造"
+        },
+        "total": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源大小分線，不編造"
+        },
+        "corners": {
+          "line": 9.5,
+          "pick": "大 9.5 角球",
+          "est_total": 10.1,
+          "prob": 0.56,
+          "note": "模型基準 9.5，非運彩官方角球盤口"
+        },
+        "correct_score": {
+          "pick": "0-1",
+          "prob": 0.1365,
+          "note": "模型估算（非運彩盤口）xG 主 0.88 / 客 1.55"
+        }
+      },
+      "settled": false,
+      "result": null
+    },
+    {
+      "event_id": "310",
+      "sport": "籃球",
+      "league": "",
+      "country": "",
+      "commence_time": "2027-01-01T14:05:00+08:00",
+      "home_team": "川崎雷霆勇者",
+      "away_team": "秋田北部喜悅",
+      "confidence_tier": "高信心",
+      "source": {
+        "verified_taiwan_sportslottery": true,
+        "source_url": "https://www.sportslottery.com.tw/sportsbook/daily-coupons",
+        "batch_id": "2027-01-01-noon-1253",
+        "fetched_at": "2027-01-01T12:54:00+08:00",
+        "odds_snapshot": {
+          "home": 1.33,
+          "draw": null,
+          "away": 2.35
+        }
+      },
+      "markets": {
+        "moneyline": {
+          "pick": "川崎雷霆勇者 主勝",
+          "odds": 1.33,
+          "prob": 0.6386,
+          "note": "台灣運彩賠率去水估計"
+        },
+        "spread": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源讓分線，不編造"
+        },
+        "total": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源大小分線，不編造"
+        },
+        "corners": {
+          "line": null,
+          "pick": "不適用",
+          "est_total": null,
+          "prob": 0.0
+        },
+        "correct_score": {
+          "pick": "不適用",
+          "prob": 0.0,
+          "note": "僅足球提供模型比分"
+        }
+      },
+      "settled": false,
+      "result": null
+    },
+    {
+      "event_id": "314",
+      "sport": "籃球",
+      "league": "",
+      "country": "",
+      "commence_time": "2027-01-01T15:30:00+08:00",
+      "home_team": "蔚山現代太陽神",
+      "away_team": "首爾SK騎士",
+      "confidence_tier": "跳過",
+      "source": {
+        "verified_taiwan_sportslottery": true,
+        "source_url": "https://www.sportslottery.com.tw/sportsbook/daily-coupons",
+        "batch_id": "2027-01-01-noon-1253",
+        "fetched_at": "2027-01-01T12:54:00+08:00",
+        "odds_snapshot": {
+          "home": 1.76,
+          "draw": null,
+          "away": 1.66
+        }
+      },
+      "markets": {
+        "moneyline": {
+          "pick": "首爾SK騎士 客勝",
+          "odds": 1.66,
+          "prob": 0.5146,
+          "note": "台灣運彩賠率去水估計"
+        },
+        "spread": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源讓分線，不編造"
+        },
+        "total": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源大小分線，不編造"
+        },
+        "corners": {
+          "line": null,
+          "pick": "不適用",
+          "est_total": null,
+          "prob": 0.0
+        },
+        "correct_score": {
+          "pick": "不適用",
+          "prob": 0.0,
+          "note": "僅足球提供模型比分"
+        }
+      },
+      "settled": false,
+      "result": null
+    },
+    {
+      "event_id": "317",
+      "sport": "籃球",
+      "league": "",
+      "country": "",
+      "commence_time": "2027-01-01T16:05:00+08:00",
+      "home_team": "東京電擊",
+      "away_team": "群馬雷鶴",
+      "confidence_tier": "觀望",
+      "source": {
+        "verified_taiwan_sportslottery": true,
+        "source_url": "https://www.sportslottery.com.tw/sportsbook/daily-coupons",
+        "batch_id": "2027-01-01-noon-1253",
+        "fetched_at": "2027-01-01T12:54:00+08:00",
+        "odds_snapshot": {
+          "home": 1.45,
+          "draw": null,
+          "away": 2.07
+        }
+      },
+      "markets": {
+        "moneyline": {
+          "pick": "東京電擊 主勝",
+          "odds": 1.45,
+          "prob": 0.5881,
+          "note": "台灣運彩賠率去水估計"
+        },
+        "spread": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源讓分線，不編造"
+        },
+        "total": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源大小分線，不編造"
+        },
+        "corners": {
+          "line": null,
+          "pick": "不適用",
+          "est_total": null,
+          "prob": 0.0
+        },
+        "correct_score": {
+          "pick": "不適用",
+          "prob": 0.0,
+          "note": "僅足球提供模型比分"
+        }
+      },
+      "settled": false,
+      "result": null
+    },
+    {
+      "event_id": "326",
+      "sport": "籃球",
+      "league": "",
+      "country": "",
+      "commence_time": "2027-01-01T16:30:00+08:00",
+      "home_team": "塔斯馬尼亞跳蟻",
+      "away_team": "伯斯野貓",
+      "confidence_tier": "高信心",
+      "source": {
+        "verified_taiwan_sportslottery": true,
+        "source_url": "https://www.sportslottery.com.tw/sportsbook/daily-coupons",
+        "batch_id": "2027-01-01-noon-1253",
+        "fetched_at": "2027-01-01T12:54:00+08:00",
+        "odds_snapshot": {
+          "home": 1.33,
+          "draw": null,
+          "away": 2.35
+        }
+      },
+      "markets": {
+        "moneyline": {
+          "pick": "塔斯馬尼亞跳蟻 主勝",
+          "odds": 1.33,
+          "prob": 0.6386,
+          "note": "台灣運彩賠率去水估計"
+        },
+        "spread": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源讓分線，不編造"
+        },
+        "total": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源大小分線，不編造"
+        },
+        "corners": {
+          "line": null,
+          "pick": "不適用",
+          "est_total": null,
+          "prob": 0.0
+        },
+        "correct_score": {
+          "pick": "不適用",
+          "prob": 0.0,
+          "note": "僅足球提供模型比分"
+        }
+      },
+      "settled": false,
+      "result": null
+    },
+    {
+      "event_id": "3500",
+      "sport": "飛鏢",
+      "league": "",
+      "country": "",
+      "commence_time": "2027-01-01T20:45:00+08:00",
+      "home_team": "艾倫.索特",
+      "away_team": "萊恩.喬伊斯",
+      "confidence_tier": "跳過",
+      "source": {
+        "verified_taiwan_sportslottery": true,
+        "source_url": "https://www.sportslottery.com.tw/sportsbook/daily-coupons",
+        "batch_id": "2027-01-01-noon-1253",
+        "fetched_at": "2027-01-01T12:54:00+08:00",
+        "odds_snapshot": {
+          "home": 1.68,
+          "draw": null,
+          "away": 1.75
+        }
+      },
+      "markets": {
+        "moneyline": {
+          "pick": "艾倫.索特 主勝",
+          "odds": 1.68,
+          "prob": 0.5102,
+          "note": "台灣運彩賠率去水估計"
+        },
+        "spread": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源讓分線，不編造"
+        },
+        "total": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源大小分線，不編造"
+        },
+        "corners": {
+          "line": null,
+          "pick": "不適用",
+          "est_total": null,
+          "prob": 0.0
+        },
+        "correct_score": {
+          "pick": "不適用",
+          "prob": 0.0,
+          "note": "僅足球提供模型比分"
+        }
+      },
+      "settled": false,
+      "result": null
+    },
+    {
+      "event_id": "3501",
+      "sport": "飛鏢",
+      "league": "",
+      "country": "",
+      "commence_time": "2027-01-01T22:30:00+08:00",
+      "home_team": "蓋瑞.安德森",
+      "away_team": "羅斯.史密斯",
+      "confidence_tier": "觀望",
+      "source": {
+        "verified_taiwan_sportslottery": true,
+        "source_url": "https://www.sportslottery.com.tw/sportsbook/daily-coupons",
+        "batch_id": "2027-01-01-noon-1253",
+        "fetched_at": "2027-01-01T12:54:00+08:00",
+        "odds_snapshot": {
+          "home": 1.52,
+          "draw": null,
+          "away": 1.94
+        }
+      },
+      "markets": {
+        "moneyline": {
+          "pick": "蓋瑞.安德森 主勝",
+          "odds": 1.52,
+          "prob": 0.5607,
+          "note": "台灣運彩賠率去水估計"
+        },
+        "spread": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源讓分線，不編造"
+        },
+        "total": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源大小分線，不編造"
+        },
+        "corners": {
+          "line": null,
+          "pick": "不適用",
+          "est_total": null,
+          "prob": 0.0
+        },
+        "correct_score": {
+          "pick": "不適用",
+          "prob": 0.0,
+          "note": "僅足球提供模型比分"
+        }
+      },
+      "settled": false,
+      "result": null
+    },
+    {
+      "event_id": "2004",
+      "sport": "網球",
+      "league": "",
+      "country": "",
+      "commence_time": "2027-01-01T17:00:00+08:00",
+      "home_team": "M.赫瓦林斯卡",
+      "away_team": "B.班西琪",
+      "confidence_tier": "高信心",
+      "source": {
+        "verified_taiwan_sportslottery": true,
+        "source_url": "https://www.sportslottery.com.tw/sportsbook/daily-coupons",
+        "batch_id": "2027-01-01-noon-1253",
+        "fetched_at": "2027-01-01T12:54:00+08:00",
+        "odds_snapshot": {
+          "home": 2.25,
+          "draw": null,
+          "away": 1.38
+        }
+      },
+      "markets": {
+        "moneyline": {
+          "pick": "B.班西琪 客勝",
+          "odds": 1.38,
+          "prob": 0.6198,
+          "note": "台灣運彩賠率去水估計"
+        },
+        "spread": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源讓分線，不編造"
+        },
+        "total": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源大小分線，不編造"
+        },
+        "corners": {
+          "line": null,
+          "pick": "不適用",
+          "est_total": null,
+          "prob": 0.0
+        },
+        "correct_score": {
+          "pick": "不適用",
+          "prob": 0.0,
+          "note": "僅足球提供模型比分"
+        }
+      },
+      "settled": false,
+      "result": null
+    },
+    {
+      "event_id": "2005",
+      "sport": "網球",
+      "league": "",
+      "country": "",
+      "commence_time": "2027-01-01T18:10:00+08:00",
+      "home_team": "胡卡奇",
+      "away_team": "傑羅姆.金姆",
+      "confidence_tier": "高信心",
+      "source": {
+        "verified_taiwan_sportslottery": true,
+        "source_url": "https://www.sportslottery.com.tw/sportsbook/daily-coupons",
+        "batch_id": "2027-01-01-noon-1253",
+        "fetched_at": "2027-01-01T12:54:00+08:00",
+        "odds_snapshot": {
+          "home": 1.26,
+          "draw": null,
+          "away": 2.6
+        }
+      },
+      "markets": {
+        "moneyline": {
+          "pick": "胡卡奇 主勝",
+          "odds": 1.26,
+          "prob": 0.6736,
+          "note": "台灣運彩賠率去水估計"
+        },
+        "spread": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源讓分線，不編造"
+        },
+        "total": {
+          "pick": "盤口線查不到",
+          "odds": 0.0,
+          "prob": 0.0,
+          "note": "清單未帶來源大小分線，不編造"
+        },
+        "corners": {
+          "line": null,
+          "pick": "不適用",
+          "est_total": null,
+          "prob": 0.0
+        },
+        "correct_score": {
+          "pick": "不適用",
+          "prob": 0.0,
+          "note": "僅足球提供模型比分"
+        }
+      },
+      "settled": false,
+      "result": null
+    }
+  ]
 }
