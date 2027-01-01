@@ -769,7 +769,10 @@
         "gradeReason": "",
         "gradeBasis": "",
         "liveClock": ""
-      }
+      },
+      "away_team_en": "Yulia Putintseva",
+      "home_team_en": "Donna Vekic",
+      "league_key": ""
     },
     {
       "event_id": "1043",
@@ -868,7 +871,10 @@
         "gradeReason": "",
         "gradeBasis": "",
         "liveClock": ""
-      }
+      },
+      "away_team_en": "Eastern SC",
+      "home_team_en": "North District",
+      "league_key": ""
     },
     {
       "event_id": "1046",
@@ -963,7 +969,10 @@
         "gradeReason": "",
         "gradeBasis": "",
         "liveClock": ""
-      }
+      },
+      "away_team_en": "Lee Man",
+      "home_team_en": "Kitchee",
+      "league_key": ""
     },
     {
       "event_id": "310",
@@ -1068,7 +1077,10 @@
         "gradeReason": "",
         "gradeBasis": "",
         "liveClock": ""
-      }
+      },
+      "away_team_en": "Akita Northern Happinets",
+      "home_team_en": "Kawasaki Brave Thunders",
+      "league_key": ""
     },
     {
       "event_id": "1049",
@@ -1171,7 +1183,10 @@
         "gradeReason": "",
         "gradeBasis": "",
         "liveClock": ""
-      }
+      },
+      "away_team_en": "South China",
+      "home_team_en": "Tai Po",
+      "league_key": ""
     },
     {
       "event_id": "1108",
@@ -1266,7 +1281,8 @@
         "gradeReason": "",
         "gradeBasis": "",
         "liveClock": ""
-      }
+      },
+      "league_key": ""
     },
     {
       "event_id": "1105",
@@ -1357,7 +1373,8 @@
         "gradeReason": "",
         "gradeBasis": "",
         "liveClock": ""
-      }
+      },
+      "league_key": ""
     },
     {
       "event_id": "1102",
@@ -1452,7 +1469,8 @@
         "gradeReason": "",
         "gradeBasis": "",
         "liveClock": ""
-      }
+      },
+      "league_key": ""
     },
     {
       "event_id": "1099",
@@ -1543,7 +1561,8 @@
         "gradeReason": "",
         "gradeBasis": "",
         "liveClock": ""
-      }
+      },
+      "league_key": ""
     },
     {
       "event_id": "1096",
@@ -1634,7 +1653,8 @@
         "gradeReason": "",
         "gradeBasis": "",
         "liveClock": ""
-      }
+      },
+      "league_key": ""
     },
     {
       "event_id": "1093",
@@ -1725,7 +1745,8 @@
         "gradeReason": "",
         "gradeBasis": "",
         "liveClock": ""
-      }
+      },
+      "league_key": ""
     },
     {
       "event_id": "1090",
@@ -1820,7 +1841,8 @@
         "gradeReason": "",
         "gradeBasis": "",
         "liveClock": ""
-      }
+      },
+      "league_key": ""
     },
     {
       "event_id": "1087",
@@ -1911,7 +1933,8 @@
         "gradeReason": "",
         "gradeBasis": "",
         "liveClock": ""
-      }
+      },
+      "league_key": ""
     },
     {
       "event_id": "1084",
@@ -2010,7 +2033,8 @@
         "gradeReason": "",
         "gradeBasis": "",
         "liveClock": ""
-      }
+      },
+      "league_key": ""
     },
     {
       "event_id": "1081",
@@ -2101,7 +2125,8 @@
         "gradeReason": "",
         "gradeBasis": "",
         "liveClock": ""
-      }
+      },
+      "league_key": ""
     },
     {
       "event_id": "1075",
@@ -2196,7 +2221,8 @@
         "gradeReason": "",
         "gradeBasis": "",
         "liveClock": ""
-      }
+      },
+      "league_key": ""
     },
     {
       "event_id": "1072",
@@ -2291,7 +2317,8 @@
         "gradeReason": "",
         "gradeBasis": "",
         "liveClock": ""
-      }
+      },
+      "league_key": ""
     },
     {
       "event_id": "1069",
@@ -2382,7 +2409,8 @@
         "gradeReason": "",
         "gradeBasis": "",
         "liveClock": ""
-      }
+      },
+      "league_key": ""
     },
     {
       "event_id": "314",
@@ -2487,7 +2515,10 @@
         "gradeReason": "",
         "gradeBasis": "",
         "liveClock": ""
-      }
+      },
+      "away_team_en": "Seoul SK Knights",
+      "home_team_en": "Ulsan Hyundai Mobis Phoebus",
+      "league_key": ""
     },
     {
       "event_id": "1055",
@@ -2582,7 +2613,10 @@
         "gradeReason": "",
         "gradeBasis": "",
         "liveClock": ""
-      }
+      },
+      "away_team_en": "Qingfeng",
+      "home_team_en": "Ka I",
+      "league_key": ""
     },
     {
       "event_id": "1052",
@@ -2681,7 +2715,10 @@
         "gradeReason": "",
         "gradeBasis": "",
         "liveClock": ""
-      }
+      },
+      "away_team_en": "Benfica Macau",
+      "home_team_en": "CPK",
+      "league_key": ""
     },
     {
       "event_id": "317",
@@ -2786,7 +2823,10 @@
         "gradeReason": "",
         "gradeBasis": "",
         "liveClock": ""
-      }
+      },
+      "away_team_en": "Gunma Crane Thunders",
+      "home_team_en": "Alvark Tokyo",
+      "league_key": ""
     },
     {
       "event_id": "326",
@@ -2891,7 +2931,10 @@
         "gradeReason": "",
         "gradeBasis": "",
         "liveClock": ""
-      }
+      },
+      "away_team_en": "Perth Wildcats",
+      "home_team_en": "Tasmania JackJumpers",
+      "league_key": ""
     },
     {
       "event_id": "2004",
@@ -2990,7 +3033,10 @@
         "gradeReason": "",
         "gradeBasis": "",
         "liveClock": ""
-      }
+      },
+      "away_team_en": "Belinda Bencic",
+      "home_team_en": "Maja Chwalinska",
+      "league_key": ""
     },
     {
       "event_id": "2005",
@@ -3085,7 +3131,10 @@
         "gradeReason": "",
         "gradeBasis": "",
         "liveClock": ""
-      }
+      },
+      "away_team_en": "Jerome Kym",
+      "home_team_en": "Hubert Hurkacz",
+      "league_key": ""
     },
     {
       "event_id": "1103",
@@ -3176,7 +3225,10 @@
         "gradeReason": "",
         "gradeBasis": "",
         "liveClock": ""
-      }
+      },
+      "away_team_en": "Taichung Rock",
+      "home_team_en": "AC Taipei",
+      "league_key": ""
     },
     {
       "event_id": "1058",
@@ -3275,7 +3327,10 @@
         "gradeReason": "",
         "gradeBasis": "",
         "liveClock": ""
-      }
+      },
+      "away_team_en": "Hang Yuen",
+      "home_team_en": "Ming Chuan University",
+      "league_key": ""
     },
     {
       "event_id": "3500",
@@ -3359,7 +3414,10 @@
         "gradeReason": "",
         "gradeBasis": "",
         "liveClock": ""
-      }
+      },
+      "away_team_en": "Ryan Joyce",
+      "home_team_en": "Alan Soutar",
+      "league_key": ""
     },
     {
       "event_id": "3501",
@@ -3443,7 +3501,10 @@
         "gradeReason": "",
         "gradeBasis": "",
         "liveClock": ""
-      }
+      },
+      "away_team_en": "Ross Smith",
+      "home_team_en": "Gary Anderson",
+      "league_key": ""
     }
   ],
   "graded_recent": [

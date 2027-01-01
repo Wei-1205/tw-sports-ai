@@ -1,4 +1,4 @@
-# tw-sports-ai（台灣運彩清單核對版＋空間同步＋交叉分析）
+# tw-sports-ai（台灣運彩清單核對版＋GitHub 獨立分析＋交叉對照）
 
 每天台灣時間 00:00 / 12:00 由 GitHub Actions 執行，`data/tw_slate.json`
 一更新也會自動觸發。結果寫入 `data/latest.json`，GitHub Pages 讀它顯示：
@@ -9,15 +9,28 @@ https://wei-1205.github.io/tw-sports-ai/
 - **台灣運彩場次只認 `data/tw_slate.json`**：由 Muse 凌晨/中午排程用使用者
   Chrome 讀 sportslottery.com.tw 當日賽事頁（日期篩選「今天」），逐場核對
   場次編號、中文隊名、開賽時間、賠率後匯出。
-- **預測內容與 Muse「運彩分析」空間同步**：排程匯出時一併帶入空間該批
-  完整預測（每場 `prediction`）與賽後準確度摘要（`accuracy_summary`），
-  頁面顯示方式/欄位與空間一樣豐富不精簡；空間預測只放在交叉分析對照區，不冒充 GitHub 結果。
-- **卡片預測結果是 GitHub 程式獨立運算**（獨贏/讓分/大小分/預計比分/分節/角球/信心/趨勢理由），再與空間交叉比對：只用清單運彩賠率去水機率＋球類基準
-  預期得分，逐場給獨贏/讓分/大小分/預計比分/足球角球；理由明說資料
-  基礎，未查戰績不假裝有數據。頁面逐場並列空間 vs GitHub，標示
-  共識/分歧與機率差，頁首統計共識/分歧場數。
-  共識/分歧僅供篩選參考，**不保證提高勝率**；空間、GitHub、共識場次
-  命中率靠之後對答案分別統計驗證（`latest.json` 與歷史檔保留兩邊預測）。
+- **卡片預測結果是 GitHub 程式獨立運算**：運彩賠率去水機率 +
+  **免費體育 API 真實戰績**（`scripts/data_sources.py`）。只連官方/知名
+  公開安全來源：ESPN 公開 API、TheSportsDB、NHL 官方 Web API、
+  MLB Stats API、OpenLigaDB（德國足球）；football-data.org 只讀環境
+  變數 `FOOTBALL_DATA_KEY`，沒設定自動跳過，token 不進 repo。
+  逐場依球類查本季/近況戰績、場均得失、連勝連敗、主客場（API 有什麼
+  用什麼），數字實際進入機率調整與預期得分，理由引用具體數字並標來源。
+- **配對方式**：清單每場可帶 `away_team_en`/`home_team_en`/`league_key`；
+  沒有時用內建隊名對照表（NBA/NHL/MLB/五大聯賽/亞洲常見隊伍）與空間
+  查證紀錄的英文名線索，再驗證 API 回傳名稱相似度。青年隊（U17 等）
+  不以成年隊數據冒充；配不到就逐場標查過哪些來源、資料不足、信心壓低，
+  不亂配、不編造。中文名配不到的冷門聯賽會標資料不足，這是已知限制。
+  TheSportsDB 免費版近況常只有近 1 場，樣本少時機率調整幅度自動縮小。
+- **空間預測只作交叉對照**：排程匯出帶入空間 `prediction`，頁面逐場
+  並列空間 vs GitHub，標示共識/分歧與機率差。共識/分歧僅供篩選參考，
+  **不保證提高勝率**。
+- **準確度只用 GitHub 自己的數據統計**：每批 GitHub 預測存
+  `data/history/`，程式之後執行時用免費 API 查已結束場次實際比分
+  （足球角球查得到才計）逐項對答案，結果存 `data/github_grades.json`；
+  累計/近7天/近28天/今日五項、依球類、依信心區間都由 GitHub 歷史
+  紀錄計算，**不使用空間準確度數字**。查不到實際比分標查不到、
+  不計分母（每場最多查 30 次）；尚無樣本顯示 0/0 累積中。
 - The Odds API 是國際莊家賠率，**不是台灣運彩資料**，不拿它當場次或
   賠率（預設不抓取）。
 - 沒有清單、清單不是今天的、或核對不過：輸出 0 場並標明原因，
@@ -29,12 +42,14 @@ https://wei-1205.github.io/tw-sports-ai/
 `source_url`（sportslottery.com.tw）、`verified_date`、`date_filter_label="今天"`、
 `batch_id`、`batch_label`（凌晨/中午批次）、`window`、`fetched_at`、
 `exported_at`、`scope_note`、`sports_present`（只能列實際存入 `matches`
-出現的球類）、`expected_count`（等於 `matches` 筆數）、`trend_summary`、
-`accuracy_summary`、`matches`、`graded_recent`（已核查完成）、
-`uncertain`（查不到/不確定，後兩者不計入 `expected_count`）。
+出現的球類）、`expected_count`（等於 `matches` 筆數）、`matches`。
+（舊版 `trend_summary`/`accuracy_summary`/`graded_recent`/`uncertain`
+空間欄位不再需要，頁面不顯示空間準確度。）
 
 每場 `matches[]`：`event_id`、`sport`、`league`、`country`、`home_team`、
-`away_team`（逐字運彩中文名）、`commence_time`（ISO +08:00）、
+`away_team`（逐字運彩中文名）、`away_team_en`/`home_team_en`/`league_key`
+（英文隊名/聯賽代碼，幫助 GitHub 配對免費 API，查不到填空字串）、
+`commence_time`（ISO +08:00）、
 `odds{home,draw,away}`（沒開填 null）、`spread`/`total`（查不到填 null）、
 `status`（未開賽/已開賽待對答案）、`batch`，以及空間完整預測 `prediction`：
 `pick/market/odds/winProb/confidence/probAway/probDraw/probHome`、
@@ -50,11 +65,12 @@ https://wei-1205.github.io/tw-sports-ai/
 
 ## 頁面顯示什麼
 
-核對狀態與批次資訊、交叉分析統計（共識/分歧場數）、本批趨勢摘要、
-信心排名前 5、賽後準確度摘要（累計/近7天/近28天五項、依球類、依信心
-區間、週報）、依球類分類的逐場卡片（國家/聯賽、時間、場次編號、賠率、
-空間獨贏/讓分/大小分/預計比分/分節/角球/趨勢/理由全文/數據來源、
-GitHub 獨立分析、交叉結論）、已核查完成與查不到/不確定清單。
+核對狀態與批次資訊、交叉分析統計（共識/分歧場數）、GitHub 資料來源
+覆蓋（兩隊/一隊/查不到場數與實際用到來源）、信心排名前 5、
+賽後準確度摘要（**GitHub 自己統計**：累計/近7天/近28天/今日五項、
+依球類、依信心區間）、依球類分類的逐場卡片（國家/聯賽、時間、
+場次編號、賠率、GitHub 獨立分析與資料來源區塊、交叉結論、
+空間對照預測）、GitHub 已核查完成與查不到/不確定清單。
 空間讀不到的欄位標「查不到」。
 
 ## 怎麼檢查執行是否正確
@@ -66,4 +82,5 @@ GitHub 獨立分析、交叉結論）、已核查完成與查不到/不確定清
    （賠率跟 `fetched_at` 當時比）。
 4. status 是 empty/stale/rejected 代表無可信清單，顯示 0 場是正確行為。
 
-準確率結算以 Muse「運彩分析」空間對答案為準，本 repo 不自行亂對帳。
+準確度由本 repo 用免費 API 查實際比分自行對答案（`data/github_grades.json`），
+不使用空間數字；查不到的場次不計分母。

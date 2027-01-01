@@ -1,9 +1,11 @@
-"""台灣運彩清單核對版（空間同步版）。
+"""台灣運彩清單核對版（GitHub 獨立分析版）。
 
 原則：
-- 只呈現 data/tw_slate.json 裡核對過的台灣運彩清單，預測內容以
-  「運彩分析」空間匯出的 prediction 欄位為準，本程式不再自己另算方向。
-- 清單沒有 prediction 時誠實標示「無空間預測」，不編造。
+- 只分析 data/tw_slate.json 裡核對過的台灣運彩清單；卡片預測為 GitHub
+  程式獨立運算：運彩賠率去水機率 + 免費體育 API 真實戰績
+  （ESPN/TheSportsDB/NHL/MLB/OpenLigaDB，見 data_sources.py）。
+- 空間 prediction 只作交叉對照；準確度統計只用 GitHub 自己預測對答案，
+  不使用空間準確度數字。
 - 沒有核對清單、清單過期或核對不過時，輸出 0 場並標明原因，不產生示範資料。
 - The Odds API 是國際賠率，不是台灣運彩資料，永遠不當作運彩場次/賠率。
 """
@@ -20,11 +22,14 @@ from typing import Any
 from urllib.parse import urlparse
 from zoneinfo import ZoneInfo
 
+import data_sources as ds
+
 TAIPEI = ZoneInfo("Asia/Taipei")
 DATA_DIR = Path("data")
 SLATE_PATH = DATA_DIR / "tw_slate.json"
 LATEST_PATH = DATA_DIR / "latest.json"
 HISTORY_DIR = DATA_DIR / "history"
+GRADES_PATH = DATA_DIR / "github_grades.json"
 TW_HOST = "sportslottery.com.tw"
 CJK = re.compile(r"[一-鿿]")
 
@@ -143,31 +148,85 @@ def remove_vig(odds_list):
     return [(1.0 / o) / total if valid_odds(o) else 0.0 for o in odds_list] if total else [0.0]*len(odds_list)
 
 
-def github_analyze(m):
-    """GitHub 獨立分析：只用清單運彩賠率去水機率＋球類基準預期得分。
-    不查戰績時理由明說資料基礎，不假裝有數據。"""
+def _strength(s):
+    if not s or not s.get("games"):
+        return None
+    g = s["games"]
+    winrate = ((s.get("wins") or 0) + 0.5 * (s.get("draws") or 0)) / g
+    tot = max(0.1, (s.get("avg_for") or 0) + (s.get("avg_against") or 0))
+    diff_norm = ((s.get("avg_for") or 0) - (s.get("avg_against") or 0)) / tot
+    # 樣本越少權重越低（TheSportsDB 免費版常只有近1場）
+    sample_w = min(1.0, g / 8)
+    return (winrate - 0.5) * sample_w + diff_norm * 0.5 * sample_w
+
+
+def github_analyze(m, data=None):
+    """GitHub 獨立分析：賠率去水機率 + 免費 API 真實戰績調整。
+    查到數據就引用數字進理由；查不到逐場標查過來源、資料不足、信心壓低。"""
     home, away, sport = m["home_team"], m["away_team"], m.get("sport")
     odds = m.get("odds") or {}
     sides = [("away", f"{away}客勝", odds.get("away")), ("draw", "和局", odds.get("draw")),
              ("home", f"{home}主勝", odds.get("home"))]
     avail = [(k, label, o) for k, label, o in sides if valid_odds(o)]
     if not avail:
-        return {"available": False, "note": "清單未顯示獨贏賠率（未開/鎖盤），GitHub 無法獨立分析，不編造。"}
-    probs = remove_vig([o for _, _, o in avail])
-    prob = {avail[i][0]: probs[i] for i in range(len(avail))}
+        return {"available": False, "note": "清單未顯示獨贏賠率（未開/鎖盤），GitHub 無法獨立分析，不編造。",
+                "data_sources": _data_block(data)}
+    probs_list = remove_vig([o for _, _, o in avail])
+    prob = {avail[i][0]: probs_list[i] for i in range(len(avail))}
+    odds_prob = dict(prob)
+    # --- 免費 API 戰績調整 ---
+    data = data or {"status": "none", "checked_sources": [], "notes": [], "away": None, "home": None}
+    sa, sh = _strength(data.get("away")), _strength(data.get("home"))
+    shift = 0.0
+    if sa is not None and sh is not None:
+        sample_cap = 0.03 + 0.09 * min(1.0, min(data["away"]["games"], data["home"]["games"]) / 8)
+        shift = max(-sample_cap, min(sample_cap, (sa - sh) * 0.25))
+    elif sa is not None:
+        shift = max(-0.06, min(0.06, sa * 0.2))
+    elif sh is not None:
+        shift = max(-0.06, min(0.06, -sh * 0.2))
+    if shift and "away" in prob and "home" in prob:
+        prob["away"] = max(0.02, prob["away"] + shift)
+        prob["home"] = max(0.02, prob["home"] - shift)
+        total_p = sum(prob.values())
+        prob = {k: v / total_p for k, v in prob.items()}
+    probs = [prob[k] for k, _, _ in avail]
     best = max(range(len(avail)), key=lambda i: probs[i])
     side, pick, pick_odds = avail[best][0], avail[best][1], avail[best][2]
     base_away, base_home = SPORT_BASELINE.get(sport, (1.2, 1.3))
     edge = prob.get("home", 0) - prob.get("away", 0)
-    scale = max(base_home, base_away)
-    exp_away = max(0.0, base_away - edge * scale * 1.2)
-    exp_home = max(0.0, base_home + edge * scale * 1.2)
+    edge_factor = 0.25 if sport in ("籃球", "美式足球") else 0.55
+    exp_away = max(0.0, base_away * (1 - edge * edge_factor))
+    exp_home = max(0.0, base_home * (1 + edge * edge_factor))
+    # 場均得失進預期得分（樣本權重）
+    da, dh = data.get("away"), data.get("home")
+    if da and dh:
+        w = min(0.6, min(da["games"], dh["games"]) / 10)
+        exp_away = exp_away * (1 - w) + ((da["avg_for"] + dh["avg_against"]) / 2) * w
+        exp_home = exp_home * (1 - w) + ((dh["avg_for"] + da["avg_against"]) / 2) * w
+    elif da or dh:
+        s = da or dh
+        w = min(0.3, s["games"] / 20)
+        if da:
+            exp_away = exp_away * (1 - w) + da["avg_for"] * w
+        else:
+            exp_home = exp_home * (1 - w) + dh["avg_for"] * w
     if sport in ("足球", "五人制足球", "冰球", "棒球"):
         score = f"{round(exp_away)}:{round(exp_home)}"
     elif sport in ("網球", "排球", "飛鏢"):
         score = "2:0" if exp_away > exp_home + 0.35 else ("0:2" if exp_home > exp_away + 0.35 else "2:1" if exp_away >= exp_home else "1:2")
     else:
         score = f"{round(exp_away)}:{round(exp_home)}"
+    # 預計比分方向與獨贏選邊一致化（足球/冰球等低比分）
+    if sport in ("足球", "五人制足球", "冰球", "棒球"):
+        a_s, h_s = (int(x) for x in score.split(":"))
+        if side == "away" and a_s <= h_s:
+            a_s = h_s + 1
+        elif side == "home" and h_s <= a_s:
+            h_s = a_s + 1
+        elif side == "draw" and a_s != h_s:
+            a_s = h_s = max(a_s, h_s)
+        score = f"{a_s}:{h_s}"
     total_exp = exp_away + exp_home
     threshold = {"足球": 2.8, "籃球": 168, "冰球": 5.9, "網球": 2.5, "飛鏢": 4.0}.get(sport)
     total_pick = None
@@ -185,16 +244,18 @@ def github_analyze(m):
         est = round(8.5 + total_exp * 0.65, 1)
         corners = {"pick": "大角球" if est >= 9.9 else "小角球", "estimated_total": est,
                    "line": None, "note": "模型估算，非運彩官方角球盤口"}
-    conf = int(round(max(25, min(85, probs[best] * 100))))
+    data_bonus = {"both": 4, "one": 2, "none": -8}.get(data.get("status"), -8)
+    conf = int(round(max(25, min(88, probs[best] * 100 + data_bonus))))
     periods = []
     if sport in ("足球", "五人制足球"):
-        periods = [{"label": "上半場", "away": round(exp_away*0.45), "home": round(exp_home*0.45)},
-                   {"label": "下半場", "away": max(0, round(exp_away)-round(exp_away*0.45)),
-                    "home": max(0, round(exp_home)-round(exp_home*0.45))}]
+        a_s, h_s = (int(x) for x in score.split(":"))
+        periods = [{"label": "上半場", "away": round(a_s*0.45), "home": round(h_s*0.45)},
+                   {"label": "下半場", "away": a_s-round(a_s*0.45), "home": h_s-round(h_s*0.45)}]
     elif sport in ("籃球", "美式足球"):
         periods = [{"label": f"第{i}節", "away": round(exp_away/4), "home": round(exp_home/4)} for i in range(1, 5)]
     elif sport == "冰球":
-        periods = [{"label": f"第{i}節", "away": round(exp_away/3), "home": round(exp_home/3)} for i in range(1, 4)]
+        a_s, h_s = (int(x) for x in score.split(":"))
+        periods = [{"label": f"第{i}節", "away": round(a_s/3), "home": round(h_s/3)} for i in range(1, 4)]
     elif sport in ("網球", "排球", "飛鏢"):
         periods = [{"label": f"第{i}盤" if sport == "網球" else f"第{i}局",
                     "away": 6 if sport == "網球" and exp_away > exp_home else (4 if sport == "網球" else round(exp_away)),
@@ -207,14 +268,30 @@ def github_analyze(m):
              f"獨贏看{pick}（{probs[best]*100:.1f}%）"
              + (f"，大小分{total_pick['pick']}（門檻 {threshold}）" if total_pick else "")
              + f"，讓分/受讓看{spread_pick['pick']}。")
-    reasoning = (f"GitHub 獨立運算：運彩賠率去水後三方機率 客 {prob.get('away',0)*100:.1f}%"
+    # --- 理由：引用真實數字或誠實標資料不足 ---
+    cited = []
+    for s_ in (da, dh):
+        if s_:
+            cited.append(ds.fmt_summary(s_["team_en"], s_, s_["source"]))
+    checked = "、".join(data.get("checked_sources") or []) or "無（青年隊或無英文名對照）"
+    if cited:
+        data_text = "免費 API 戰績：" + "；".join(cited) + "。"
+        if abs(shift) >= 0.001:
+            data_text += f"戰績強度差使客勝機率調整 {shift*100:+.1f} 個百分點（賠率去水客 {odds_prob.get('away',0)*100:.1f}%／主 {odds_prob.get('home',0)*100:.1f}%）。"
+        if data.get("status") == "one":
+            data_text += "只有一邊查到戰績，另一邊資料不足，信心保守。"
+        basis = f"資料基礎：台灣運彩賠率去水機率＋{'、'.join(data.get('sources_used') or [])} 真實戰績（查過：{checked}）。"
+    else:
+        notes = "；".join(data.get("notes") or [])
+        data_text = f"免費 API 查過 {checked}，查不到可配對的公開戰績數字（{notes}），資料不足、信心壓低，不編造戰績。"
+        basis = f"資料基礎：台灣運彩賠率去水機率＋球類基準；免費 API 查過 {checked} 無可配對戰績，資料不足。"
+    reasoning = (f"GitHub 獨立運算：{data_text}"
+                 f"三方機率 客 {prob.get('away',0)*100:.1f}%"
                  + (f"／和 {prob['draw']*100:.1f}%" if "draw" in prob else "")
                  + f"／主 {prob.get('home',0)*100:.1f}%，{draw_note}"
-                 f"依球類基準與機率差推估預期得分 客 {exp_away:.1f}／主 {exp_home:.1f}，"
-                 f"預計比分 {score}；大小分依預期總分 {total_exp:.1f} 相對門檻選邊；"
-                 f"讓分/受讓依預測分差方向（盤口線查不到，非官方線）。"
-                 f"資料基礎：僅運彩賠率去水機率＋球類基準，未查到可引用的公開戰績數字，"
-                 f"資料不足、信心壓低，不宣稱有戰績數據分析。")
+                 f"預期得分 客 {exp_away:.1f}／主 {exp_home:.1f}，預計比分 {score}；"
+                 f"大小分依預期總分 {total_exp:.1f} 相對門檻選邊；"
+                 f"讓分/受讓依預測分差方向（盤口線查不到，非官方線）。")
     return {"available": True, "pick": pick, "side": side, "odds": pick_odds,
             "confidence": conf, "period_scores": periods, "trend": trend,
             "reasoning": reasoning,
@@ -224,7 +301,26 @@ def github_analyze(m):
             "prob_home": round(prob.get("home", 0) * 100, 1),
             "spread": spread_pick, "total": total_pick, "predicted_score": score,
             "expected_score": f"{exp_away:.1f}:{exp_home:.1f}", "corners": corners,
-            "basis": "資料基礎：僅台灣運彩賠率去水機率＋球類基準預期得分，未查戰績數據，不宣稱有數據分析。"}
+            "basis": basis, "data_sources": _data_block(data)}
+
+
+def _data_block(data):
+    data = data or {}
+    def side_block(s):
+        if not s:
+            return None
+        return {"team_en": s.get("team_en"), "league": s.get("league"),
+                "source": s.get("source"), "games": s.get("games"),
+                "wins": s.get("wins"), "draws": s.get("draws"), "losses": s.get("losses"),
+                "avg_for": s.get("avg_for"), "avg_against": s.get("avg_against"),
+                "streak": s.get("streak"), "summary": ds.fmt_summary(s["team_en"], s, s["source"])}
+    return {"status": data.get("status", "none"),
+            "checked_sources": data.get("checked_sources") or [],
+            "sources_used": data.get("sources_used") or [],
+            "away_en": data.get("away_en", ""), "home_en": data.get("home_en", ""),
+            "away": side_block(data.get("away")), "home": side_block(data.get("home")),
+            "notes": data.get("notes") or []}
+
 
 
 def cross_analyze(space_pred, gh):
@@ -243,7 +339,16 @@ def cross_analyze(space_pred, gh):
 
 def present_match(m: dict[str, Any], meta: dict[str, Any]) -> dict[str, Any]:
     p = m.get("prediction") if isinstance(m.get("prediction"), dict) else None
-    gh = github_analyze(m)
+    if os.getenv("TW_DISABLE_API", "").lower() == "true":
+        data = {"status": "none", "checked_sources": [], "notes": ["API 已停用（測試模式）"],
+                "away": None, "home": None, "away_en": "", "home_en": "", "sources_used": []}
+    else:
+        try:
+            data = ds.fetch_match_data(m)
+        except Exception:
+            data = {"status": "none", "checked_sources": [], "notes": ["API 查詢失敗"],
+                    "away": None, "home": None, "away_en": "", "home_en": "", "sources_used": []}
+    gh = github_analyze(m, data)
     return {
         "event_id": str(m["event_id"]),
         "event_id_note": m.get("event_id_note") or "",
@@ -251,6 +356,8 @@ def present_match(m: dict[str, Any], meta: dict[str, Any]) -> dict[str, Any]:
         "country": m.get("country") or "",
         "commence_time": parse_dt(m["commence_time"]).isoformat(),
         "home_team": m["home_team"], "away_team": m["away_team"],
+        "away_team_en": data.get("away_en", ""), "home_team_en": data.get("home_en", ""),
+        "league_key": m.get("league_key") or "",
         "status": m.get("status") or "未開賽", "batch": m.get("batch") or "",
         "odds_snapshot": m.get("odds") or {},
         "spread_line_source": m.get("spread"), "total_line_source": m.get("total"),
@@ -265,6 +372,158 @@ def present_match(m: dict[str, Any], meta: dict[str, Any]) -> dict[str, Any]:
     }
 
 
+# ---------- GitHub 自己對答案與準確度（不使用空間數字） ----------
+CATS = ("direction", "total", "spread", "corners", "score")
+
+
+def _grade_one(game, result):
+    gh = game.get("github_prediction") or {}
+    if not gh.get("available") or not result:
+        return {c: None for c in CATS}
+    a, h = result["away_score"], result["home_score"]
+    actual_side = "away" if a > h else ("home" if h > a else "draw")
+    out = {"direction": gh.get("side") == actual_side}
+    tot = gh.get("total")
+    if tot and tot.get("threshold") is not None:
+        actual_total = a + h
+        out["total"] = None if actual_total == tot["threshold"] else (
+            (actual_total > tot["threshold"]) == (tot["pick"] == "大分"))
+    else:
+        out["total"] = None
+    # 讓分/受讓：依預測比分分差判定（盤口線查不到時的既定規則）
+    try:
+        pa, ph = (float(x) for x in str(gh.get("predicted_score")).split(":"))
+        pick_text = (gh.get("spread") or {}).get("pick", "")
+        if game["away_team"] in pick_text:
+            margin_pred, margin_actual = pa - ph, a - h
+        elif game["home_team"] in pick_text:
+            margin_pred, margin_actual = ph - pa, h - a
+        else:
+            margin_pred = margin_actual = None
+        if margin_pred is None:
+            out["spread"] = None
+        elif "受讓" in pick_text:
+            out["spread"] = margin_actual >= -abs(margin_pred) if margin_pred < 0 else margin_actual >= 0 or abs(margin_actual) <= abs(margin_pred)
+        else:
+            out["spread"] = margin_actual > abs(margin_pred)
+    except (ValueError, AttributeError):
+        out["spread"] = None
+    corners = gh.get("corners")
+    if corners and result.get("corners_total") is not None:
+        out["corners"] = (result["corners_total"] >= 9.9) == (corners["pick"] == "大角球")
+    else:
+        out["corners"] = None
+    out["score"] = str(gh.get("predicted_score")) == f"{int(a)}:{int(h)}"
+    return out
+
+
+def update_grades(now, current_games):
+    """掃歷史檔 + 本批已開賽場次，用免費 API 查實際比分對答案。
+    查不到標查不到、不計分母；每場最多查 30 次。回傳 grades dict。"""
+    grades = load_json(GRADES_PATH, {})
+    if not isinstance(grades, dict):
+        grades = {}
+    seen_games = {}
+    if HISTORY_DIR.exists():
+        for f in sorted(HISTORY_DIR.glob("*.json")):
+            try:
+                payload = json.loads(f.read_text(encoding="utf-8"))
+            except Exception:
+                continue
+            for g in payload.get("games") or []:
+                seen_games[str(g.get("event_id"))] = g
+    for g in current_games:
+        seen_games[str(g.get("event_id"))] = g
+    from datetime import timedelta
+    for eid, g in seen_games.items():
+        gh = g.get("github_prediction") or {}
+        if not gh.get("available"):
+            continue
+        start = parse_dt(g.get("commence_time"))
+        if start is None or start > now - timedelta(hours=2):
+            continue
+        rec = grades.get(eid) or {"attempts": 0}
+        if rec.get("actual_score") or rec.get("attempts", 0) >= 30:
+            grades[eid] = rec
+            continue
+        if os.getenv("TW_DISABLE_API", "").lower() == "true":
+            continue
+        rec["attempts"] = rec.get("attempts", 0) + 1
+        rec.update({"date": start.strftime("%Y-%m-%d"), "sport": g.get("sport"),
+                    "away_team": g.get("away_team"), "home_team": g.get("home_team"),
+                    "commence_time": g.get("commence_time"),
+                    "confidence": gh.get("confidence"), "pick": gh.get("pick"),
+                    "predicted_score": gh.get("predicted_score"),
+                    "checked_at": now.isoformat()})
+        away_en = g.get("away_team_en") or (gh.get("data_sources") or {}).get("away_en", "")
+        home_en = g.get("home_team_en") or (gh.get("data_sources") or {}).get("home_en", "")
+        try:
+            result = ds.find_result(g.get("sport"), away_en, home_en,
+                                    start.strftime("%Y-%m-%d"), g.get("league_key") or "")
+        except Exception:
+            result = None
+        if result:
+            rec["actual_score"] = f"{int(result['away_score'])}:{int(result['home_score'])}"
+            rec["actual_corners"] = result.get("corners_total")
+            rec["result_source"] = result.get("source")
+            rec["graded"] = _grade_one(g, result)
+        else:
+            rec["graded"] = {c: None for c in CATS}
+            rec["note"] = "查不到實際比分（免費 API 無此場結果），不計入準確度分母"
+        grades[eid] = rec
+    save_json(GRADES_PATH, grades)
+    return grades
+
+
+def _cat_stats(records):
+    out = {}
+    for c in CATS:
+        vals = [(r.get("graded") or {}).get(c) for r in records]
+        vals = [v for v in vals if v is not None]
+        out[c] = {"hit": sum(1 for v in vals if v), "graded": len(vals),
+                  "accuracy": round(sum(1 for v in vals if v) / len(vals) * 100, 1) if vals else None}
+    return out
+
+
+def github_accuracy(grades, today):
+    from datetime import date, timedelta
+    records = [r for r in grades.values() if r.get("actual_score")]
+    uncertain = [r for r in grades.values() if not r.get("actual_score")]
+    def within(days):
+        cutoff = (date.fromisoformat(today) - timedelta(days=days - 1)).isoformat()
+        return [r for r in records if (r.get("date") or "") >= cutoff]
+    def direction(recs):
+        vals = [(r.get("graded") or {}).get("direction") for r in recs]
+        vals = [v for v in vals if v is not None]
+        return {"hit": sum(1 for v in vals if v), "graded": len(vals),
+                "accuracy": round(sum(1 for v in vals if v) / len(vals) * 100, 1) if vals else None,
+                "uncertain": len(uncertain)}
+    by_sport = []
+    for sport in sorted({r.get("sport") for r in records if r.get("sport")}):
+        recs = [r for r in records if r.get("sport") == sport]
+        by_sport.append({"sport": sport, "matches": len(recs),
+                         "uncertain": sum(1 for r in uncertain if r.get("sport") == sport),
+                         "categories": _cat_stats(recs)})
+    by_conf = []
+    for lo, hi in ((0, 54), (55, 64), (65, 74), (75, 100)):
+        recs = [r for r in records if isinstance(r.get("confidence"), (int, float))
+                and lo <= r["confidence"] <= hi]
+        d = direction(recs)
+        by_conf.append({"label": f"信心 {lo}-{hi}", **d})
+    return {
+        "source": "GitHub 自己預測對答案（免費 API 查實際比分），不使用空間準確度",
+        "graded_matches": len(records), "uncertain_matches": len(uncertain),
+        "cumulative_categories": _cat_stats(records),
+        "last7": direction(within(7)), "last28": direction(within(28)),
+        "last7_categories": _cat_stats(within(7)),
+        "last28_categories": _cat_stats(within(28)),
+        "today_categories": _cat_stats([r for r in records if r.get("date") == today]),
+        "by_sport_cumulative": by_sport, "by_confidence": by_conf,
+        "note": "尚無已對答案樣本（0/0），累積中；查不到實際比分的場次不計入分母、不編造。"
+                if not records else "查不到實際比分的場次不計入分母、不編造。",
+    }
+
+
 def run() -> None:
     now = datetime.now(TAIPEI)
     slate = load_json(SLATE_PATH, {"matches": []})
@@ -272,6 +531,16 @@ def run() -> None:
     games = [present_match(m, result["meta"]) for m in result["matches"]]
     games.sort(key=lambda g: (g["commence_time"], g["sport"]))
     ok = result["status"] == "verified"
+    grades = update_grades(now, games)
+    gh_accuracy = github_accuracy(grades, now.strftime("%Y-%m-%d"))
+    graded_list = sorted([r for r in grades.values() if r.get("actual_score")],
+                         key=lambda r: r.get("commence_time") or "", reverse=True)[:50]
+    uncertain_list = sorted([r for r in grades.values() if not r.get("actual_score")],
+                            key=lambda r: r.get("commence_time") or "", reverse=True)[:50]
+    coverage = Counter((g["github_prediction"].get("data_sources") or {}).get("status", "none")
+                       for g in games if g["github_prediction"].get("available"))
+    sources_used = Counter(s for g in games
+                           for s in ((g["github_prediction"].get("data_sources") or {}).get("sources_used") or []))
     payload = {
         "generated_at": now.isoformat(),
         "verification": {
@@ -282,10 +551,13 @@ def run() -> None:
             "with_prediction_count": sum(1 for g in games if g["has_space_prediction"]),
             **result["meta"],
         },
-        "trend_summary": slate.get("trend_summary") if ok else None,
-        "accuracy_summary": slate.get("accuracy_summary") if ok else None,
-        "graded_recent": slate.get("graded_recent") if ok else [],
-        "uncertain": slate.get("uncertain") if ok else [],
+        "github_accuracy_summary": gh_accuracy,
+        "graded_recent": graded_list,
+        "uncertain": uncertain_list,
+        "data_coverage": {"both": coverage.get("both", 0), "one": coverage.get("one", 0),
+                          "none": coverage.get("none", 0),
+                          "sources_used": dict(sources_used),
+                          "note": "both=兩隊都查到免費 API 戰績，one=一隊，none=查不到（資料不足、信心壓低）"},
         "cross_check": {"source": "The Odds API（國際莊家賠率，非台灣運彩）",
                         "enabled": os.getenv("ENABLE_ODDS_CROSSCHECK", "").lower() == "true",
                         "used_for_picks": False,
@@ -295,8 +567,8 @@ def run() -> None:
             "divergent": sum(1 for g in games if g["cross_analysis"]["status"] == "分歧"),
             "unavailable": sum(1 for g in games if g["cross_analysis"]["status"] == "無法交叉"),
             "note": "共識/分歧僅供篩選參考，不保證提高勝率；空間、GitHub、共識場次命中率靠之後對答案分別統計驗證。",
-            "accuracy_tracking": {"space": None, "github": None, "consensus": None,
-                                  "note": "結構已保留兩邊預測，尚無對答案統計，不編造歷史命中率。"},
+            "accuracy_tracking": {"github_graded_matches": gh_accuracy["graded_matches"],
+                                  "note": "準確度只統計 GitHub 自己預測（見 github_accuracy_summary），不使用空間數字；共識命中率待樣本累積。"},
         },
         "games": games,
     }

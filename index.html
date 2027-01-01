@@ -15,7 +15,7 @@
   </header>
   <div id="verification" class="rounded-2xl p-4 mb-4 text-sm border bg-white border-slate-200">核對狀態載入中...</div>
   <div id="cross-summary" class="rounded-2xl p-4 mb-4 text-sm border bg-white border-slate-200"></div>
-  <div id="trend" class="rounded-2xl p-4 mb-4 text-sm border bg-white border-slate-200"></div>
+  <div id="data-coverage" class="rounded-2xl p-4 mb-4 text-sm border bg-white border-slate-200"></div>
   <div id="confidence-rank" class="rounded-2xl p-4 mb-4 text-sm border bg-white border-slate-200"></div>
   <div id="accuracy" class="rounded-2xl p-4 mb-4 text-sm border bg-white border-slate-200"></div>
   <div id="sport-filters" class="flex flex-wrap gap-2 mb-4"></div>
@@ -57,18 +57,24 @@ function renderTop(){
     <div class="mt-1">共識場次 <b class="text-emerald-700">${cs.consensus??0}</b> 場 ・ 分歧場次 <b class="text-rose-700">${cs.divergent??0}</b> 場 ・ 無法交叉 ${cs.unavailable??0} 場</div>
     <div class="text-slate-500">${esc(cs.note||"")}</div>
     <div class="text-slate-500">${esc(cs.accuracy_tracking?.note||"")}</div>`;
-  document.getElementById("trend").innerHTML=`<div class="font-bold">本批趨勢摘要（空間）</div><div class="mt-1">${esc(data.trend_summary||"查不到")}</div>`;
+  const dc=data.data_coverage||{};
+  document.getElementById("data-coverage").innerHTML=`
+    <div class="font-bold">GitHub 資料來源覆蓋（免費體育 API）</div>
+    <div class="mt-1">兩隊都查到戰績 <b>${dc.both??0}</b> 場 ・ 一隊查到 <b>${dc.one??0}</b> 場 ・ 查不到（資料不足、信心壓低）<b>${dc.none??0}</b> 場</div>
+    <div class="text-slate-500">實際用到來源：${esc(Object.entries(dc.sources_used||{}).map(([k,n])=>`${k} ${n}場`).join("、")||"無")}。${esc(dc.note||"")}</div>`;
   const ranked=[...data.games].filter(g=>g.github_prediction?.available).sort((a,b)=>(b.github_prediction.confidence??0)-(a.github_prediction.confidence??0)).slice(0,5);
   document.getElementById("confidence-rank").innerHTML=`<div class="font-bold">信心排名前 5（GitHub 信心）</div>`+
     ranked.map((g,i)=>`<div class="mt-1">${i+1}. ${esc(g.away_team)} @ ${esc(g.home_team)}（${esc(g.sport)} ${esc(g.commence_time.slice(11,16))}）— ${esc(g.github_prediction.pick)}，信心 ${esc(na(g.github_prediction.confidence))}，交叉：${esc(g.cross_analysis.status)}</div>`).join("");
-  const a=data.accuracy_summary;
-  if(!a){document.getElementById("accuracy").innerHTML="<b>賽後準確度</b>：查不到";return;}
+  const a=data.github_accuracy_summary;
+  if(!a){document.getElementById("accuracy").innerHTML="<b>賽後準確度（GitHub 自己統計）</b>：尚無樣本（0/0），累積中";return;}
   const bySport=(a.by_sport_cumulative||[]).map(s=>`<tr class="border-t"><td class="py-1 pr-2 font-semibold">${esc(s.sport)}</td><td class="py-1">${esc(catLine(s.categories))}（已核查 ${s.matches} 場、查不到 ${s.uncertain} 場）</td></tr>`).join("");
   const byConf=(a.by_confidence||[]).map(c=>`${esc(c.label)}：${c.accuracy}%（${c.hit}/${c.graded}）`).join("、");
-  const weekly=(a.weekly_reports||[]).map(w=>`<details class="mt-2"><summary class="font-semibold">週報 ${esc(w.week_start)}～${esc(w.week_end)}</summary><div class="reason mt-1">${esc(w.summary)}</div></details>`).join("");
+  const weekly="";
   document.getElementById("accuracy").innerHTML=`
-    <div class="font-bold">賽後準確度摘要（空間，累計）</div>
-    <div class="mt-1">${esc(catLine(a.cumulative_categories))}</div>
+    <div class="font-bold">賽後準確度摘要（GitHub 自己預測對答案，不使用空間數字）</div>
+    <div class="mt-1">累計五項：${esc(catLine(a.cumulative_categories))}</div>
+    <div>已對答案 ${a.graded_matches??0} 場 ・ 查不到不計分母 ${a.uncertain_matches??0} 場。${esc(a.note||"")}</div>
+    <div>近 7 天五項：${esc(catLine(a.last7_categories))}</div>
     <div>近 7 天方向：${a.last7?`${a.last7.accuracy}%（${a.last7.hit}/${a.last7.graded}，查不到 ${a.last7.uncertain}）`:"查不到"}
     ・ 近 28 天方向：${a.last28?`${a.last28.accuracy}%（${a.last28.hit}/${a.last28.graded}，查不到 ${a.last28.uncertain}）`:"查不到"}</div>
     <div>近 28 天五項：${esc(catLine(a.last28_categories))}</div>
@@ -125,6 +131,12 @@ function card(g){
     </div>
     <div class="text-sm mt-3"><b>趨勢（GitHub）：</b>${esc(gh.trend||"查不到")}</div>
     <details class="mt-2 text-sm"><summary class="font-semibold">理由全文（GitHub 獨立運算）</summary><div class="reason mt-1">${esc(gh.reasoning||"查不到")}</div></details>
+    <div class="text-xs text-slate-600 mt-2 bg-indigo-50/60 rounded-xl p-2.5">
+      <b>資料來源（GitHub）：</b>查過 ${esc((gh.data_sources?.checked_sources||[]).join("、")||"無")}；
+      ${gh.data_sources?.away?`客隊 ${esc(gh.data_sources.away.summary)}`:"客隊查不到戰績"}；
+      ${gh.data_sources?.home?`主隊 ${esc(gh.data_sources.home.summary)}`:"主隊查不到戰績"}
+      ${(gh.data_sources?.notes||[]).length?`<div>${esc(gh.data_sources.notes.join("；"))}</div>`:""}
+    </div>
     <div class="text-xs text-slate-500 mt-2">${esc(gh.basis)}</div>`
     :`<div class="text-sm text-amber-800">${esc(gh.note||"GitHub 無法獨立分析")}</div>`;
   return `<div class="bg-white rounded-2xl p-5 shadow-sm border ${cross.status==="共識"?"border-emerald-300":cross.status==="分歧"?"border-rose-300":"border-slate-200"}">
@@ -147,15 +159,18 @@ function card(g){
   </div>`;
 }
 function briefList(title,items){
-  if(!items?.length) return "";
+  if(!items?.length) return `<h2 class="text-lg font-bold mb-3">${esc(title)}（0 場）</h2><div class="bg-white rounded-2xl p-4 border border-slate-200 text-sm text-slate-500">尚無樣本，累積中。</div>`;
+  const catZh={direction:"方向",total:"大小分",spread:"讓分/受讓",corners:"角球",score:"比分"};
   return `<h2 class="text-lg font-bold mb-3">${esc(title)}（${items.length} 場）</h2><div class="grid gap-3">`+
-   items.map(x=>{const p=x.prediction||{};return `<div class="bg-white rounded-2xl p-4 border border-slate-200 text-sm">
+   items.map(x=>{const gr=x.graded||{};const marks=Object.entries(catZh).map(([k,label])=>`${label} ${gr[k]==null?"查不到":(gr[k]?"命中":"未中")}`).join("、");
+     return `<div class="bg-white rounded-2xl p-4 border border-slate-200 text-sm">
      <div class="flex flex-wrap gap-2 text-xs mb-1"><span class="px-2 py-0.5 rounded-full bg-slate-100 font-semibold">${esc(x.sport)}</span>
-     <span class="text-slate-500">${esc(x.commence_time.slice(0,16).replace("T"," "))}</span><span class="text-slate-500">${esc(x.status)}</span></div>
+     <span class="text-slate-500">${esc((x.commence_time||"").slice(0,16).replace("T"," "))}</span></div>
      <div class="font-bold">${esc(x.away_team)} @ ${esc(x.home_team)}</div>
-     <div>原預測：${esc(na(p.pick))}（信心 ${esc(na(p.confidence))}）・ 預計比分 ${esc(na(p.predictedScore))} ・ 大小分 ${esc(na(p.totalPick))} ・ 讓分/受讓 ${esc(na(p.spreadPick))}${p.cornersPick?` ・ 角球 ${esc(p.cornersPick)}`:""}</div>
-     <div>實際比分：${esc(p.actualScore||"查不到")} ・ 實際角球：${esc(na(p.actualCorners))} ・ 結果：${esc(na(p.result))}</div>
-     ${p.gradeNote||p.gradeReason?`<div class="reason text-slate-600">${esc(p.gradeNote||p.gradeReason)}</div>`:""}
+     <div>GitHub 原預測：${esc(na(x.pick))}（信心 ${esc(na(x.confidence))}）・ 預計比分 ${esc(na(x.predicted_score))}</div>
+     <div>實際比分：${esc(x.actual_score||"查不到")}${x.actual_corners!=null?` ・ 實際角球：${esc(x.actual_corners)}`:""}${x.result_source?`（${esc(x.result_source)}）`:""}</div>
+     <div>${esc(marks)}</div>
+     ${x.note?`<div class="text-slate-600">${esc(x.note)}</div>`:""}
    </div>`;}).join("")+"</div>";
 }
 function render(){
@@ -168,8 +183,8 @@ function render(){
   document.getElementById("cards").innerHTML=Object.entries(groups).map(([sport,gs])=>
     `<section><h2 class="text-lg font-bold mb-3">${esc(sport)}（${gs.length} 場）</h2><div class="grid gap-4">${gs.map(card).join("")}</div></section>`).join("")
     ||`<div class="bg-white rounded-2xl p-6 text-center text-slate-500 border border-slate-200">目前沒有通過核對的台灣運彩場次。</div>`;
-  document.getElementById("graded").innerHTML=briefList("已核查完成賽事（空間）",data.graded_recent);
-  document.getElementById("uncertain").innerHTML=briefList("查不到/不確定（空間，不計入準確度）",data.uncertain);
+  document.getElementById("graded").innerHTML=briefList("已核查完成賽事（GitHub 自己對答案）",data.graded_recent);
+  document.getElementById("uncertain").innerHTML=briefList("查不到/不確定（GitHub，不計入準確度）",data.uncertain);
 }
 fetch("./data/latest.json").then(r=>r.json()).then(d=>{data=d;renderTop();render();})
  .catch(()=>{document.getElementById("meta").textContent="尚未讀取到 data/latest.json，請先執行一次 GitHub Actions。";});
