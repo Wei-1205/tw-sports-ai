@@ -3,14 +3,14 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>運彩分析（空間同步＋GitHub 交叉分析）</title>
+<title>運彩分析（GitHub 獨立運算＋空間交叉對照）</title>
 <script src="https://cdn.tailwindcss.com"></script>
 <style>details summary{cursor:pointer} .reason{white-space:pre-wrap;word-break:break-word}</style>
 </head>
 <body class="bg-[#F0F4F8] text-slate-900 min-h-screen p-3 md:p-8">
 <div class="max-w-6xl mx-auto">
   <header class="mb-4">
-    <h1 class="text-2xl font-bold">運彩分析（與空間同步＋GitHub 交叉分析）</h1>
+    <h1 class="text-2xl font-bold">運彩分析（GitHub 獨立運算＋空間交叉對照）</h1>
     <p id="meta" class="text-sm text-slate-500 mt-1">載入中...</p>
   </header>
   <div id="verification" class="rounded-2xl p-4 mb-4 text-sm border bg-white border-slate-200">核對狀態載入中...</div>
@@ -39,7 +39,7 @@ function catLine(cats){
 function renderTop(){
   const v=data.verification||{}, cs=data.cross_summary||{};
   document.getElementById("meta").textContent=
-    `最後更新：${(data.generated_at||"").slice(0,16).replace("T"," ")} ・ 共 ${data.games.length} 場 ・ 預測內容與「運彩分析」空間同步，GitHub 另做獨立分析交叉比對`;
+    `最後更新：${(data.generated_at||"").slice(0,16).replace("T"," ")} ・ 共 ${data.games.length} 場 ・ 卡片預測為 GitHub 程式獨立運算，空間預測只在交叉對照區比對`;
   const ok=v.status==="verified";
   const counts=v.sports_counts?Object.entries(v.sports_counts).map(([k,n])=>`${k} ${n}`).join("、"):"";
   const rejected=(v.rejected||[]).map(r=>`場次 ${esc(r.event_id??"-")}：${esc(r.reason)}`).join("<br>");
@@ -58,9 +58,9 @@ function renderTop(){
     <div class="text-slate-500">${esc(cs.note||"")}</div>
     <div class="text-slate-500">${esc(cs.accuracy_tracking?.note||"")}</div>`;
   document.getElementById("trend").innerHTML=`<div class="font-bold">本批趨勢摘要（空間）</div><div class="mt-1">${esc(data.trend_summary||"查不到")}</div>`;
-  const ranked=[...data.games].filter(g=>g.prediction).sort((a,b)=>(b.prediction.confidence??0)-(a.prediction.confidence??0)).slice(0,5);
-  document.getElementById("confidence-rank").innerHTML=`<div class="font-bold">信心排名前 5（空間信心）</div>`+
-    ranked.map((g,i)=>`<div class="mt-1">${i+1}. ${esc(g.away_team)} @ ${esc(g.home_team)}（${esc(g.sport)} ${esc(g.commence_time.slice(11,16))}）— ${esc(g.prediction.pick)}，信心 ${esc(na(g.prediction.confidence))}，交叉：${esc(g.cross_analysis.status)}</div>`).join("");
+  const ranked=[...data.games].filter(g=>g.github_prediction?.available).sort((a,b)=>(b.github_prediction.confidence??0)-(a.github_prediction.confidence??0)).slice(0,5);
+  document.getElementById("confidence-rank").innerHTML=`<div class="font-bold">信心排名前 5（GitHub 信心）</div>`+
+    ranked.map((g,i)=>`<div class="mt-1">${i+1}. ${esc(g.away_team)} @ ${esc(g.home_team)}（${esc(g.sport)} ${esc(g.commence_time.slice(11,16))}）— ${esc(g.github_prediction.pick)}，信心 ${esc(na(g.github_prediction.confidence))}，交叉：${esc(g.cross_analysis.status)}</div>`).join("");
   const a=data.accuracy_summary;
   if(!a){document.getElementById("accuracy").innerHTML="<b>賽後準確度</b>：查不到";return;}
   const bySport=(a.by_sport_cumulative||[]).map(s=>`<tr class="border-t"><td class="py-1 pr-2 font-semibold">${esc(s.sport)}</td><td class="py-1">${esc(catLine(s.categories))}（已核查 ${s.matches} 場、查不到 ${s.uncertain} 場）</td></tr>`).join("");
@@ -112,17 +112,19 @@ function card(g){
   const ghBlock=gh.available?`
     <div class="grid grid-cols-2 md:grid-cols-3 gap-2 text-sm">
       <div class="bg-indigo-50 rounded-xl p-2.5"><div class="text-xs text-slate-500">獨贏（GitHub）</div><div class="font-semibold">${esc(gh.pick)}</div>
-        <div class="text-xs text-slate-500">機率 ${(gh.prob*100).toFixed(1)}% ・ 賠率 ${esc(gh.odds)}</div>
+        <div class="text-xs text-slate-500">機率 ${(gh.prob*100).toFixed(1)}% ・ 信心 ${esc(na(gh.confidence))} ・ 賠率 ${esc(gh.odds)}</div>
         <div class="text-xs text-slate-500">三方機率 客 ${pct(gh.prob_away)}／和 ${pct(gh.prob_draw)}／主 ${pct(gh.prob_home)}</div></div>
       <div class="bg-indigo-50 rounded-xl p-2.5"><div class="text-xs text-slate-500">讓分/受讓（GitHub）</div><div class="font-semibold">${esc(gh.spread.pick)}</div>
         <div class="text-xs text-slate-500">${esc(gh.spread.note)}</div></div>
       <div class="bg-indigo-50 rounded-xl p-2.5"><div class="text-xs text-slate-500">大小分（GitHub）</div><div class="font-semibold">${gh.total?esc(gh.total.pick):"查不到"}</div>
         <div class="text-xs text-slate-500">${gh.total?`門檻 ${gh.total.threshold} ・ 預期總分 ${gh.total.expected_total} ・ 機率 ${(gh.total.prob*100).toFixed(1)}% ・ ${esc(gh.total.note)}`:"此球類無模型門檻"}</div></div>
       <div class="bg-indigo-50 rounded-xl p-2.5"><div class="text-xs text-slate-500">預計比分（GitHub）</div><div class="font-semibold">${esc(gh.predicted_score)}</div>
-        <div class="text-xs text-slate-500">預期得分 ${esc(gh.expected_score)}</div></div>
+        <div class="text-xs text-slate-500">預期得分 ${esc(gh.expected_score)}</div><div class="text-xs text-slate-500">分節：${gh.period_scores?.length?gh.period_scores.map(x=>`${esc(x.label)} ${esc(x.away)}–${esc(x.home)}`).join("、"):"查不到"}</div></div>
       <div class="bg-indigo-50 rounded-xl p-2.5"><div class="text-xs text-slate-500">角球（GitHub，足球）</div><div class="font-semibold">${gh.corners?esc(gh.corners.pick):"不適用"}</div>
         <div class="text-xs text-slate-500">${gh.corners?`預估總角球 ${gh.corners.estimated_total} ・ ${esc(gh.corners.note)}`:""}</div></div>
     </div>
+    <div class="text-sm mt-3"><b>趨勢（GitHub）：</b>${esc(gh.trend||"查不到")}</div>
+    <details class="mt-2 text-sm"><summary class="font-semibold">理由全文（GitHub 獨立運算）</summary><div class="reason mt-1">${esc(gh.reasoning||"查不到")}</div></details>
     <div class="text-xs text-slate-500 mt-2">${esc(gh.basis)}</div>`
     :`<div class="text-sm text-amber-800">${esc(gh.note||"GitHub 無法獨立分析")}</div>`;
   return `<div class="bg-white rounded-2xl p-5 shadow-sm border ${cross.status==="共識"?"border-emerald-300":cross.status==="分歧"?"border-rose-300":"border-slate-200"}">
@@ -138,9 +140,10 @@ function card(g){
     </div>
     <h2 class="text-lg font-bold">${esc(g.away_team)} @ ${esc(g.home_team)}</h2>
     <div class="text-sm text-slate-500 mb-3">運彩賠率快照：客 ${esc(na(odds.away))}／和 ${esc(na(odds.draw))}／主 ${esc(na(odds.home))}${g.event_id_note?` ・ ${esc(g.event_id_note)}`:""}</div>
-    <div class="text-sm mb-3"><b>交叉結論：</b>${esc(cross.note||"")}</div>
+    <div class="font-bold text-sm mb-2">預測結果（GitHub 獨立運算）</div>${ghBlock}
+    <div class="font-bold text-sm mt-5 mb-2">交叉分析對照（空間預測，僅供比對）</div>
+    <div class="text-sm mb-3"><b>交叉結論：</b>${esc(cross.status)}${cross.prob_diff_pp!=null?`，機率差 ${cross.prob_diff_pp>0?"+":""}${cross.prob_diff_pp}pp`:""}。${esc(cross.note||"")}</div>
     ${spaceBlock}
-    <div class="font-bold text-sm mt-4 mb-2">GitHub 獨立分析</div>${ghBlock}
   </div>`;
 }
 function briefList(title,items){
