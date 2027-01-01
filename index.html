@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>全球種運彩 AI 分析與 65% 校準系統</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#F0F4F8] text-slate-900 min-h-screen p-4 md:p-8">
+  <div class="max-w-5xl mx-auto">
+    <header class="flex flex-wrap justify-between items-center gap-4 mb-6">
+      <div>
+        <h1 class="text-2xl font-bold tracking-tight">每日運彩自動分析批次</h1>
+        <p id="meta" class="text-sm text-slate-500 mt-1">載入中...</p>
+      </div>
+      <div id="accuracy-badge" class="bg-white border border-slate-200 rounded-xl px-4 py-2 text-sm font-medium shadow-sm">
+        總準確率：--%（目標 65%）
+      </div>
+    </header>
+
+    <div id="sport-filters" class="flex flex-wrap gap-2 mb-6"></div>
+    <div id="cards" class="grid gap-4"></div>
+  </div>
+
+  <script>
+    let allGames = [];
+    let currentSport = "全部";
+
+    function tierStyle(tier) {
+      if (tier === "高信心") return "bg-emerald-100 text-emerald-800";
+      if (tier === "觀望") return "bg-amber-100 text-amber-800";
+      return "bg-slate-200 text-slate-600";
+    }
+
+    function render() {
+      const filtersEl = document.getElementById("sport-filters");
+      const sports = ["全部", ...new Set(allGames.map(g => g.sport))];
+      filtersEl.innerHTML = sports.map(s => `
+        <button onclick="currentSport='${s}';render();"
+          class="px-4 py-1.5 rounded-full text-sm font-medium transition ${
+            currentSport === s ? 'bg-slate-900 text-white' : 'bg-white text-slate-700 border border-slate-200 hover:bg-slate-50'
+          }">${s}</button>
+      `).join("");
+
+      const filtered = currentSport === "全部" ? allGames : allGames.filter(g => g.sport === currentSport);
+      document.getElementById("cards").innerHTML = filtered.map(g => `
+        <div class="bg-white rounded-2xl p-5 shadow-sm border border-slate-200">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <div class="flex items-center gap-2 text-xs">
+              <span class="px-2.5 py-0.5 rounded-full bg-slate-100 font-semibold">${g.sport}</span>
+              <span class="text-slate-500">${g.league}</span>
+              <span class="px-2.5 py-0.5 rounded-full font-semibold ${tierStyle(g.confidence_tier)}">${g.confidence_tier}</span>
+            </div>
+            <span class="text-xs text-slate-400">${g.commence_time ? g.commence_time.slice(0, 16).replace("T", " ") : ""}</span>
+          </div>
+          <h2 class="text-lg font-bold mb-3">${g.away_team} @ ${g.home_team}</h2>
+          <div class="grid grid-cols-2 md:grid-cols-5 gap-2 text-sm">
+            <div class="bg-slate-50 rounded-xl p-2.5"><div class="text-xs text-slate-500">獨贏</div><div class="font-semibold">${g.markets.moneyline.pick}</div><div class="text-xs text-slate-400">${(g.markets.moneyline.prob*100).toFixed(1)}%</div></div>
+            <div class="bg-slate-50 rounded-xl p-2.5"><div class="text-xs text-slate-500">受讓</div><div class="font-semibold">${g.markets.spread.pick}</div></div>
+            <div class="bg-slate-50 rounded-xl p-2.5"><div class="text-xs text-slate-500">大小分</div><div class="font-semibold">${g.markets.total.pick}</div></div>
+            <div class="bg-slate-50 rounded-xl p-2.5"><div class="text-xs text-slate-500">角球</div><div class="font-semibold">${g.markets.corners.pick}</div></div>
+            <div class="bg-slate-50 rounded-xl p-2.5"><div class="text-xs text-slate-500">比分預測</div><div class="font-semibold">${g.markets.correct_score.pick}</div></div>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    fetch("./data/latest.json")
+      .then(r => r.json())
+      .then(data => {
+        allGames = data.games || [];
+        const acc = ((data.stats?.accuracy || 0) * 100).toFixed(1);
+        document.getElementById("meta").textContent = `最後更新：${data.generated_at} ・ 共 ${allGames.length} 場`;
+        document.getElementById("accuracy-badge").textContent = `總準確率：${acc}%（已結算 ${data.stats?.total_settled || 0} 場 / 目標 65%）`;
+        render();
+      })
+      .catch(() => {
+        document.getElementById("meta").textContent = "尚未讀取到 data/latest.json，請先執行一次 GitHub Actions。";
+      });
+  </script>
+</body>
+</html>
