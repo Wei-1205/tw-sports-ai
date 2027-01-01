@@ -1,44 +1,36 @@
+"""台灣運彩清單核對版分析引擎。
+
+原則：
+- 只分析 data/tw_slate.json 裡「核對過的台灣運彩清單」。
+  清單由 Muse 凌晨/中午排程用使用者 Chrome 讀
+  sportslottery.com.tw 當日賽事頁、逐場核對後匯出。
+- The Odds API 是國際莊家賠率，不是台灣運彩資料，
+  永遠不當作台灣運彩場次/賠率使用（預設連抓都不抓）。
+- 沒有核對清單、清單過期或核對不過時，輸出 0 場並標明原因，
+  不產生示範資料、不猜場次。
+"""
 from __future__ import annotations
 
 import json
 import math
 import os
-from datetime import datetime, timezone
+import re
+from collections import Counter
+from datetime import datetime
 from pathlib import Path
 from typing import Any
+from urllib.parse import urlparse
+from zoneinfo import ZoneInfo
 
-import requests
-
-API_KEY = os.getenv("ODDS_API_KEY", "").strip()
+TAIPEI = ZoneInfo("Asia/Taipei")
 DATA_DIR = Path("data")
 WEIGHTS_PATH = DATA_DIR / "weights.json"
+SLATE_PATH = DATA_DIR / "tw_slate.json"
 LATEST_PATH = DATA_DIR / "latest.json"
 HISTORY_DIR = DATA_DIR / "history"
-
 TARGET_ACCURACY = 0.65
-
-# The Odds API 常見主力球種代碼（可依需求增減，免費額度建議精選活躍聯賽）
-ACTIVE_SPORT_KEYS = [
-    "basketball_nba",
-    "basketball_euroleague",
-    "soccer_epl",
-    "soccer_spain_la_liga",
-    "soccer_italy_serie_a",
-    "soccer_germany_bundesliga",
-    "baseball_mlb",
-    "icehockey_nhl",
-    "americanfootball_nfl",
-    "tennis_atp_australian_open",
-]
-
-SPORT_ZH_MAP = {
-    "basketball": "籃球",
-    "soccer": "足球",
-    "baseball": "棒球",
-    "icehockey": "冰球",
-    "americanfootball": "美式足球",
-    "tennis": "網球",
-}
+TW_HOST = "sportslottery.com.tw"
+CJK = re.compile(r"[一-鿿]")
 
 
 def load_json(path: Path, default: Any) -> Any:
@@ -52,8 +44,23 @@ def save_json(path: Path, data: Any) -> None:
     path.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
+def parse_dt(value: Any) -> datetime | None:
+    if not isinstance(value, str) or not value.strip():
+        return None
+    try:
+        dt = datetime.fromisoformat(value.replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=TAIPEI)
+    return dt.astimezone(TAIPEI)
+
+
+def valid_odds(value: Any) -> bool:
+    return isinstance(value, (int, float)) and not isinstance(value, bool) and value > 1.0
+
+
 def remove_vig(odds_list: list[float]) -> list[float]:
-    """用比例法去除莊家抽水，取得較貼近真實的基準勝率。"""
     inv = [1.0 / o for o in odds_list if o and o > 1.0]
     total = sum(inv)
     if total <= 0:
@@ -65,306 +72,248 @@ def poisson_pmf(lam: float, k: int) -> float:
     return (math.exp(-lam) * (lam ** k)) / math.factorial(k)
 
 
-def estimate_soccer_score_and_corners(home_prob: float, away_prob: float) -> dict[str, Any]:
+def validate_slate(slate: Any, today: str) -> dict[str, Any]:
+    """回傳 {status, matches(通過核對), rejected[{event_id, reason}], meta}。
+
+    status: verified / empty / stale / rejected
+    整批拒絕：來源不是台灣運彩、日期篩選不對、場數/球類對不上。
+    逐場拒絕：缺場次編號、隊名無中文、開賽日期不對、編號重複、賠率異常。
     """
-    以去水後勝負機率反推期望進球數 (xG)，再用 Poisson 分佈推估最可能比分與角球大小基準。
-    """
+    meta = {
+        "source": "台灣運彩 sportslottery.com.tw",
+        "source_url": None,
+        "verified_date": None,
+        "date_filter_label": None,
+        "batch_id": None,
+        "window": None,
+        "fetched_at": None,
+    }
+    if not isinstance(slate, dict):
+        return {"status": "rejected", "matches": [], "rejected": [{"event_id": None, "reason": "tw_slate.json 格式不是物件"}], "meta": meta}
+
+    for key in meta:
+        if key in slate:
+            meta[key] = slate[key]
+    meta["source"] = "台灣運彩 sportslottery.com.tw"
+    matches = slate.get("matches")
+
+    if not isinstance(matches, list) or len(matches) == 0:
+        return {"status": "empty", "matches": [], "rejected": [], "meta": meta,
+                "note": "尚無核對過的台灣運彩清單，等待凌晨/中午排程讀取匯出。"}
+
+    # --- 整批核對 ---
+    batch_errors = []
+    if slate.get("source") != "taiwan_sportslottery":
+        batch_errors.append("source 不是 taiwan_sportslottery")
+    host = urlparse(str(slate.get("source_url") or "")).hostname or ""
+    if host != TW_HOST and not host.endswith("." + TW_HOST):
+        batch_errors.append(f"source_url 不是 {TW_HOST}")
+    if slate.get("date_filter_label") not in ("今天", "今日"):
+        batch_errors.append("date_filter_label 不是「今天」")
+    verified_date = slate.get("verified_date")
+    fetched = parse_dt(slate.get("fetched_at"))
+    if not verified_date or fetched is None:
+        batch_errors.append("缺 verified_date 或 fetched_at")
+    elif fetched.strftime("%Y-%m-%d") != verified_date:
+        batch_errors.append("fetched_at 日期與 verified_date 不一致")
+    if not slate.get("batch_id"):
+        batch_errors.append("缺 batch_id")
+    expected = slate.get("expected_count")
+    if expected is not None and expected != len(matches):
+        batch_errors.append(f"expected_count={expected} 與實際 {len(matches)} 場不一致")
+    sports_present = slate.get("sports_present")
+    if isinstance(sports_present, list) and sports_present:
+        actual_sports = sorted({str(m.get("sport")) for m in matches if isinstance(m, dict)})
+        if sorted(map(str, sports_present)) != actual_sports:
+            batch_errors.append(f"sports_present {sports_present} 與清單球類 {actual_sports} 不一致")
+
+    if batch_errors:
+        return {"status": "rejected", "matches": [],
+                "rejected": [{"event_id": None, "reason": "整批拒絕：" + "；".join(batch_errors)}],
+                "meta": meta}
+    if verified_date != today:
+        return {"status": "stale", "matches": [], "rejected": [], "meta": meta,
+                "note": f"清單是 {verified_date} 的，今天是 {today}，不分析舊清單。"}
+
+    # --- 逐場核對 ---
+    ok, rejected, seen = [], [], set()
+    for m in matches:
+        if not isinstance(m, dict):
+            rejected.append({"event_id": None, "reason": "場次格式錯誤"})
+            continue
+        eid = str(m.get("event_id") or "").strip()
+        reasons = []
+        if not eid:
+            reasons.append("缺場次編號")
+        elif eid in seen:
+            reasons.append("場次編號重複")
+        home, away = str(m.get("home_team") or ""), str(m.get("away_team") or "")
+        if not CJK.search(home) or not CJK.search(away):
+            reasons.append("隊名不是台灣運彩中文名")
+        if home and home == away:
+            reasons.append("主客隊相同")
+        if not str(m.get("sport") or "").strip():
+            reasons.append("缺球類")
+        start = parse_dt(m.get("commence_time"))
+        if start is None:
+            reasons.append("缺開賽時間")
+        elif start.strftime("%Y-%m-%d") != verified_date:
+            reasons.append("開賽日期與核對日期不一致")
+        odds = m.get("odds") or {}
+        for side in ("home", "draw", "away"):
+            if odds.get(side) is not None and not valid_odds(odds.get(side)):
+                reasons.append(f"{side} 賠率異常")
+        if reasons:
+            rejected.append({"event_id": eid or None, "reason": "；".join(reasons)})
+        else:
+            seen.add(eid)
+            ok.append(m)
+    return {"status": "verified" if ok else "rejected", "matches": ok,
+            "rejected": rejected, "meta": meta}
+
+
+def estimate_football_extras(home_prob: float, away_prob: float) -> dict[str, Any]:
     lam_home = round(max(0.6, min(2.6, 1.35 + (home_prob - away_prob) * 1.4)), 2)
     lam_away = round(max(0.5, min(2.4, 1.15 + (away_prob - home_prob) * 1.2)), 2)
-
-    best_score = "1-1"
-    best_p = 0.0
+    best_score, best_p = "1-1", 0.0
     for h in range(5):
         for a in range(5):
             p = poisson_pmf(lam_home, h) * poisson_pmf(lam_away, a)
             if p > best_p:
-                best_p = p
-                best_score = f"{h}-{a}"
-
+                best_p, best_score = p, f"{h}-{a}"
     est_corners = round(8.5 + (lam_home + lam_away) * 0.65, 1)
-    corners_line = 9.5
-    corners_pick = "大 9.5 角球" if est_corners >= corners_line + 0.4 else "小 9.5 角球"
+    return {
+        "correct_score": {"pick": best_score, "prob": round(best_p, 4),
+                          "note": f"模型估算（非運彩盤口）xG 主 {lam_home} / 客 {lam_away}"},
+        "corners": {"line": 9.5, "pick": "大 9.5 角球" if est_corners >= 9.9 else "小 9.5 角球",
+                    "est_total": est_corners, "prob": 0.56 if abs(est_corners - 9.5) >= 0.4 else 0.50,
+                    "note": "模型基準 9.5，非運彩官方角球盤口"},
+    }
+
+
+def analyze_match(m: dict[str, Any], meta: dict[str, Any], weights: dict[str, Any]) -> dict[str, Any]:
+    home, away = m["home_team"], m["away_team"]
+    odds = m.get("odds") or {}
+    candidates = []
+    if valid_odds(odds.get("home")):
+        candidates.append((f"{home} 主勝", float(odds["home"])))
+    if valid_odds(odds.get("draw")):
+        candidates.append(("和局", float(odds["draw"])))
+    if valid_odds(odds.get("away")):
+        candidates.append((f"{away} 客勝", float(odds["away"])))
+    if candidates:
+        probs = remove_vig([c[1] for c in candidates])
+        idx = max(range(len(candidates)), key=lambda i: probs[i])
+        moneyline = {"pick": candidates[idx][0], "odds": candidates[idx][1],
+                     "prob": round(probs[idx], 4), "note": "台灣運彩賠率去水估計"}
+        prob_by_label = {candidates[i][0]: probs[i] for i in range(len(candidates))}
+        home_prob = prob_by_label.get(f"{home} 主勝", 0.0)
+        away_prob = prob_by_label.get(f"{away} 客勝", 0.0)
+    else:
+        moneyline = {"pick": "賠率未開/鎖盤", "odds": 0.0, "prob": 0.0,
+                     "note": "台灣運彩頁面未顯示獨贏賠率，不猜"}
+        home_prob = away_prob = 0.0
+
+    spread = m.get("spread") or {}
+    if spread.get("line") is not None and valid_odds(spread.get("home_odds")) and valid_odds(spread.get("away_odds")):
+        p = remove_vig([float(spread["home_odds"]), float(spread["away_odds"])])
+        if p[0] >= p[1]:
+            spread_pick = {"pick": f"{home} {float(spread['line']):+g}", "odds": float(spread["home_odds"]), "prob": round(p[0], 4)}
+        else:
+            spread_pick = {"pick": f"{away} {-float(spread['line']):+g}", "odds": float(spread["away_odds"]), "prob": round(p[1], 4)}
+    else:
+        spread_pick = {"pick": "盤口線查不到", "odds": 0.0, "prob": 0.0,
+                       "note": "清單未帶來源讓分線，不編造"}
+
+    total = m.get("total") or {}
+    if total.get("line") is not None and valid_odds(total.get("over_odds")) and valid_odds(total.get("under_odds")):
+        p = remove_vig([float(total["over_odds"]), float(total["under_odds"])])
+        if p[0] >= p[1]:
+            total_pick = {"pick": f"大分 {total['line']}", "odds": float(total["over_odds"]), "prob": round(p[0], 4)}
+        else:
+            total_pick = {"pick": f"小分 {total['line']}", "odds": float(total["under_odds"]), "prob": round(p[1], 4)}
+    else:
+        total_pick = {"pick": "盤口線查不到", "odds": 0.0, "prob": 0.0,
+                      "note": "清單未帶來源大小分線，不編造"}
+
+    if m.get("sport") in ("足球", "五人制足球") and candidates:
+        extras = estimate_football_extras(home_prob, away_prob)
+    else:
+        extras = {"correct_score": {"pick": "不適用", "prob": 0.0, "note": "僅足球提供模型比分"},
+                  "corners": {"line": None, "pick": "不適用", "est_total": None, "prob": 0.0}}
+
+    ml_edge = weights.get("markets", {}).get("moneyline", {}).get("min_edge", 0.03)
+    threshold = max(0.58, 0.55 + ml_edge * 2)
+    tier = "高信心" if moneyline["prob"] >= threshold else ("觀望" if moneyline["prob"] >= 0.52 else "跳過")
 
     return {
-        "correct_score": {
-            "pick": best_score,
-            "prob": round(best_p, 4),
-            "note": f"xG 估算 主 {lam_home} / 客 {lam_away}",
-        },
-        "corners": {
-            "line": corners_line,
-            "pick": corners_pick,
-            "est_total": est_corners,
-            "prob": 0.56 if abs(est_corners - corners_line) >= 0.4 else 0.50,
-        },
-    }
-
-
-def fetch_odds_for_sport(sport_key: str) -> list[dict[str, Any]]:
-    if not API_KEY:
-        return []
-    url = f"https://api.the-odds-api.com/v4/sports/{sport_key}/odds/"
-    params = {
-        "apiKey": API_KEY,
-        "regions": "eu,us",
-        "markets": "h2h,spreads,totals",
-        "oddsFormat": "decimal",
-    }
-    try:
-        resp = requests.get(url, params=params, timeout=20)
-        if resp.status_code == 200:
-            return resp.json()
-    except requests.RequestException:
-        pass
-    return []
-
-
-def fetch_scores_for_sport(sport_key: str) -> list[dict[str, Any]]:
-    if not API_KEY:
-        return []
-    url = f"https://api.the-odds-api.com/v4/sports/{sport_key}/scores/"
-    params = {
-        "apiKey": API_KEY,
-        "daysFrom": 2,
-    }
-    try:
-        resp = requests.get(url, params=params, timeout=20)
-        if resp.status_code == 200:
-            return resp.json()
-    except requests.RequestException:
-        pass
-    return []
-
-
-def extract_best_markets(event: dict[str, Any], weights: dict[str, Any]) -> dict[str, Any]:
-    """從各家莊家整理出：獨贏(h2h)、受讓(spreads)、大小分(totals) 並套用動態門檻。"""
-    home = event.get("home_team", "")
-    away = event.get("away_team", "")
-    bookmakers = event.get("bookmakers", [])
-    sport_prefix = event.get("sport_key", "").split("_")[0]
-
-    h2h_odds: dict[str, list[float]] = {home: [], away: [], "Draw": []}
-    spread_pick = None
-    total_pick = None
-
-    for bm in bookmakers:
-        for mk in bm.get("markets", []):
-            key = mk.get("key")
-            outcomes = mk.get("outcomes", [])
-            if key == "h2h":
-                for o in outcomes:
-                    name = o.get("name")
-                    price = o.get("price")
-                    if name in h2h_odds and isinstance(price, (int, float)):
-                        h2h_odds[name].append(float(price))
-            elif key == "spreads" and spread_pick is None and len(outcomes) >= 2:
-                o0, o1 = outcomes[0], outcomes[1]
-                probs = remove_vig([float(o0.get("price", 1.9)), float(o1.get("price", 1.9))])
-                idx = 0 if probs[0] >= probs[1] else 1
-                chosen = outcomes[idx]
-                pt = chosen.get("point")
-                spread_pick = {
-                    "pick": f"{chosen.get('name')} {pt:+g}" if pt is not None else chosen.get("name"),
-                    "odds": float(chosen.get("price", 0)),
-                    "prob": round(probs[idx], 4),
-                }
-            elif key == "totals" and total_pick is None and len(outcomes) >= 2:
-                o0, o1 = outcomes[0], outcomes[1]
-                probs = remove_vig([float(o0.get("price", 1.9)), float(o1.get("price", 1.9))])
-                idx = 0 if probs[0] >= probs[1] else 1
-                chosen = outcomes[idx]
-                label = "大分" if chosen.get("name") == "Over" else "小分"
-                total_pick = {
-                    "pick": f"{label} {chosen.get('point')}",
-                    "odds": float(chosen.get("price", 0)),
-                    "prob": round(probs[idx], 4),
-                }
-
-    avg_home = sum(h2h_odds[home]) / len(h2h_odds[home]) if h2h_odds[home] else 0.0
-    avg_away = sum(h2h_odds[away]) / len(h2h_odds[away]) if h2h_odds[away] else 0.0
-    avg_draw = sum(h2h_odds["Draw"]) / len(h2h_odds["Draw"]) if h2h_odds["Draw"] else 0.0
-
-    probs_raw = [avg_home, avg_away] + ([avg_draw] if avg_draw > 1.0 else [])
-    fair = remove_vig(probs_raw)
-    fair_home = fair[0] if len(fair) > 0 else 0.0
-    fair_away = fair[1] if len(fair) > 1 else 0.0
-    fair_draw = fair[2] if len(fair) > 2 else 0.0
-
-    ml_candidates = [
-        (f"{home} 主勝", fair_home, avg_home),
-        (f"{away} 客勝", fair_away, avg_away),
-    ]
-    if fair_draw > 0:
-        ml_candidates.append(("和局", fair_draw, avg_draw))
-    best_ml = max(ml_candidates, key=lambda x: x[1])
-
-    # 足球自動補充角球與正確比分模型
-    extra = estimate_soccer_score_and_corners(fair_home, fair_away) if sport_prefix == "soccer" else {
-        "correct_score": {"pick": "不適用", "prob": 0.0, "note": "僅足球提供泊松比分"},
-        "corners": {"line": None, "pick": "不適用", "est_total": None, "prob": 0.0},
-    }
-
-    # 依據目前動態權重與門檻決定是否列為「高信心」
-    ml_min_edge = weights["markets"]["moneyline"]["min_edge"]
-    min_prob_for_65 = max(0.58, 0.55 + ml_min_edge * 2)
-    confidence = "高信心" if best_ml[1] >= min_prob_for_65 else ("觀望" if best_ml[1] >= 0.52 else "跳過")
-
-    return {
-        "event_id": event.get("id"),
-        "sport": SPORT_ZH_MAP.get(sport_prefix, sport_prefix),
-        "league": event.get("sport_title", ""),
-        "commence_time": event.get("commence_time", ""),
+        "event_id": str(m["event_id"]),
+        "sport": m.get("sport"),
+        "league": m.get("league") or "",
+        "country": m.get("country") or "",
+        "commence_time": parse_dt(m["commence_time"]).isoformat(),
         "home_team": home,
         "away_team": away,
-        "confidence_tier": confidence,
-        "markets": {
-            "moneyline": {
-                "pick": best_ml[0],
-                "odds": round(best_ml[2], 2),
-                "prob": round(best_ml[1], 4),
-            },
-            "spread": spread_pick or {"pick": "無盤口", "odds": 0.0, "prob": 0.0},
-            "total": total_pick or {"pick": "無盤口", "odds": 0.0, "prob": 0.0},
-            "corners": extra["corners"],
-            "correct_score": extra["correct_score"],
+        "confidence_tier": tier,
+        "source": {
+            "verified_taiwan_sportslottery": True,
+            "source_url": meta.get("source_url"),
+            "batch_id": meta.get("batch_id"),
+            "fetched_at": meta.get("fetched_at"),
+            "odds_snapshot": odds,
         },
+        "markets": {"moneyline": moneyline, "spread": spread_pick, "total": total_pick,
+                    "corners": extras["corners"], "correct_score": extras["correct_score"]},
         "settled": False,
         "result": None,
     }
 
 
-def settle_and_recalibrate(weights: dict[str, Any]) -> None:
-    """讀取歷史賽果對帳，並依目標 65% 自動微調各盤口權重與門檻。"""
-    if not HISTORY_DIR.exists():
-        return
-
-    score_map: dict[str, tuple[int, int]] = {}
-    for sk in ACTIVE_SPORT_KEYS:
-        for g in fetch_scores_for_sport(sk):
-            if g.get("completed") and g.get("scores"):
-                home = g.get("home_team")
-                away = g.get("away_team")
-                hs = as_ = None
-                for s in g["scores"]:
-                    if s.get("name") == home:
-                        hs = int(s.get("score", 0))
-                    elif s.get("name") == away:
-                        as_ = int(s.get("score", 0))
-                if hs is not None and as_ is not None:
-                    score_map[g["id"]] = (hs, as_)
-
-    for hist_file in sorted(HISTORY_DIR.glob("*.json")):
-        batch = load_json(hist_file, {})
-        changed = False
-        for game in batch.get("games", []):
-            if game.get("settled") or game.get("event_id") not in score_map:
-                continue
-            hs, as_ = score_map[game["event_id"]]
-            ml_pick = game["markets"]["moneyline"]["pick"]
-            hit = (
-                (hs > as_ and "主勝" in ml_pick)
-                or (as_ > hs and "客勝" in ml_pick)
-                or (hs == as_ and "和局" in ml_pick)
-            )
-            game["settled"] = True
-            game["result"] = "HIT" if hit else "MISS"
-            changed = True
-
-            # 更新總體與盤口帳本
-            weights["overall"]["total_settled"] += 1
-            if hit:
-                weights["overall"]["hits"] += 1
-            mk = weights["markets"]["moneyline"]
-            mk["total"] += 1
-            if hit:
-                mk["hits"] += 1
-
-            # 更新各球種帳本
-            sp = game["sport"]
-            sp_stat = weights["sports"].setdefault(sp, {"total": 0, "hits": 0, "accuracy": 0.0})
-            sp_stat["total"] += 1
-            if hit:
-                sp_stat["hits"] += 1
-            sp_stat["accuracy"] = round(sp_stat["hits"] / sp_stat["total"], 4)
-
-        if changed:
-            save_json(hist_file, batch)
-
-    total = weights["overall"]["total_settled"]
-    if total > 0:
-        weights["overall"]["accuracy"] = round(weights["overall"]["hits"] / total, 4)
-
-    # 動態微調規則：目標 65%
-    for mk_name, mk_data in weights["markets"].items():
-        if mk_data["total"] >= 10:
-            acc = mk_data["hits"] / mk_data["total"]
-            if acc < TARGET_ACCURACY:
-                mk_data["weight"] = round(max(0.2, mk_data["weight"] - 0.05), 2)
-                mk_data["min_edge"] = round(min(0.12, mk_data["min_edge"] + 0.01), 3)
-            else:
-                mk_data["weight"] = round(min(1.5, mk_data["weight"] + 0.03), 2)
-                mk_data["min_edge"] = round(max(0.02, mk_data["min_edge"] - 0.005), 3)
-
-    weights["last_updated"] = datetime.now(timezone.utc).isoformat()
-
-
 def run() -> None:
+    now = datetime.now(TAIPEI)
+    today = now.strftime("%Y-%m-%d")
     weights = load_json(WEIGHTS_PATH, {
-        "target_accuracy": TARGET_ACCURACY,
-        "last_updated": None,
+        "target_accuracy": TARGET_ACCURACY, "last_updated": None,
         "overall": {"total_settled": 0, "hits": 0, "accuracy": 0.0, "roi_flat": 0.0},
-        "markets": {
-            "moneyline": {"weight": 1.0, "min_edge": 0.03, "total": 0, "hits": 0},
-            "spread": {"weight": 1.0, "min_edge": 0.03, "total": 0, "hits": 0},
-            "total": {"weight": 1.0, "min_edge": 0.03, "total": 0, "hits": 0},
-            "corners": {"weight": 0.7, "min_edge": 0.05, "total": 0, "hits": 0},
-            "correct_score": {"weight": 0.6, "min_edge": 0.06, "total": 0, "hits": 0},
-        },
+        "markets": {k: {"weight": 1.0, "min_edge": 0.03, "total": 0, "hits": 0}
+                    for k in ("moneyline", "spread", "total", "corners", "correct_score")},
         "sports": {},
     })
-
-    # 1. 先對帳前幾天賽事並動態調整權重
-    settle_and_recalibrate(weights)
+    weights["last_updated"] = now.isoformat()
     save_json(WEIGHTS_PATH, weights)
 
-    # 2. 抓取今日最新賽事並分析 5 大盤口
-    games: list[dict[str, Any]] = []
-    if API_KEY:
-        for sk in ACTIVE_SPORT_KEYS:
-            for ev in fetch_odds_for_sport(sk)[:5]:  # 每聯賽取前 5 場避免免費額度爆表
-                games.append(extract_best_markets(ev, weights))
-    else:
-        # 尚未填入 ODDS_API_KEY 時的測試示範資料
-        games = [
-            {
-                "event_id": "DEMO-SOCCER-01",
-                "sport": "足球",
-                "league": "EPL",
-                "commence_time": datetime.now(timezone.utc).isoformat(),
-                "home_team": "Arsenal",
-                "away_team": "Chelsea",
-                "confidence_tier": "高信心",
-                "markets": {
-                    "moneyline": {"pick": "Arsenal 主勝", "odds": 1.68, "prob": 0.61},
-                    "spread": {"pick": "Arsenal -0.75", "odds": 1.92, "prob": 0.56},
-                    "total": {"pick": "大分 2.5", "odds": 1.85, "prob": 0.57},
-                    "corners": {"line": 9.5, "pick": "大 9.5 角球", "est_total": 10.2, "prob": 0.56},
-                    "correct_score": {"pick": "2-1", "prob": 0.11, "note": "xG 估算 主 1.85 / 客 0.95"},
-                },
-                "settled": False,
-                "result": None,
-            }
-        ]
+    slate = load_json(SLATE_PATH, {"matches": []})
+    result = validate_slate(slate, today)
+    games = [analyze_match(m, result["meta"], weights) for m in result["matches"]]
 
+    verification = {
+        "status": result["status"],
+        "note": result.get("note", ""),
+        "checked_at": now.isoformat(),
+        "verified_count": len(games),
+        "rejected_count": len(result["rejected"]),
+        "rejected": result["rejected"],
+        "sports_counts": dict(Counter(g["sport"] for g in games)),
+        **result["meta"],
+    }
     payload = {
-        "generated_at": datetime.now(timezone.utc).isoformat(),
+        "generated_at": now.isoformat(),
+        "verification": verification,
+        "cross_check": {
+            "source": "The Odds API（國際莊家賠率，非台灣運彩）",
+            "enabled": os.getenv("ENABLE_ODDS_CROSSCHECK", "").lower() == "true",
+            "used_for_picks": False,
+            "note": "國際賠率不作為台灣運彩場次或賠率；本版預設不抓取。",
+        },
         "stats": weights["overall"],
         "market_weights": weights["markets"],
         "games": games,
     }
     save_json(LATEST_PATH, payload)
-    today_tag = datetime.now().strftime("%Y-%m-%d")
-    save_json(HISTORY_DIR / f"{today_tag}.json", payload)
+    if games and result["meta"].get("batch_id"):
+        safe = re.sub(r"[^A-Za-z0-9._-]", "_", str(result["meta"]["batch_id"]))
+        save_json(HISTORY_DIR / f"{safe}.json", payload)
+    print(f"verification={result['status']} verified={len(games)} rejected={len(result['rejected'])}")
 
 
 if __name__ == "__main__":

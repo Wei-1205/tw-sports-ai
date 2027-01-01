@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>全球種運彩 AI 分析與 65% 校準系統</title>
+  <title>台灣運彩 AI 分析（清單核對版）</title>
   <script src="https://cdn.tailwindcss.com"></script>
 </head>
 <body class="bg-[#F0F4F8] text-slate-900 min-h-screen p-4 md:p-8">
   <div class="max-w-5xl mx-auto">
-    <header class="flex flex-wrap justify-between items-center gap-4 mb-6">
+    <header class="flex flex-wrap justify-between items-center gap-4 mb-4">
       <div>
-        <h1 class="text-2xl font-bold tracking-tight">每日運彩自動分析批次</h1>
+        <h1 class="text-2xl font-bold tracking-tight">台灣運彩自動分析（清單核對版）</h1>
         <p id="meta" class="text-sm text-slate-500 mt-1">載入中...</p>
       </div>
       <div id="accuracy-badge" class="bg-white border border-slate-200 rounded-xl px-4 py-2 text-sm font-medium shadow-sm">
@@ -18,6 +18,7 @@
       </div>
     </header>
 
+    <div id="verification" class="rounded-2xl p-4 mb-6 text-sm border bg-white border-slate-200">核對狀態載入中...</div>
     <div id="sport-filters" class="flex flex-wrap gap-2 mb-6"></div>
     <div id="cards" class="grid gap-4"></div>
   </div>
@@ -25,6 +26,7 @@
   <script>
     let allGames = [];
     let currentSport = "全部";
+    const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 
     function tierStyle(tier) {
       if (tier === "高信心") return "bg-emerald-100 text-emerald-800";
@@ -32,37 +34,59 @@
       return "bg-slate-200 text-slate-600";
     }
 
+    function renderVerification(v) {
+      const el = document.getElementById("verification");
+      if (!v) { el.textContent = "尚無核對資訊。"; return; }
+      const ok = v.status === "verified";
+      el.className = "rounded-2xl p-4 mb-6 text-sm border " + (ok
+        ? "bg-emerald-50 border-emerald-200 text-emerald-900"
+        : "bg-amber-50 border-amber-200 text-amber-900");
+      const statusText = {verified: "已核對台灣運彩清單", empty: "尚無核對清單（等待凌晨/中午排程讀取）",
+        stale: "清單已過期，不分析舊場次", rejected: "清單核對未通過，整批未採用"}[v.status] || v.status;
+      const counts = v.sports_counts ? Object.entries(v.sports_counts).map(([k, n]) => `${k} ${n}`).join("、") : "";
+      const rejected = (v.rejected || []).map(r => `場次 ${esc(r.event_id ?? "-")}：${esc(r.reason)}`).join("<br>");
+      el.innerHTML = `
+        <div class="font-bold">${esc(statusText)}</div>
+        <div class="mt-1">來源：${esc(v.source || "")} ・ 批次：${esc(v.batch_id || "-")} ・ 核對日期：${esc(v.verified_date || "-")}
+        ・ 讀取時間：${esc((v.fetched_at || "-").slice(0, 16).replace("T", " "))}</div>
+        <div>通過 ${v.verified_count ?? 0} 場${counts ? "（" + esc(counts) + "）" : ""} ・ 拒絕 ${v.rejected_count ?? 0} 場</div>
+        ${v.note ? `<div>${esc(v.note)}</div>` : ""}
+        ${rejected ? `<div class="mt-1 text-xs">${rejected}</div>` : ""}`;
+    }
+
     function render() {
       const filtersEl = document.getElementById("sport-filters");
       const sports = ["全部", ...new Set(allGames.map(g => g.sport))];
       filtersEl.innerHTML = sports.map(s => `
-        <button onclick="currentSport='${s}';render();"
+        <button data-sport="${esc(s)}"
           class="px-4 py-1.5 rounded-full text-sm font-medium transition ${
             currentSport === s ? 'bg-slate-900 text-white' : 'bg-white text-slate-700 border border-slate-200 hover:bg-slate-50'
-          }">${s}</button>
+          }">${esc(s)}</button>
       `).join("");
+      filtersEl.querySelectorAll("button").forEach(b => b.onclick = () => { currentSport = b.dataset.sport; render(); });
 
       const filtered = currentSport === "全部" ? allGames : allGames.filter(g => g.sport === currentSport);
-      document.getElementById("cards").innerHTML = filtered.map(g => `
+      document.getElementById("cards").innerHTML = filtered.length ? filtered.map(g => `
         <div class="bg-white rounded-2xl p-5 shadow-sm border border-slate-200">
           <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-            <div class="flex items-center gap-2 text-xs">
-              <span class="px-2.5 py-0.5 rounded-full bg-slate-100 font-semibold">${g.sport}</span>
-              <span class="text-slate-500">${g.league}</span>
-              <span class="px-2.5 py-0.5 rounded-full font-semibold ${tierStyle(g.confidence_tier)}">${g.confidence_tier}</span>
+            <div class="flex flex-wrap items-center gap-2 text-xs">
+              <span class="px-2.5 py-0.5 rounded-full bg-slate-100 font-semibold">${esc(g.sport)}</span>
+              <span class="text-slate-500">${esc([g.country, g.league].filter(Boolean).join(" / "))}</span>
+              <span class="px-2.5 py-0.5 rounded-full font-semibold ${tierStyle(g.confidence_tier)}">${esc(g.confidence_tier)}</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 font-semibold">已核對台灣運彩 ・ 場次 ${esc(g.event_id)}</span>
             </div>
-            <span class="text-xs text-slate-400">${g.commence_time ? g.commence_time.slice(0, 16).replace("T", " ") : ""}</span>
+            <span class="text-xs text-slate-400">${esc((g.commence_time || "").slice(0, 16).replace("T", " "))}</span>
           </div>
-          <h2 class="text-lg font-bold mb-3">${g.away_team} @ ${g.home_team}</h2>
+          <h2 class="text-lg font-bold mb-3">${esc(g.away_team)} @ ${esc(g.home_team)}</h2>
           <div class="grid grid-cols-2 md:grid-cols-5 gap-2 text-sm">
-            <div class="bg-slate-50 rounded-xl p-2.5"><div class="text-xs text-slate-500">獨贏</div><div class="font-semibold">${g.markets.moneyline.pick}</div><div class="text-xs text-slate-400">${(g.markets.moneyline.prob*100).toFixed(1)}%</div></div>
-            <div class="bg-slate-50 rounded-xl p-2.5"><div class="text-xs text-slate-500">受讓</div><div class="font-semibold">${g.markets.spread.pick}</div></div>
-            <div class="bg-slate-50 rounded-xl p-2.5"><div class="text-xs text-slate-500">大小分</div><div class="font-semibold">${g.markets.total.pick}</div></div>
-            <div class="bg-slate-50 rounded-xl p-2.5"><div class="text-xs text-slate-500">角球</div><div class="font-semibold">${g.markets.corners.pick}</div></div>
-            <div class="bg-slate-50 rounded-xl p-2.5"><div class="text-xs text-slate-500">比分預測</div><div class="font-semibold">${g.markets.correct_score.pick}</div></div>
+            <div class="bg-slate-50 rounded-xl p-2.5"><div class="text-xs text-slate-500">獨贏（運彩賠率）</div><div class="font-semibold">${esc(g.markets.moneyline.pick)}</div><div class="text-xs text-slate-400">${g.markets.moneyline.odds ? "賠率 " + g.markets.moneyline.odds + " ・ " : ""}${(g.markets.moneyline.prob*100).toFixed(1)}%</div></div>
+            <div class="bg-slate-50 rounded-xl p-2.5"><div class="text-xs text-slate-500">受讓</div><div class="font-semibold">${esc(g.markets.spread.pick)}</div></div>
+            <div class="bg-slate-50 rounded-xl p-2.5"><div class="text-xs text-slate-500">大小分</div><div class="font-semibold">${esc(g.markets.total.pick)}</div></div>
+            <div class="bg-slate-50 rounded-xl p-2.5"><div class="text-xs text-slate-500">角球（模型估算）</div><div class="font-semibold">${esc(g.markets.corners.pick)}</div></div>
+            <div class="bg-slate-50 rounded-xl p-2.5"><div class="text-xs text-slate-500">比分預測（模型）</div><div class="font-semibold">${esc(g.markets.correct_score.pick)}</div></div>
           </div>
         </div>
-      `).join("");
+      `).join("") : `<div class="bg-white rounded-2xl p-6 text-center text-slate-500 border border-slate-200">目前沒有通過核對的台灣運彩場次。凌晨/中午排程讀取並匯出清單後，這裡會自動更新。</div>`;
     }
 
     fetch("./data/latest.json")
@@ -70,8 +94,9 @@
       .then(data => {
         allGames = data.games || [];
         const acc = ((data.stats?.accuracy || 0) * 100).toFixed(1);
-        document.getElementById("meta").textContent = `最後更新：${data.generated_at} ・ 共 ${allGames.length} 場`;
+        document.getElementById("meta").textContent = `最後更新：${(data.generated_at || "").slice(0, 16).replace("T", " ")} ・ 共 ${allGames.length} 場（僅台灣運彩核對清單）`;
         document.getElementById("accuracy-badge").textContent = `總準確率：${acc}%（已結算 ${data.stats?.total_settled || 0} 場 / 目標 65%）`;
+        renderVerification(data.verification);
         render();
       })
       .catch(() => {
