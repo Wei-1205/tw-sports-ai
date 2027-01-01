@@ -576,6 +576,7 @@ def run() -> None:
     if games and result["meta"].get("batch_id"):
         safe = re.sub(r"[^A-Za-z0-9._-]", "_", str(result["meta"]["batch_id"]))
         save_json(HISTORY_DIR / f"{safe}.json", payload)
+    ds.save_cache()
     print(f"verification={result['status']} verified={len(games)} rejected={len(result['rejected'])}")
 
 

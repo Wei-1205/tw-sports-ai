@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import json
 import os
+import time
 import re
 import unicodedata
 import urllib.parse
@@ -27,6 +28,26 @@ THESPORTSDB_KEY = os.getenv("THESPORTSDB_KEY", "123").strip() or "123"
 USER_AGENT = "tw-sports-ai/1.0 (personal analysis; free public APIs)"
 TIMEOUT = 8
 _cache: dict[str, Any] = {}
+_CACHE_PATH = os.path.join("data", "api_cache.json")
+_CACHE_TTL = 6 * 3600  # 6 小時內重用，減少免費 API 速率壓力
+_disk_cache: dict[str, Any] = {}
+try:
+    with open(_CACHE_PATH, encoding="utf-8") as _f:
+        _disk_cache = json.load(_f)
+except Exception:
+    _disk_cache = {}
+
+
+def save_cache() -> None:
+    try:
+        os.makedirs("data", exist_ok=True)
+        cutoff = time.time() - 7 * 86400
+        pruned = {k: v for k, v in _disk_cache.items()
+                  if isinstance(v, dict) and v.get("ts", 0) > cutoff}
+        with open(_CACHE_PATH, "w", encoding="utf-8") as f:
+            json.dump(pruned, f, ensure_ascii=False)
+    except Exception:
+        pass
 
 SPORT_EN = {"足球": "soccer", "五人制足球": "soccer", "籃球": "basketball",
             "冰球": "hockey", "棒球": "baseball", "美式足球": "football",
@@ -122,13 +143,32 @@ TEAM_EN: dict[str, str] = {
 def http_get_json(url: str, headers: dict | None = None) -> Any | None:
     if url in _cache:
         return _cache[url]
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, **(headers or {})})
-    try:
-        with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
-            data = json.loads(r.read().decode("utf-8", "replace"))
-    except Exception:
-        data = None
+    hit = _disk_cache.get(url)
+    if isinstance(hit, dict) and time.time() - hit.get("ts", 0) < _CACHE_TTL:
+        _cache[url] = hit.get("data")
+        return _cache[url]
+    data = None
+    for attempt in range(3):
+        req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, **(headers or {})})
+        try:
+            with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
+                data = json.loads(r.read().decode("utf-8", "replace"))
+            break
+        except urllib.error.HTTPError as e:
+            if e.code == 429 and attempt < 2:
+                time.sleep(3 * (attempt + 1))
+                continue
+            break
+        except Exception:
+            if attempt < 1:
+                time.sleep(1.5)
+                continue
+            break
+    if "thesportsdb.com" in url:
+        time.sleep(0.4)  # 免費 key 速率保護
     _cache[url] = data
+    if data is not None and len(json.dumps(data)) < 60000:
+        _disk_cache[url] = {"ts": time.time(), "data": data}
     return data
 
 
