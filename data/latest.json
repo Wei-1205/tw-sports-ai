@@ -1,20 +1,25 @@
 {
-  "generated_at": "2027-01-01T11:22:58.373498+08:00",
+  "generated_at": "2027-01-01T13:04:12.025166+08:00",
   "verification": {
-    "status": "empty",
-    "note": "尚無核對過的台灣運彩清單，等待凌晨/中午排程讀取匯出。",
-    "checked_at": "2027-01-01T11:22:58.373498+08:00",
+    "status": "rejected",
+    "note": "",
+    "checked_at": "2027-01-01T13:04:12.025166+08:00",
     "verified_count": 0,
-    "rejected_count": 0,
-    "rejected": [],
+    "rejected_count": 1,
+    "rejected": [
+      {
+        "event_id": null,
+        "reason": "整批拒絕：sports_present ['排球', '足球', '籃球', '飛鏢', '網球'] 與清單球類 ['籃球', '網球', '足球', '飛鏢'] 不一致"
+      }
+    ],
     "sports_counts": {},
     "source": "台灣運彩 sportslottery.com.tw",
     "source_url": "https://www.sportslottery.com.tw/sportsbook/daily-coupons",
-    "verified_date": null,
+    "verified_date": "2027-01-01",
     "date_filter_label": "今天",
-    "batch_id": null,
-    "window": null,
-    "fetched_at": null
+    "batch_id": "2027-01-01-noon-1253",
+    "window": "12:00-23:59",
+    "fetched_at": "2027-01-01T12:54:00+08:00"
   },
   "cross_check": {
     "source": "The Odds API（國際莊家賠率，非台灣運彩）",
