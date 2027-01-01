@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-01T13:17:37.071716+08:00",
+  "generated_at": "2027-01-01T13:28:01.556614+08:00",
   "verification": {
     "status": "verified",
     "note": "",
-    "checked_at": "2027-01-01T13:17:37.071716+08:00",
+    "checked_at": "2027-01-01T13:28:01.556614+08:00",
     "verified_count": 29,
     "rejected_count": 0,
     "rejected": [],
@@ -25,2179 +25,195 @@
     "scope_note": "與運彩分析空間比賽列表一致：今天共 29 場（中午批次未開賽 28 場＋上午已開賽待對答案 1 場）；已核查完成 13 場與查不到/不確定 4 場（皆 2026-12-31）另列於 graded_recent / uncertain，不計入 expected_count。",
     "source": "台灣運彩 sportslottery.com.tw"
   },
-  "trend_summary": "今日比賽列表 29 場（網球 3 場、足球 20 場、籃球 4 場、飛鏢 2 場）：已開賽待對答案 1 場、未開賽 28 場；獨贏客勝 9、和局 0、主勝 20，大小分大分 22、小分 7。摘要由今天全批（凌晨+中午）重算，與頁首及各球類計數一致；對答案於開賽約 2 小時後自動開始、之後每 1 小時重試直到核對完成，已完賽移出列表進已核查完成賽事。",
-  "accuracy_summary": {
+  "github_accuracy_summary": {
+    "source": "GitHub 自己預測對答案（免費 API 查實際比分），不使用空間準確度",
+    "graded_matches": 0,
+    "uncertain_matches": 1,
     "cumulative_categories": {
-      "corners": {
-        "accuracy": 57.2,
-        "graded": 313,
-        "hit": 179,
-        "miss": 134,
-        "push": 0
-      },
       "direction": {
-        "accuracy": 53.8,
-        "graded": 1067,
-        "hit": 574,
-        "miss": 493,
-        "push": 0
-      },
-      "score": {
-        "accuracy": 8,
-        "graded": 1067,
-        "hit": 85,
-        "miss": 982,
-        "push": 0
-      },
-      "spread": {
-        "accuracy": 62.1,
-        "graded": 1067,
-        "hit": 663,
-        "miss": 404,
-        "push": 0
+        "hit": 0,
+        "graded": 0,
+        "accuracy": null
       },
       "total": {
-        "accuracy": 56.3,
-        "graded": 1067,
-        "hit": 601,
-        "miss": 459,
-        "push": 7
+        "hit": 0,
+        "graded": 0,
+        "accuracy": null
+      },
+      "spread": {
+        "hit": 0,
+        "graded": 0,
+        "accuracy": null
+      },
+      "corners": {
+        "hit": 0,
+        "graded": 0,
+        "accuracy": null
+      },
+      "score": {
+        "hit": 0,
+        "graded": 0,
+        "accuracy": null
       }
     },
     "last7": {
-      "accuracy": 54.6,
-      "graded": 348,
-      "hit": 190,
-      "miss": 158,
-      "push": 0,
-      "uncertain": 63
+      "hit": 0,
+      "graded": 0,
+      "accuracy": null,
+      "uncertain": 1
     },
     "last28": {
-      "accuracy": 53.8,
-      "graded": 1067,
-      "hit": 574,
-      "miss": 493,
-      "push": 0,
-      "uncertain": 276
+      "hit": 0,
+      "graded": 0,
+      "accuracy": null,
+      "uncertain": 1
     },
-    "last28_categories": {
-      "corners": {
-        "accuracy": 57.2,
-        "graded": 313,
-        "hit": 179,
-        "miss": 134,
-        "push": 0
-      },
+    "last7_categories": {
       "direction": {
-        "accuracy": 53.8,
-        "graded": 1067,
-        "hit": 574,
-        "miss": 493,
-        "push": 0
-      },
-      "score": {
-        "accuracy": 8,
-        "graded": 1067,
-        "hit": 85,
-        "miss": 982,
-        "push": 0
-      },
-      "spread": {
-        "accuracy": 62.1,
-        "graded": 1067,
-        "hit": 663,
-        "miss": 404,
-        "push": 0
+        "hit": 0,
+        "graded": 0,
+        "accuracy": null
       },
       "total": {
-        "accuracy": 56.3,
-        "graded": 1067,
-        "hit": 601,
-        "miss": 459,
-        "push": 7
+        "hit": 0,
+        "graded": 0,
+        "accuracy": null
+      },
+      "spread": {
+        "hit": 0,
+        "graded": 0,
+        "accuracy": null
+      },
+      "corners": {
+        "hit": 0,
+        "graded": 0,
+        "accuracy": null
+      },
+      "score": {
+        "hit": 0,
+        "graded": 0,
+        "accuracy": null
       }
     },
-    "by_sport_cumulative": [
+    "last28_categories": {
+      "direction": {
+        "hit": 0,
+        "graded": 0,
+        "accuracy": null
+      },
+      "total": {
+        "hit": 0,
+        "graded": 0,
+        "accuracy": null
+      },
+      "spread": {
+        "hit": 0,
+        "graded": 0,
+        "accuracy": null
+      },
+      "corners": {
+        "hit": 0,
+        "graded": 0,
+        "accuracy": null
+      },
+      "score": {
+        "hit": 0,
+        "graded": 0,
+        "accuracy": null
+      }
+    },
+    "today_categories": {
+      "direction": {
+        "hit": 0,
+        "graded": 0,
+        "accuracy": null
+      },
+      "total": {
+        "hit": 0,
+        "graded": 0,
+        "accuracy": null
+      },
+      "spread": {
+        "hit": 0,
+        "graded": 0,
+        "accuracy": null
+      },
+      "corners": {
+        "hit": 0,
+        "graded": 0,
+        "accuracy": null
+      },
+      "score": {
+        "hit": 0,
+        "graded": 0,
+        "accuracy": null
+      }
+    },
+    "by_sport_cumulative": [],
+    "by_confidence": [
       {
-        "categories": {
-          "corners": {
-            "accuracy": 57.2,
-            "graded": 313,
-            "hit": 179,
-            "miss": 134,
-            "push": 0
-          },
-          "direction": {
-            "accuracy": 45.8,
-            "graded": 354,
-            "hit": 162,
-            "miss": 192,
-            "push": 0
-          },
-          "score": {
-            "accuracy": 8.8,
-            "graded": 354,
-            "hit": 31,
-            "miss": 323,
-            "push": 0
-          },
-          "spread": {
-            "accuracy": 69.5,
-            "graded": 354,
-            "hit": 246,
-            "miss": 108,
-            "push": 0
-          },
-          "total": {
-            "accuracy": 55.6,
-            "graded": 354,
-            "hit": 197,
-            "miss": 157,
-            "push": 0
-          }
-        },
-        "matches": 354,
-        "sport": "足球",
-        "uncertain": 78
+        "label": "信心 0-54",
+        "hit": 0,
+        "graded": 0,
+        "accuracy": null,
+        "uncertain": 1
       },
       {
-        "categories": {
-          "corners": {
-            "accuracy": null,
-            "graded": 0,
-            "hit": 0,
-            "miss": 0,
-            "push": 0
-          },
-          "direction": {
-            "accuracy": 60.4,
-            "graded": 288,
-            "hit": 174,
-            "miss": 114,
-            "push": 0
-          },
-          "score": {
-            "accuracy": 0,
-            "graded": 288,
-            "hit": 0,
-            "miss": 288,
-            "push": 0
-          },
-          "spread": {
-            "accuracy": 50.3,
-            "graded": 288,
-            "hit": 145,
-            "miss": 143,
-            "push": 0
-          },
-          "total": {
-            "accuracy": 62.2,
-            "graded": 288,
-            "hit": 179,
-            "miss": 108,
-            "push": 1
-          }
-        },
-        "matches": 288,
-        "sport": "籃球",
-        "uncertain": 36
+        "label": "信心 55-64",
+        "hit": 0,
+        "graded": 0,
+        "accuracy": null,
+        "uncertain": 1
       },
       {
-        "categories": {
-          "corners": {
-            "accuracy": null,
-            "graded": 0,
-            "hit": 0,
-            "miss": 0,
-            "push": 0
-          },
-          "direction": {
-            "accuracy": 53.7,
-            "graded": 242,
-            "hit": 130,
-            "miss": 112,
-            "push": 0
-          },
-          "score": {
-            "accuracy": 9.1,
-            "graded": 242,
-            "hit": 22,
-            "miss": 220,
-            "push": 0
-          },
-          "spread": {
-            "accuracy": 62.4,
-            "graded": 242,
-            "hit": 151,
-            "miss": 91,
-            "push": 0
-          },
-          "total": {
-            "accuracy": 52.9,
-            "graded": 242,
-            "hit": 128,
-            "miss": 114,
-            "push": 0
-          }
-        },
-        "matches": 242,
-        "sport": "冰球",
-        "uncertain": 100
+        "label": "信心 65-74",
+        "hit": 0,
+        "graded": 0,
+        "accuracy": null,
+        "uncertain": 1
       },
       {
-        "categories": {
-          "corners": {
-            "accuracy": null,
-            "graded": 0,
-            "hit": 0,
-            "miss": 0,
-            "push": 0
-          },
-          "direction": {
-            "accuracy": 69.9,
-            "graded": 73,
-            "hit": 51,
-            "miss": 22,
-            "push": 0
-          },
-          "score": {
-            "accuracy": 24.7,
-            "graded": 73,
-            "hit": 18,
-            "miss": 55,
-            "push": 0
-          },
-          "spread": {
-            "accuracy": 74,
-            "graded": 73,
-            "hit": 54,
-            "miss": 19,
-            "push": 0
-          },
-          "total": {
-            "accuracy": 56.2,
-            "graded": 73,
-            "hit": 41,
-            "miss": 32,
-            "push": 0
-          }
-        },
-        "matches": 73,
-        "sport": "排球",
-        "uncertain": 31
-      },
-      {
-        "categories": {
-          "corners": {
-            "accuracy": null,
-            "graded": 0,
-            "hit": 0,
-            "miss": 0,
-            "push": 0
-          },
-          "direction": {
-            "accuracy": 56.3,
-            "graded": 32,
-            "hit": 18,
-            "miss": 14,
-            "push": 0
-          },
-          "score": {
-            "accuracy": 34.4,
-            "graded": 32,
-            "hit": 11,
-            "miss": 21,
-            "push": 0
-          },
-          "spread": {
-            "accuracy": 59.4,
-            "graded": 32,
-            "hit": 19,
-            "miss": 13,
-            "push": 0
-          },
-          "total": {
-            "accuracy": 56.3,
-            "graded": 32,
-            "hit": 18,
-            "miss": 14,
-            "push": 0
-          }
-        },
-        "matches": 32,
-        "sport": "網球",
-        "uncertain": 2
-      },
-      {
-        "categories": {
-          "corners": {
-            "accuracy": null,
-            "graded": 0,
-            "hit": 0,
-            "miss": 0,
-            "push": 0
-          },
-          "direction": {
-            "accuracy": 50,
-            "graded": 22,
-            "hit": 11,
-            "miss": 11,
-            "push": 0
-          },
-          "score": {
-            "accuracy": 0,
-            "graded": 22,
-            "hit": 0,
-            "miss": 22,
-            "push": 0
-          },
-          "spread": {
-            "accuracy": 50,
-            "graded": 22,
-            "hit": 11,
-            "miss": 11,
-            "push": 0
-          },
-          "total": {
-            "accuracy": 63.6,
-            "graded": 22,
-            "hit": 14,
-            "miss": 8,
-            "push": 0
-          }
-        },
-        "matches": 22,
-        "sport": "美式足球",
-        "uncertain": 6
-      },
-      {
-        "categories": {
-          "corners": {
-            "accuracy": null,
-            "graded": 0,
-            "hit": 0,
-            "miss": 0,
-            "push": 0
-          },
-          "direction": {
-            "accuracy": 50,
-            "graded": 20,
-            "hit": 10,
-            "miss": 10,
-            "push": 0
-          },
-          "score": {
-            "accuracy": 15,
-            "graded": 20,
-            "hit": 3,
-            "miss": 17,
-            "push": 0
-          },
-          "spread": {
-            "accuracy": 65,
-            "graded": 20,
-            "hit": 13,
-            "miss": 7,
-            "push": 0
-          },
-          "total": {
-            "accuracy": 30,
-            "graded": 20,
-            "hit": 6,
-            "miss": 8,
-            "push": 6
-          }
-        },
-        "matches": 20,
-        "sport": "飛鏢",
-        "uncertain": 4
-      },
-      {
-        "categories": {
-          "corners": {
-            "accuracy": null,
-            "graded": 0,
-            "hit": 0,
-            "miss": 0,
-            "push": 0
-          },
-          "direction": {
-            "accuracy": 45,
-            "graded": 20,
-            "hit": 9,
-            "miss": 11,
-            "push": 0
-          },
-          "score": {
-            "accuracy": 0,
-            "graded": 20,
-            "hit": 0,
-            "miss": 20,
-            "push": 0
-          },
-          "spread": {
-            "accuracy": 70,
-            "graded": 20,
-            "hit": 14,
-            "miss": 6,
-            "push": 0
-          },
-          "total": {
-            "accuracy": 40,
-            "graded": 20,
-            "hit": 8,
-            "miss": 12,
-            "push": 0
-          }
-        },
-        "matches": 20,
-        "sport": "聯合式橄欖球",
-        "uncertain": 7
-      },
-      {
-        "categories": {
-          "corners": {
-            "accuracy": null,
-            "graded": 0,
-            "hit": 0,
-            "miss": 0,
-            "push": 0
-          },
-          "direction": {
-            "accuracy": 50,
-            "graded": 14,
-            "hit": 7,
-            "miss": 7,
-            "push": 0
-          },
-          "score": {
-            "accuracy": 0,
-            "graded": 14,
-            "hit": 0,
-            "miss": 14,
-            "push": 0
-          },
-          "spread": {
-            "accuracy": 57.1,
-            "graded": 14,
-            "hit": 8,
-            "miss": 6,
-            "push": 0
-          },
-          "total": {
-            "accuracy": 57.1,
-            "graded": 14,
-            "hit": 8,
-            "miss": 6,
-            "push": 0
-          }
-        },
-        "matches": 14,
-        "sport": "手球",
-        "uncertain": 7
-      },
-      {
-        "categories": {
-          "corners": {
-            "accuracy": null,
-            "graded": 0,
-            "hit": 0,
-            "miss": 0,
-            "push": 0
-          },
-          "direction": {
-            "accuracy": 100,
-            "graded": 2,
-            "hit": 2,
-            "miss": 0,
-            "push": 0
-          },
-          "score": {
-            "accuracy": 0,
-            "graded": 2,
-            "hit": 0,
-            "miss": 2,
-            "push": 0
-          },
-          "spread": {
-            "accuracy": 100,
-            "graded": 2,
-            "hit": 2,
-            "miss": 0,
-            "push": 0
-          },
-          "total": {
-            "accuracy": 100,
-            "graded": 2,
-            "hit": 2,
-            "miss": 0,
-            "push": 0
-          }
-        },
-        "matches": 2,
-        "sport": "五人制足球",
-        "uncertain": 4
-      },
-      {
-        "categories": {
-          "corners": {
-            "accuracy": null,
-            "graded": 0,
-            "hit": 0,
-            "miss": 0,
-            "push": 0
-          },
-          "direction": {
-            "accuracy": null,
-            "graded": 0,
-            "hit": 0,
-            "miss": 0,
-            "push": 0
-          },
-          "score": {
-            "accuracy": null,
-            "graded": 0,
-            "hit": 0,
-            "miss": 0,
-            "push": 0
-          },
-          "spread": {
-            "accuracy": null,
-            "graded": 0,
-            "hit": 0,
-            "miss": 0,
-            "push": 0
-          },
-          "total": {
-            "accuracy": null,
-            "graded": 0,
-            "hit": 0,
-            "miss": 0,
-            "push": 0
-          }
-        },
-        "matches": 0,
-        "sport": "橄欖球",
+        "label": "信心 75-100",
+        "hit": 0,
+        "graded": 0,
+        "accuracy": null,
         "uncertain": 1
       }
     ],
-    "by_confidence": [
-      {
-        "accuracy": 61.5,
-        "graded": 13,
-        "hit": 8,
-        "label": "信心 75+",
-        "miss": 5,
-        "push": 0,
-        "uncertain": 2
-      },
-      {
-        "accuracy": 61,
-        "graded": 246,
-        "hit": 150,
-        "label": "信心 60–74",
-        "miss": 96,
-        "push": 0,
-        "uncertain": 50
-      },
-      {
-        "accuracy": 51.5,
-        "graded": 808,
-        "hit": 416,
-        "label": "信心 60 以下",
-        "miss": 392,
-        "push": 0,
-        "uncertain": 224
-      }
-    ],
-    "today_categories": {
-      "corners": {
-        "accuracy": null,
-        "graded": 0,
-        "hit": 0,
-        "miss": 0,
-        "push": 0
-      },
-      "direction": {
-        "accuracy": null,
-        "graded": 0,
-        "hit": 0,
-        "miss": 0,
-        "push": 0
-      },
-      "score": {
-        "accuracy": null,
-        "graded": 0,
-        "hit": 0,
-        "miss": 0,
-        "push": 0
-      },
-      "spread": {
-        "accuracy": null,
-        "graded": 0,
-        "hit": 0,
-        "miss": 0,
-        "push": 0
-      },
-      "total": {
-        "accuracy": null,
-        "graded": 0,
-        "hit": 0,
-        "miss": 0,
-        "push": 0
-      }
-    },
-    "hit_stats": {
-      "cornersHit": 179,
-      "cornersMiss": 134,
-      "pushCount": 7,
-      "scoreHit": 85,
-      "scoreMiss": 982,
-      "spreadHit": 663,
-      "spreadMiss": 404,
-      "totalHit": 601,
-      "totalMiss": 459,
-      "uncertainCount": 276,
-      "winHit": 574,
-      "winMiss": 493
-    },
-    "weekly_reports": [
-      {
-        "week_start": "2026-12-21",
-        "week_end": "2026-12-27",
-        "summary": "上週（2026-12-21至2026-12-27）已核查完成賽事503場，五項全計入的準確度為預測方向53.1%（267/503）、大小分56.7%（285/503）、受讓盤（讓分/受讓）62.6%（315/503）、角球66.7%（64/96）、比分7.4%（37/503），其中盤口線查不到時，大小分依門檻、讓分/受讓依預測分差、角球依預測角球數判定。只有查不到/不確定另外統計、不計入分母，上週該類共93場；本週至今已核查完成賽事0場，預測方向準確度尚無樣本，樣本不足，請勿過度解讀。下週校正重點是足球近28天預測方向僅46.4%（150/323），信心上限降至60且趨勢判斷更保守，冷門或和局方向須有明確ESPN/背景數據支持（獨立估計機率高於賠率隱含）才選，不得只因賠率低就選熱門。籃球59.9%（142/237）、冰球53.2%（116/218）與網球56.3%（18/32）的信心上限降至70，以避免高信心冷門判斷；排球68.7%（46/67）維持目前信心尺度，聯合式橄欖球42.1%（8/19）則降至60並更保守，但網球與聯合式橄欖球樣本較少，不宜過度解讀。"
-      },
-      {
-        "week_start": "2026-12-14",
-        "week_end": "2026-12-20",
-        "summary": "上週（2026-12-14至2026-12-20）已核查完成賽事441場，五項全計入的準確度為預測方向54.2%（239/441）、大小分52.8%（233/441）、受讓盤（讓分/受讓）61%（269/441）、角球49.7%（97/195）、比分9.1%（40/441）；盤口線查不到時，大小分依門檻、讓分/受讓依預測分差、角球依預測角球數判定，只有查不到/不確定23場另外統計不計入分母。本週至今已核查完成賽事58場，命中27場、未命中31場、走盤0場、查不到/不確定0場，預測方向準確度46.6%。近28天預測方向準確度為53.3%（266/499），其中足球僅46.9%（106/226），而聯合式橄欖球9場、手球5場與五人制足球2場樣本不足，不宜過度解讀其百分比。下週校正重點為足球信心上限降至60、趨勢判斷更保守，冷門或和局須有明確ESPN/背景數據支持且獨立估計機率高於賠率隱含才選，不得只因賠率低就選熱門；籃球、冰球、網球與美式足球信心上限降至70、避免高信心冷門判斷，排球則維持目前信心尺度。"
-      },
-      {
-        "week_start": "2026-12-07",
-        "week_end": "2026-12-13",
-        "summary": "上週（2026-12-07 至 2026-12-13）已對答案 0 場，預測方向、大小分、受讓盤（讓分／受讓）、角球與比分準確度皆為尚無樣本，樣本不足，無法據此判斷表現。本週至今已對答案 1 場，命中 1、未命中 0、走盤 0，預測方向準確度 100%，但僅 1 場、樣本不足，不宜過度解讀。查不到／不確定另外統計、不計入準確度，上週與本週至今皆為 0 場。下週校正重點維持保守，信心不超過 75，預測機率向運彩賠率隱含機率收斂，不因單週結果大幅調整趨勢判斷。"
-      }
-    ]
+    "note": "尚無已對答案樣本（0/0），累積中；查不到實際比分的場次不計入分母、不編造。"
   },
-  "graded_recent": [
-    {
-      "event_id": "space-3088",
-      "sport": "籃球",
-      "league": "",
-      "country": "",
-      "home_team": "金州勇士",
-      "away_team": "休士頓火箭",
-      "commence_time": "2026-12-31T11:00:00+08:00",
-      "status": "已核查完成",
-      "prediction": {
-        "pick": "休士頓火箭客勝",
-        "market": "獨贏",
-        "odds": null,
-        "winProb": 78,
-        "confidence": 70,
-        "probAway": 78,
-        "probDraw": null,
-        "probHome": 22,
-        "spreadPick": "金州勇士受讓",
-        "spreadSide": "home",
-        "spreadLine": null,
-        "spreadProb": 52,
-        "spreadConfidence": 34,
-        "spreadReasoning": "預期分差：休士頓火箭預期得分 128.0、金州勇士預期得分 116.1（預計比分 128:116）；分布計算金州勇士實際分差達到或超過預測分差 -12 的機率約 52%，高於另一邊，故讓分/受讓選金州勇士受讓。讓分盤口線查不到，賽後依預測比分的預測分差對答案，照樣計入受讓盤準確度。（每日微調：昨日籃球讓分/受讓 60%（6/10），機率向 50% 收縮 6%、信心-3、上限 81）",
-        "totalPick": "大分",
-        "totalLine": null,
-        "totalThreshold": 168,
-        "totalProb": 86,
-        "totalConfidence": 68,
-        "totalReasoning": "預期總分約 244.0（休士頓火箭預期得分 128.0＋金州勇士預期得分 116.1，由兩隊本季/近5/10場/主客場場均得失合成；聯賽平均總分約 168.0），大小分門檻 168（盤口線查不到，以聯賽平均總分為門檻，非官方線）；預期總分高於門檻 76.0，依差距相對總分波動推估大分機率約 86%、小分約 14%，故選大分（約 86%）。賽後依同一門檻對答案（大分實際總分高於門檻、小分低於門檻），照樣計入大小分準確度。（每日微調：昨日籃球大小分 50%（5/10），機率向 50% 收縮 5%、信心-2、上限 83）",
-        "predictedScore": "128:116",
-        "altScores": [
-          "130:115",
-          "126:114"
-        ],
-        "periodScores": [
-          {
-            "away": 28,
-            "home": 26,
-            "label": "第1節"
-          },
-          {
-            "away": 41,
-            "home": 26,
-            "label": "第2節"
-          },
-          {
-            "away": 29,
-            "home": 31,
-            "label": "第3節"
-          },
-          {
-            "away": 30,
-            "home": 33,
-            "label": "第4節"
-          }
-        ],
-        "cornersPick": "",
-        "cornersPred": null,
-        "cornersLine": null,
-        "cornersProb": null,
-        "cornersConfidence": null,
-        "cornersReasoning": "",
-        "trend": "預期得分 128.0:116.1（總分約 244.0，聯賽平均約 168.0），配合選邊最可能比分 128:116（約 1%），大小分大分（預期總分 244.0 vs 門檻 168，約 86%），讓分/受讓看金州勇士受讓。",
-        "reasoning": "ESPN 歷史交叉比對（nba）：休士頓火箭本季22勝10敗，主場14勝3敗、客場8勝7敗，近5場2勝3敗，場均得分 115.2、失分 111.8；金州勇士本季16勝17敗，主場11勝4敗、客場5勝13敗，近5場1勝4敗，場均得分 109.4、失分 114.4；交手近1次休士頓火箭1勝0敗。三方估計機率：客勝 78%、主勝 22%（運彩賠率未提供）。數據模型：依ESPN戰績（本季/主客場/近5/10場場均得失、場均積分、連勝連敗、休息天數、交手、排名/積分）換算攻防強度與預期得分，再以場均得分與節奏常態分布估三方機率，數據權重 82%、賠率隱含只作校準權重 18%。關鍵數字：休士頓火箭（ESPN）本季22勝10敗，場均得分 117.6、失分 110.0，近5場場均得分 115.2、失分 111.8，客場場均得分 119.0、失分 112.9，連敗2場，休息0天；金州勇士（ESPN）本季16勝17敗，場均得分 112.6、失分 113.4，近5場場均得分 109.4、失分 114.4，主場場均得分 116.6、失分 107.7，連敗1場，休息2天；交手近1次、場均總分 223.0；預期得分 客 128.0／主 116.1（聯賽平均每隊約 84）。選估計機率最高的「休士頓火箭客勝」。預計比分 128:116（分布最可能比分，約 1%），大小分大分（約 86%），讓分/受讓金州勇士受讓（約 52%）。每日微調：依昨日（2026-12-30）籃球獨贏 60%（6/10），今日機率向賠率隱含收縮 14%、選邊門檻+1.8 個百分點、信心-7（上限 73），獨贏連續 10 天低於目標已加重修正，朝週 65%／月 70% 目標訓練。",
-        "source": "台灣運彩",
-        "sourceUrls": [
-          {
-            "title": "台灣運彩每日賽事頁（核對官方賠率）",
-            "url": "https://www.sportslottery.com.tw/sportsbook/daily-coupons"
-          },
-          {
-            "title": "ESPN API 歷史戰績（National Basketball Association）Houston Rockets at Golden State Warriors",
-            "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/10/schedule?lang=en&region=us"
-          }
-        ],
-        "league": "",
-        "gradeStatus": "graded",
-        "result": "miss",
-        "spreadResult": "hit",
-        "totalResult": "hit",
-        "cornersResult": "pending",
-        "scoreResult": "miss",
-        "actualScore": "105:106",
-        "actualCorners": null,
-        "actualTotal": 211,
-        "gradeNote": "ESPN API：National Basketball Association Houston Rockets 105:106 Golden State Warriors（終場）",
-        "gradeReason": "",
-        "gradeBasis": "獨贏：依終場比分 105:106 判定（未命中）\n讓分/受讓：盤口線查不到，依預測比分 128:116 的所選方預測分差 -12 對答案（實際分差 +1，達到或超過預測分差，命中）\n大小分：盤口線查不到，依分析時門檻 168（聯賽平均總分，非官方盤口線）對答案（實際總分 211，大分需實際總分高於門檻，命中）\n比分：預測 128:116、實際 105:106（未命中）",
-        "liveClock": ""
-      }
-    },
-    {
-      "event_id": "space-3089",
-      "sport": "冰球",
-      "league": "",
-      "country": "",
-      "home_team": "聖地牙哥海鷗",
-      "away_team": "聖荷西梭魚",
-      "commence_time": "2026-12-31T11:00:00+08:00",
-      "status": "已核查完成",
-      "prediction": {
-        "pick": "聖地牙哥海鷗主勝",
-        "market": "獨贏",
-        "odds": 1.9,
-        "winProb": 44,
-        "confidence": 50,
-        "probAway": 40,
-        "probDraw": 16,
-        "probHome": 44,
-        "spreadPick": "聖荷西梭魚受讓",
-        "spreadSide": "away",
-        "spreadLine": null,
-        "spreadProb": 71,
-        "spreadConfidence": 54,
-        "spreadReasoning": "預期分差：聖荷西梭魚預期得球 2.9、聖地牙哥海鷗預期得球 3.0（預計比分 2:3）；分布計算聖荷西梭魚實際分差達到或超過預測分差 -1 的機率約 73%，高於另一邊，故讓分/受讓選聖荷西梭魚受讓。讓分盤口線查不到，賽後依預測比分的預測分差對答案，照樣計入受讓盤準確度。（每日微調：昨日冰球讓分/受讓 37.5%（3/8），機率向 50% 收縮 10%、信心-5、上限 77）",
-        "totalPick": "小分",
-        "totalLine": null,
-        "totalThreshold": 5.9,
-        "totalProb": 50,
-        "totalConfidence": 31,
-        "totalReasoning": "預期總球約 5.9（聖荷西梭魚預期得球 2.9＋聖地牙哥海鷗預期得球 3.0，由兩隊本季/近5/10場/主客場場均得失合成；聯賽平均總球約 5.9），大小分門檻 5.9（盤口線查不到，以聯賽平均總分為門檻，非官方線）；預期總球約等於門檻，依差距相對總分波動推估大分機率約 50%、小分約 50%，故選小分（約 50%）。賽後依同一門檻對答案（大分實際總分高於門檻、小分低於門檻），照樣計入大小分準確度。（每日微調：昨日冰球大小分 50%（4/8），機率向 50% 收縮 5%、信心-2、上限 83）",
-        "predictedScore": "2:3",
-        "altScores": [
-          "2:2",
-          "3:2"
-        ],
-        "periodScores": [
-          {
-            "away": 0,
-            "home": 1,
-            "label": "第1節"
-          },
-          {
-            "away": 1,
-            "home": 1,
-            "label": "第2節"
-          },
-          {
-            "away": 1,
-            "home": 1,
-            "label": "第3節"
-          }
-        ],
-        "cornersPick": "",
-        "cornersPred": null,
-        "cornersLine": null,
-        "cornersProb": null,
-        "cornersConfidence": null,
-        "cornersReasoning": "",
-        "trend": "預期得球 2.9:3.0（總球約 5.9，聯賽平均約 5.9），配合選邊最可能比分 2:3（約 5.1%），大小分小分（預期總球 5.9 vs 門檻 5.9，約 50%），讓分/受讓看聖荷西梭魚受讓。",
-        "reasoning": "公開戰績交叉比對：聖荷西梭魚公開戰績本季16勝0和15敗、近5場4勝0和1敗、積分33（來源《AHL Game Preview: San Jose Barracuda at 》）；聖地牙哥海鷗公開戰績本季15勝0和11敗、近5場2勝0和3敗、積分36（來源《AHL Game Preview: San Jose Barracuda at 》）；交手：game six of an eight-game season series（來源：公開資料：AHL Game Preview: San Jose Barracuda at San Diego Gulls with）。ESPN 逐場查詢紀錄：以英文名「San Jose Barracuda／San Diego Gulls」查 ESPN search（客隊候選：無候選；主隊候選：無候選），查過聯賽 scoreboard（2026-12-31、2026-12-30）：nhl（National Hockey League）、mens-college-hockey（NCAA Men's Ice Hockey）、pwhl（PWHL）；結果：查過 3 個聯賽 scoreboard 未對到本場，客隊「San Jose Barracuda」在 ESPN search 查不到候選球隊/選手，查不到可引用的 ESPN 歷史戰績，不編造，改依運彩賠率與公開背景判斷。三方估計機率：客勝 40%、和局 16%、主勝 44%（運彩賠率客勝 2.25、和局 3.55、主勝 1.9）。數據模型：依公開搜尋戰績（本季/主客場/近5/10場場均得失、場均積分、連勝連敗、休息天數、交手、排名/積分）換算攻防強度與預期得分，再以Poisson 進球期望分布估三方機率，數據權重 82%、賠率隱含只作校準權重 18%。關鍵數字：聖荷西梭魚（公開搜尋）本季16勝0和15敗；聖地牙哥海鷗（公開搜尋）本季15勝0和11敗；預期得球 客 2.9／主 3.0（聯賽平均每隊約 2.95）。選估計機率最高的「聖地牙哥海鷗主勝」；和局估計 16%，未達選和局的價值條件（估計需明顯高於賠率隱含且接近最高機率），故不選和局。預計比分 2:3（分布最可能比分，約 5.1%），大小分小分（約 50%），讓分/受讓聖荷西梭魚受讓（約 73%）。每日微調：依昨日（2026-12-30）冰球獨贏 62.5%（5/8），今日機率向賠率隱含收縮 13%、選邊門檻+1.7 個百分點、信心-6（上限 74），獨贏連續 10 天低於目標已加重修正，朝週 65%／月 70% 目標訓練。",
-        "source": "台灣運彩",
-        "sourceUrls": [
-          {
-            "title": "台灣運彩每日賽事頁（核對官方賠率）",
-            "url": "https://www.sportslottery.com.tw/sportsbook/daily-coupons"
-          },
-          {
-            "title": "公開資料：AHL Game Preview: San Jose Barracuda at San Diego Gulls with",
-            "url": "https://insidetherink.com/ahl-game-preview-san-jose-barracuda-at-san-diego-gulls-with-projected-lines-12-30-2026/"
-          },
-          {
-            "title": "GAMEDAY: BARRACUDA AT GULLS",
-            "url": "https://sjbarracuda.com/news/gameday-barracuda-at-gulls-36"
-          }
-        ],
-        "league": "",
-        "gradeStatus": "graded",
-        "result": "hit",
-        "spreadResult": "hit",
-        "totalResult": "hit",
-        "cornersResult": "pending",
-        "scoreResult": "hit",
-        "actualScore": "2:3",
-        "actualCorners": null,
-        "actualTotal": 5,
-        "gradeNote": "終場客隊:主隊為2:3，聖地牙哥海鷗延長賽才獲勝，正規時間為和局，故獨贏主勝未命中。",
-        "gradeReason": "",
-        "gradeBasis": "獨贏：依終場比分 2:3 判定（命中）\n讓分/受讓：盤口線查不到，依預測比分 2:3 的所選方預測分差 -1 對答案（實際分差 -1，達到或超過預測分差，命中）\n大小分：盤口線查不到，依分析時門檻 5.9（聯賽平均總分，非官方盤口線）對答案（實際總分 5，小分需實際總分低於門檻，命中）\n比分：預測 2:3、實際 2:3（命中）",
-        "liveClock": ""
-      }
-    },
-    {
-      "event_id": "space-3090",
-      "sport": "冰球",
-      "league": "",
-      "country": "",
-      "home_team": "洛杉磯國王",
-      "away_team": "多倫多楓葉",
-      "commence_time": "2026-12-31T11:00:00+08:00",
-      "status": "已核查完成",
-      "prediction": {
-        "pick": "洛杉磯國王主勝",
-        "market": "獨贏",
-        "odds": 1.85,
-        "winProb": 63,
-        "confidence": 64,
-        "probAway": 22,
-        "probDraw": 15,
-        "probHome": 63,
-        "spreadPick": "多倫多楓葉受讓",
-        "spreadSide": "away",
-        "spreadLine": null,
-        "spreadProb": 60,
-        "spreadConfidence": 40,
-        "spreadReasoning": "預期分差：多倫多楓葉預期得球 2.4、洛杉磯國王預期得球 4.3（預計比分 2:4）；分布計算多倫多楓葉實際分差達到或超過預測分差 -2 的機率約 61%，高於另一邊，故讓分/受讓選多倫多楓葉受讓。讓分盤口線查不到，賽後依預測比分的預測分差對答案，照樣計入受讓盤準確度。（每日微調：昨日冰球讓分/受讓 37.5%（3/8），機率向 50% 收縮 10%、信心-5、上限 77）",
-        "totalPick": "大分",
-        "totalLine": null,
-        "totalThreshold": 5.9,
-        "totalProb": 62,
-        "totalConfidence": 42,
-        "totalReasoning": "預期總球約 6.7（多倫多楓葉預期得球 2.4＋洛杉磯國王預期得球 4.3，由兩隊本季/近5/10場/主客場場均得失合成；聯賽平均總球約 5.9），大小分門檻 5.9（盤口線查不到，以聯賽平均總分為門檻，非官方線）；預期總球高於門檻 0.8，依差距相對總分波動推估大分機率約 62%、小分約 38%，故選大分（約 62%）。賽後依同一門檻對答案（大分實際總分高於門檻、小分低於門檻），照樣計入大小分準確度。（每日微調：昨日冰球大小分 50%（4/8），機率向 50% 收縮 5%、信心-2、上限 83）",
-        "predictedScore": "2:4",
-        "altScores": [
-          "2:3",
-          "2:5"
-        ],
-        "periodScores": [
-          {
-            "away": 0,
-            "home": 1,
-            "label": "第1節"
-          },
-          {
-            "away": 1,
-            "home": 2,
-            "label": "第2節"
-          },
-          {
-            "away": 1,
-            "home": 1,
-            "label": "第3節"
-          }
-        ],
-        "cornersPick": "",
-        "cornersPred": null,
-        "cornersLine": null,
-        "cornersProb": null,
-        "cornersConfidence": null,
-        "cornersReasoning": "",
-        "trend": "預期得球 2.4:4.3（總球約 6.7，聯賽平均約 5.9），配合選邊最可能比分 2:4（約 5%），大小分大分（預期總球 6.7 vs 門檻 5.9，約 62%），讓分/受讓看多倫多楓葉受讓。",
-        "reasoning": "官方API戰績交叉比對：多倫多楓葉本季13勝21敗7延長賽敗，主場6勝14敗2延長賽敗、客場7勝7敗5延長賽敗，近5場1勝3敗1延長賽敗，場均得球 2.2、失球 3.8，Atlantic分區第8、積分33、近10場2勝6敗2延長賽敗；洛杉磯國王本季17勝17敗3延長賽敗，主場7勝10敗、客場10勝7敗3延長賽敗，近5場3勝1敗1延長賽敗，場均得球 4.6、失球 3.2，Pacific分區第6、積分37、近10場5勝4敗1延長賽敗、連勝3場；交手近1次多倫多楓葉0勝0敗1延長賽敗（來源：NHL 官方API戰績（standings）Toronto Maple Leafs at Los Angeles Kings）。ESPN 歷史交叉比對（nhl）：多倫多楓葉本季13勝21敗7延長賽敗，主場6勝14敗2延長賽敗、客場7勝7敗5延長賽敗，近5場1勝3敗1延長賽敗，場均得球 2.2、失球 3.8；洛杉磯國王本季17勝17敗3延長賽敗，主場7勝10敗、客場10勝7敗3延長賽敗，近5場3勝1敗1延長賽敗，場均得球 4.6、失球 3.2；交手近1次多倫多楓葉0勝1敗。三方估計機率：客勝 22%、和局 15%、主勝 63%（運彩賠率客勝 2.6、和局 3.65、主勝 1.85）。數據模型：依NHL 官方API戰績（本季/主客場/近5/10場場均得失、場均積分、連勝連敗、休息天數、交手、排名/積分）換算攻防強度與預期得分，再以Poisson 進球期望分布估三方機率，數據權重 82%、賠率隱含只作校準權重 18%。關鍵數字：多倫多楓葉（NHL 官方API）本季13勝0和28敗，場均得球 2.8、失球 3.4，近5場場均得球 2.2、失球 3.8，客場場均得球 3.4、失球 3.3，連勝1場，休息1天；洛杉磯國王（NHL 官方API）本季17勝0和20敗，場均得球 3.2、失球 3.2，近5場場均得球 4.6、失球 3.2，主場場均得球 3.1、失球 3.2，連勝3場，休息2天；交手近1次、場均總球 7.0；預期得球 客 2.4／主 4.3（聯賽平均每隊約 2.95）。選估計機率最高的「洛杉磯國王主勝」；和局估計 15%，未達選和局的價值條件（估計需明顯高於賠率隱含且接近最高機率），故不選和局。預計比分 2:4（分布最可能比分，約 5%），大小分大分（約 62%），讓分/受讓多倫多楓葉受讓（約 61%）。每日微調：依昨日（2026-12-30）冰球獨贏 62.5%（5/8），今日機率向賠率隱含收縮 13%、選邊門檻+1.7 個百分點、信心-6（上限 74），獨贏連續 10 天低於目標已加重修正，朝週 65%／月 70% 目標訓練。",
-        "source": "台灣運彩",
-        "sourceUrls": [
-          {
-            "title": "台灣運彩每日賽事頁（核對官方賠率）",
-            "url": "https://www.sportslottery.com.tw/sportsbook/daily-coupons"
-          },
-          {
-            "title": "ESPN API 歷史戰績（National Hockey League）Toronto Maple Leafs at Los Angeles Kings",
-            "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/21/schedule?lang=en&region=us"
-          },
-          {
-            "title": "NHL 官方API戰績（standings）Toronto Maple Leafs at Los Angeles Kings",
-            "url": "https://api-web.nhle.com/v1/standings/2026-12-30"
-          },
-          {
-            "title": "NHL 官方API球隊賽程（TOR）",
-            "url": "https://api-web.nhle.com/v1/club-schedule-season/TOR/20262027"
-          },
-          {
-            "title": "NHL 官方API球隊賽程（LAK）",
-            "url": "https://api-web.nhle.com/v1/club-schedule-season/LAK/20262027"
-          }
-        ],
-        "league": "",
-        "gradeStatus": "graded",
-        "result": "hit",
-        "spreadResult": "hit",
-        "totalResult": "miss",
-        "cornersResult": "pending",
-        "scoreResult": "miss",
-        "actualScore": "2:3",
-        "actualCorners": null,
-        "actualTotal": 5,
-        "gradeNote": "NHL 官方API：Toronto Maple Leafs 2:3 Los Angeles Kings（終場）",
-        "gradeReason": "",
-        "gradeBasis": "獨贏：依終場比分 2:3 判定（命中）\n讓分/受讓：盤口線查不到，依預測比分 2:4 的所選方預測分差 -2 對答案（實際分差 -1，達到或超過預測分差，命中）\n大小分：盤口線查不到，依分析時門檻 5.9（聯賽平均總分，非官方盤口線）對答案（實際總分 5，大分需實際總分高於門檻，未命中）\n比分：預測 2:4、實際 2:3（未命中）",
-        "liveClock": ""
-      }
-    },
-    {
-      "event_id": "space-3091",
-      "sport": "籃球",
-      "league": "",
-      "country": "",
-      "home_team": "伊拉瓦拉老鷹",
-      "away_team": "東南墨爾本鳳凰",
-      "commence_time": "2026-12-31T14:30:00+08:00",
-      "status": "已核查完成",
-      "prediction": {
-        "pick": "東南墨爾本鳳凰客勝",
-        "market": "獨贏",
-        "odds": 2,
-        "winProb": 79,
-        "confidence": 65,
-        "probAway": 79,
-        "probDraw": null,
-        "probHome": 21,
-        "spreadPick": "伊拉瓦拉老鷹受讓",
-        "spreadSide": "home",
-        "spreadLine": null,
-        "spreadProb": 53,
-        "spreadConfidence": 35,
-        "spreadReasoning": "預期分差：東南墨爾本鳳凰預期得分 108.7、伊拉瓦拉老鷹預期得分 72.1（預計比分 109:72）；分布計算伊拉瓦拉老鷹實際分差達到或超過預測分差 -37 的機率約 53%，高於另一邊，故讓分/受讓選伊拉瓦拉老鷹受讓。讓分盤口線查不到，賽後依預測比分的預測分差對答案，照樣計入受讓盤準確度。（每日微調：昨日籃球讓分/受讓 60%（6/10），機率向 50% 收縮 6%、信心-3、上限 81）",
-        "totalPick": "大分",
-        "totalLine": null,
-        "totalThreshold": 168,
-        "totalProb": 78,
-        "totalConfidence": 61,
-        "totalReasoning": "預期總分約 180.8（東南墨爾本鳳凰預期得分 108.7＋伊拉瓦拉老鷹預期得分 72.1，由兩隊本季/近5/10場/主客場場均得失合成；聯賽平均總分約 168.0），大小分門檻 168（盤口線查不到，以聯賽平均總分為門檻，非官方線）；預期總分高於門檻 12.8，依差距相對總分波動推估大分機率約 78%、小分約 22%，故選大分（約 78%）。賽後依同一門檻對答案（大分實際總分高於門檻、小分低於門檻），照樣計入大小分準確度。（每日微調：昨日籃球大小分 50%（5/10），機率向 50% 收縮 5%、信心-2、上限 83）",
-        "predictedScore": "109:72",
-        "altScores": [
-          "111:71",
-          "107:70"
-        ],
-        "periodScores": [
-          {
-            "away": 27,
-            "home": 19,
-            "label": "第1節"
-          },
-          {
-            "away": 28,
-            "home": 16,
-            "label": "第2節"
-          },
-          {
-            "away": 25,
-            "home": 20,
-            "label": "第3節"
-          },
-          {
-            "away": 29,
-            "home": 17,
-            "label": "第4節"
-          }
-        ],
-        "cornersPick": "",
-        "cornersPred": null,
-        "cornersLine": null,
-        "cornersProb": null,
-        "cornersConfidence": null,
-        "cornersReasoning": "",
-        "trend": "預期得分 108.7:72.1（總分約 180.8，聯賽平均約 168.0），配合選邊最可能比分 109:72（約 1%），大小分大分（預期總分 180.8 vs 門檻 168，約 78%），讓分/受讓看伊拉瓦拉老鷹受讓。",
-        "reasoning": "公開戰績交叉比對：東南墨爾本鳳凰近3場公開賽果1勝2敗，主場0勝1敗、客場1勝1敗，近3場1勝2敗，場均得分 84.0、失分 87.0；伊拉瓦拉老鷹近3場公開賽果0勝3敗，近3場0勝3敗，場均得分 92.0、失分 106.3（來源：TheSportsDB 公開戰績（Australian NBL）South East Melbourne Phoenix at Illawarra Hawks）。ESPN 逐場查詢紀錄：以英文名「South East Melbourne Phoenix／Illawarra Hawks」查 ESPN search（客隊候選：Di'Andre Howell-South［mens-college-basketball Holy Family Tigers，相似度 0.90］、South Carolina Gamecocks［womens-college-basketball NCAAW，相似度 0.90］；主隊候選：無候選），查過聯賽 scoreboard（2026-12-31、2026-12-30）：mens-college-basketball（NCAA Men's Basketball）、womens-college-basketball（NCAA Women's Basketball）；結果：查過 2 個聯賽 scoreboard 未對到本場，主隊「Illawarra Hawks」在 ESPN search 查不到候選球隊/選手，查不到可引用的 ESPN 歷史戰績，不編造，改依運彩賠率與公開背景判斷。三方估計機率：客勝 79%、主勝 21%（運彩賠率客勝 2、主勝 1.48）。數據模型：依TheSportsDB戰績（本季/主客場/近5/10場場均得失、場均積分、連勝連敗、休息天數、交手、排名/積分）換算攻防強度與預期得分，再以場均得分與節奏常態分布估三方機率，數據權重 74%、賠率隱含只作校準權重 26%。關鍵數字：東南墨爾本鳳凰（TheSportsDB）近3場1勝2敗，場均得分 84.0、失分 87.0，近5場場均得分 84.0、失分 87.0，客場場均得分 95.5、失分 87.5，連敗2場；伊拉瓦拉老鷹（TheSportsDB）近3場0勝3敗，場均得分 92.0、失分 106.3，近5場場均得分 92.0、失分 106.3，連敗3場；預期得分 客 108.7／主 72.1（聯賽平均每隊約 84）。選「東南墨爾本鳳凰客勝」是價值判斷：估計機率比賠率隱含高約 36.5 個百分點，且與最高機率接近，不跟著最低賠率走，信心相應調降。預計比分 109:72（分布最可能比分，約 1%），大小分大分（約 78%），讓分/受讓伊拉瓦拉老鷹受讓（約 53%）。每日微調：依昨日（2026-12-30）籃球獨贏 60%（6/10），今日機率向賠率隱含收縮 14%、選邊門檻+1.8 個百分點、信心-7（上限 73），獨贏連續 10 天低於目標已加重修正，朝週 65%／月 70% 目標訓練。",
-        "source": "台灣運彩",
-        "sourceUrls": [
-          {
-            "title": "台灣運彩每日賽事頁（核對官方賠率）",
-            "url": "https://www.sportslottery.com.tw/sportsbook/daily-coupons"
-          },
-          {
-            "title": "TheSportsDB 公開戰績（Australian NBL）South East Melbourne Phoenix at Illawarra Hawks",
-            "url": "https://www.thesportsdb.com/api/v1/json/123/eventsseason.php?id=4434&s=2026-2027"
-          }
-        ],
-        "league": "",
-        "gradeStatus": "graded",
-        "result": "hit",
-        "spreadResult": "hit",
-        "totalResult": "hit",
-        "cornersResult": "pending",
-        "scoreResult": "miss",
-        "actualScore": "100:93",
-        "actualCorners": null,
-        "actualTotal": 193,
-        "gradeNote": "ESPN API：National Basketball League South East Melbourne Phoenix 100:93 Illawarra Hawks（終場）",
-        "gradeReason": "",
-        "gradeBasis": "獨贏：依終場比分 100:93 判定（命中）\n讓分/受讓：盤口線查不到，依預測比分 109:72 的所選方預測分差 -37 對答案（實際分差 -7，達到或超過預測分差，命中）\n大小分：盤口線查不到，依分析時門檻 168（聯賽平均總分，非官方盤口線）對答案（實際總分 193，大分需實際總分高於門檻，命中）\n比分：預測 109:72、實際 100:93（未命中）",
-        "liveClock": ""
-      }
-    },
-    {
-      "event_id": "space-3095",
-      "sport": "足球",
-      "league": "",
-      "country": "",
-      "home_team": "中岸水手",
-      "away_team": "墨爾本城",
-      "commence_time": "2026-12-31T16:00:00+08:00",
-      "status": "已核查完成",
-      "prediction": {
-        "pick": "墨爾本城客勝",
-        "market": "獨贏",
-        "odds": 1.5,
-        "winProb": 53,
-        "confidence": 50,
-        "probAway": 53,
-        "probDraw": 26,
-        "probHome": 21,
-        "spreadPick": "中岸水手受讓",
-        "spreadSide": "home",
-        "spreadLine": null,
-        "spreadProb": 72,
-        "spreadConfidence": 57,
-        "spreadReasoning": "預期分差：墨爾本城預期得球 1.6、中岸水手預期得球 1.0（預計比分 1:0）；分布計算中岸水手實際分差達到或超過預測分差 -1 的機率約 72%，高於另一邊，故讓分/受讓選中岸水手受讓。讓分盤口線查不到，賽後依預測比分的預測分差對答案，照樣計入受讓盤準確度。（每日微調：昨日足球讓分/受讓 100%（3/3），機率向 50% 收縮 1%、信心-1、上限 87）",
-        "totalPick": "小分",
-        "totalLine": null,
-        "totalThreshold": 2.8,
-        "totalProb": 55,
-        "totalConfidence": 37,
-        "totalReasoning": "預期總球約 2.6（墨爾本城預期得球 1.6＋中岸水手預期得球 1.0，由兩隊本季/近5/10場/主客場場均得失合成；聯賽平均總球約 2.8），大小分門檻 2.8（盤口線查不到，以聯賽平均總分為門檻，非官方線）；預期總球低於門檻 0.2，依差距相對總分波動推估大分機率約 45%、小分約 55%，故選小分（約 55%）。賽後依同一門檻對答案（大分實際總分高於門檻、小分低於門檻），照樣計入大小分準確度。（每日微調：昨日足球大小分 66.7%（2/3），機率向 50% 收縮 2%、信心-1、上限 86）",
-        "predictedScore": "1:0",
-        "altScores": [
-          "1:1",
-          "2:0"
-        ],
-        "periodScores": [
-          {
-            "away": 0,
-            "home": 0,
-            "label": "上半場"
-          },
-          {
-            "away": 1,
-            "home": 0,
-            "label": "下半場"
-          }
-        ],
-        "cornersPick": "小角球",
-        "cornersPred": 11,
-        "cornersLine": null,
-        "cornersProb": 56,
-        "cornersConfidence": 42,
-        "cornersReasoning": "預期總角球約 11.1 顆（墨爾本城場均角球 5.3、被角球 3.0；中岸水手場均角球 5.7、被角球 8.7，聯賽平均總角球約 11.1 顆）；預測 11 顆，Poisson 分布計算實際總角球不超過 11 顆機率約 56%，故選小角球。角球盤口線查不到，賽後依預測總角球數對答案，照樣計入角球準確度。（每日微調：昨日足球角球 100%（1/1），機率向 50% 收縮 -3%、信心+1、上限 90）",
-        "trend": "預期得球 1.6:1.0（總球約 2.6，聯賽平均約 2.8），配合選邊最可能比分 1:0（約 11.5%），大小分小分（預期總球 2.6 vs 門檻 2.8，約 55%），讓分/受讓看中岸水手受讓，角球預期約 11.1 顆偏小角球。",
-        "reasoning": "ESPN 歷史交叉比對（aus.1）：墨爾本城本季4勝2和2敗，主場3勝1和0敗、客場1勝1和2敗，近5場3勝1和1敗，場均得球 1.2、失球 0.6；中岸水手本季1勝3和5敗，主場0勝2和2敗、客場1勝1和3敗，近5場1勝1和3敗，場均得球 1.0、失球 1.8；ESPN 本季賽程內查不到兩隊交手紀錄；ESPN 近21天角球：墨爾本城場均角球 5.3、被角球 3.0（3場），中岸水手場均角球 5.7、被角球 8.7（3場），聯賽平均總角球 11.1。三方估計機率：客勝 53%、和局 26%、主勝 21%（運彩賠率客勝 1.5、和局 3.6、主勝 4.1）。數據模型：依ESPN戰績（本季/主客場/近5/10場場均得失、場均積分、連勝連敗、休息天數、交手、排名/積分）換算攻防強度與預期得分，再以Poisson 進球期望分布估三方機率，數據權重 82%、賠率隱含只作校準權重 18%。關鍵數字：墨爾本城（ESPN）近8場4勝2和2敗，場均得球 1.3、失球 1.0，近5場場均得球 1.2、失球 0.6，客場場均得球 0.8、失球 1.5，連勝1場，休息4天；中岸水手（ESPN）近9場1勝3和5敗，場均得球 1.0、失球 2.0，近5場場均得球 1.0、失球 1.8，主場場均得球 1.0、失球 1.5，連敗1場，休息3天；預期得球 客 1.6／主 1.0（聯賽平均每隊約 1.38）。選估計機率最高的「墨爾本城客勝」；和局估計 26%，未達選和局的價值條件（估計需明顯高於賠率隱含且接近最高機率），故不選和局。預計比分 1:0（分布最可能比分，約 11.5%），大小分小分（約 55%），讓分/受讓中岸水手受讓（約 72%），角球小角球預測約 11 顆（預期 11.1 顆，約 56%）。每日微調：依昨日（2026-12-30）足球獨贏 0%（0/3），今日機率向賠率隱含收縮 21%、選邊門檻+2.8 個百分點、信心-11（上限 65），獨贏連續 10 天低於目標已加重修正，朝週 65%／月 70% 目標訓練。",
-        "source": "台灣運彩",
-        "sourceUrls": [
-          {
-            "title": "台灣運彩每日賽事頁（核對官方賠率）",
-            "url": "https://www.sportslottery.com.tw/sportsbook/daily-coupons"
-          },
-          {
-            "title": "ESPN API 歷史戰績（Australian A-League Men）Melbourne City FC at Central Coast Mariners FC",
-            "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.1/teams/11143/schedule?lang=en&region=us"
-          }
-        ],
-        "league": "",
-        "gradeStatus": "graded",
-        "result": "hit",
-        "spreadResult": "miss",
-        "totalResult": "miss",
-        "cornersResult": "hit",
-        "scoreResult": "miss",
-        "actualScore": "5:2",
-        "actualCorners": 9,
-        "actualTotal": 7,
-        "gradeNote": "終場墨爾本城客場5:2擊敗中岸水手，總進球7，角球3加6共9，客勝命中。",
-        "gradeReason": "",
-        "gradeBasis": "獨贏：依終場比分 5:2 判定（命中）\n讓分/受讓：盤口線查不到，依預測比分 1:0 的所選方預測分差 -1 對答案（實際分差 -3，未達預測分差，未命中）\n大小分：盤口線查不到，依分析時門檻 2.8（聯賽平均總分，非官方盤口線）對答案（實際總分 7，小分需實際總分低於門檻，未命中）\n比分：預測 1:0、實際 5:2（未命中）\n角球：盤口線查不到，依預測總角球 11 顆對答案（實際總角球 9 顆，小角球實際角球不超過預測，命中）",
-        "liveClock": ""
-      }
-    },
-    {
-      "event_id": "space-3092",
-      "sport": "籃球",
-      "league": "",
-      "country": "",
-      "home_team": "肯因斯太攀蛇",
-      "away_team": "紐西蘭破壞者",
-      "commence_time": "2026-12-31T16:30:00+08:00",
-      "status": "已核查完成",
-      "prediction": {
-        "pick": "紐西蘭破壞者客勝",
-        "market": "獨贏",
-        "odds": 2.25,
-        "winProb": 73,
-        "confidence": 62,
-        "probAway": 73,
-        "probDraw": null,
-        "probHome": 27,
-        "spreadPick": "紐西蘭破壞者讓分",
-        "spreadSide": "away",
-        "spreadLine": null,
-        "spreadProb": 52,
-        "spreadConfidence": 34,
-        "spreadReasoning": "預期分差：紐西蘭破壞者預期得分 97.0、肯因斯太攀蛇預期得分 77.9（預計比分 97:78）；分布計算紐西蘭破壞者實際分差達到或超過預測分差 +19 的機率約 52%，高於另一邊，故讓分/受讓選紐西蘭破壞者讓分。讓分盤口線查不到，賽後依預測比分的預測分差對答案，照樣計入受讓盤準確度。（每日微調：昨日籃球讓分/受讓 60%（6/10），機率向 50% 收縮 6%、信心-3、上限 81）",
-        "totalPick": "大分",
-        "totalLine": null,
-        "totalThreshold": 168,
-        "totalProb": 66,
-        "totalConfidence": 45,
-        "totalReasoning": "預期總分約 174.9（紐西蘭破壞者預期得分 97.0＋肯因斯太攀蛇預期得分 77.9，由兩隊本季/近5/10場/主客場場均得失合成；聯賽平均總分約 168.0），大小分門檻 168（盤口線查不到，以聯賽平均總分為門檻，非官方線）；預期總分高於門檻 6.9，依差距相對總分波動推估大分機率約 66%、小分約 34%，故選大分（約 66%）。賽後依同一門檻對答案（大分實際總分高於門檻、小分低於門檻），照樣計入大小分準確度。（每日微調：昨日籃球大小分 50%（5/10），機率向 50% 收縮 5%、信心-2、上限 83）",
-        "predictedScore": "97:78",
-        "altScores": [
-          "99:77",
-          "95:76"
-        ],
-        "periodScores": [
-          {
-            "away": 26,
-            "home": 21,
-            "label": "第1節"
-          },
-          {
-            "away": 26,
-            "home": 20,
-            "label": "第2節"
-          },
-          {
-            "away": 23,
-            "home": 19,
-            "label": "第3節"
-          },
-          {
-            "away": 22,
-            "home": 18,
-            "label": "第4節"
-          }
-        ],
-        "cornersPick": "",
-        "cornersPred": null,
-        "cornersLine": null,
-        "cornersProb": null,
-        "cornersConfidence": null,
-        "cornersReasoning": "",
-        "trend": "預期得分 97.0:77.9（總分約 174.9，聯賽平均約 168.0），配合選邊最可能比分 97:78（約 1%），大小分大分（預期總分 174.9 vs 門檻 168，約 66%），讓分/受讓看紐西蘭破壞者讓分。",
-        "reasoning": "公開戰績交叉比對：紐西蘭破壞者近4場公開賽果2勝2敗，主場2勝0敗、客場0勝2敗，近4場2勝2敗，場均得分 92.8、失分 85.3；肯因斯太攀蛇近4場公開賽果1勝3敗，主場1勝0敗、客場0勝3敗，近4場1勝3敗，場均得分 81.8、失分 94.8；交手近1次紐西蘭破壞者1勝0敗（來源：TheSportsDB 公開戰績（Australian NBL）New Zealand Breakers at Cairns Taipans）。ESPN 逐場查詢紀錄：以英文名「New Zealand Breakers／Cairns Taipans」查 ESPN search（客隊候選：無候選；主隊候選：Cairns Taipans［nba NBA，相似度 1.00］），查過聯賽 scoreboard（2026-12-31、2026-12-30）：nba（National Basketball Association）；結果：查過 1 個聯賽 scoreboard 未對到本場，客隊「New Zealand Breakers」在 ESPN search 查不到候選球隊/選手，查不到可引用的 ESPN 歷史戰績，不編造，改依運彩賠率與公開背景判斷。三方估計機率：客勝 73%、主勝 27%（運彩賠率客勝 2.25、主勝 1.38）。數據模型：依TheSportsDB戰績（本季/主客場/近5/10場場均得失、場均積分、連勝連敗、休息天數、交手、排名/積分）換算攻防強度與預期得分，再以場均得分與節奏常態分布估三方機率，數據權重 74%、賠率隱含只作校準權重 26%。關鍵數字：紐西蘭破壞者（TheSportsDB）近4場2勝2敗，場均得分 92.8、失分 85.3，近5場場均得分 92.8、失分 85.3，客場場均得分 89.0、失分 92.5，連勝1場；肯因斯太攀蛇（TheSportsDB）近4場1勝3敗，場均得分 81.8、失分 94.8，近5場場均得分 81.8、失分 94.8，連敗2場；交手近1次、場均總分 173.0；預期得分 客 97.0／主 77.9（聯賽平均每隊約 84）。選「紐西蘭破壞者客勝」是價值判斷：估計機率比賠率隱含高約 35.0 個百分點，且與最高機率接近，不跟著最低賠率走，信心相應調降。預計比分 97:78（分布最可能比分，約 1%），大小分大分（約 66%），讓分/受讓紐西蘭破壞者讓分（約 52%）。每日微調：依昨日（2026-12-30）籃球獨贏 60%（6/10），今日機率向賠率隱含收縮 14%、選邊門檻+1.8 個百分點、信心-7（上限 73），獨贏連續 10 天低於目標已加重修正，朝週 65%／月 70% 目標訓練。",
-        "source": "台灣運彩",
-        "sourceUrls": [
-          {
-            "title": "台灣運彩每日賽事頁（核對官方賠率）",
-            "url": "https://www.sportslottery.com.tw/sportsbook/daily-coupons"
-          },
-          {
-            "title": "TheSportsDB 公開戰績（Australian NBL）New Zealand Breakers at Cairns Taipans",
-            "url": "https://www.thesportsdb.com/api/v1/json/123/eventsseason.php?id=4434&s=2026-2027"
-          }
-        ],
-        "league": "",
-        "gradeStatus": "graded",
-        "result": "hit",
-        "spreadResult": "hit",
-        "totalResult": "hit",
-        "cornersResult": "pending",
-        "scoreResult": "miss",
-        "actualScore": "104:83",
-        "actualCorners": null,
-        "actualTotal": 187,
-        "gradeNote": "ESPN API：National Basketball League New Zealand Breakers 104:83 Cairns Taipans（終場）",
-        "gradeReason": "",
-        "gradeBasis": "獨贏：依終場比分 104:83 判定（命中）\n讓分/受讓：盤口線查不到，依預測比分 97:78 的所選方預測分差 +19 對答案（實際分差 +21，達到或超過預測分差，命中）\n大小分：盤口線查不到，依分析時門檻 168（聯賽平均總分，非官方盤口線）對答案（實際總分 187，大分需實際總分高於門檻，命中）\n比分：預測 97:78、實際 104:83（未命中）",
-        "liveClock": ""
-      }
-    },
-    {
-      "event_id": "space-3097",
-      "sport": "足球",
-      "league": "",
-      "country": "",
-      "home_team": "紐卡索噴射機",
-      "away_team": "奧克蘭FC",
-      "commence_time": "2026-12-31T17:00:00+08:00",
-      "status": "已核查完成",
-      "prediction": {
-        "pick": "奧克蘭FC客勝",
-        "market": "獨贏",
-        "odds": 1.35,
-        "winProb": 54,
-        "confidence": 54,
-        "probAway": 54,
-        "probDraw": 25,
-        "probHome": 21,
-        "spreadPick": "紐卡索噴射機受讓",
-        "spreadSide": "home",
-        "spreadLine": null,
-        "spreadProb": 71,
-        "spreadConfidence": 56,
-        "spreadReasoning": "預期分差：奧克蘭FC預期得球 1.9、紐卡索噴射機預期得球 1.3（預計比分 2:1）；分布計算紐卡索噴射機實際分差達到或超過預測分差 -1 的機率約 71%，高於另一邊，故讓分/受讓選紐卡索噴射機受讓。讓分盤口線查不到，賽後依預測比分的預測分差對答案，照樣計入受讓盤準確度。（每日微調：昨日足球讓分/受讓 100%（3/3），機率向 50% 收縮 1%、信心-1、上限 87）",
-        "totalPick": "大分",
-        "totalLine": null,
-        "totalThreshold": 2.8,
-        "totalProb": 58,
-        "totalConfidence": 39,
-        "totalReasoning": "預期總球約 3.1（奧克蘭FC預期得球 1.9＋紐卡索噴射機預期得球 1.3，由兩隊本季/近5/10場/主客場場均得失合成；聯賽平均總球約 2.8），大小分門檻 2.8（盤口線查不到，以聯賽平均總分為門檻，非官方線）；預期總球高於門檻 0.3，依差距相對總分波動推估大分機率約 58%、小分約 42%，故選大分（約 58%）。賽後依同一門檻對答案（大分實際總分高於門檻、小分低於門檻），照樣計入大小分準確度。（每日微調：昨日足球大小分 66.7%（2/3），機率向 50% 收縮 2%、信心-1、上限 86）",
-        "predictedScore": "2:1",
-        "altScores": [
-          "1:1",
-          "2:0"
-        ],
-        "periodScores": [
-          {
-            "away": 1,
-            "home": 0,
-            "label": "上半場"
-          },
-          {
-            "away": 1,
-            "home": 1,
-            "label": "下半場"
-          }
-        ],
-        "cornersPick": "小角球",
-        "cornersPred": 12,
-        "cornersLine": null,
-        "cornersProb": 63,
-        "cornersConfidence": 47,
-        "cornersReasoning": "預期總角球約 11.5 顆（奧克蘭FC場均角球 3.7、被角球 5.0；紐卡索噴射機場均角球 6.7、被角球 8.3，聯賽平均總角球約 11.1 顆）；預測 12 顆，Poisson 分布計算實際總角球不超過 12 顆機率約 63%，故選小角球。角球盤口線查不到，賽後依預測總角球數對答案，照樣計入角球準確度。（每日微調：昨日足球角球 100%（1/1），機率向 50% 收縮 -3%、信心+1、上限 90）",
-        "trend": "預期得球 1.9:1.3（總球約 3.1，聯賽平均約 2.8），配合選邊最可能比分 2:1（約 9.6%），大小分大分（預期總球 3.1 vs 門檻 2.8，約 58%），讓分/受讓看紐卡索噴射機受讓，角球預期約 11.5 顆偏小角球。",
-        "reasoning": "ESPN 歷史交叉比對（aus.1）：奧克蘭FC本季3勝3和3敗，主場1勝2和1敗、客場2勝1和2敗，近5場2勝1和2敗，場均得球 1.4、失球 1.6；紐卡索噴射機本季0勝3和4敗，主場0勝1和1敗、客場0勝2和3敗，近5場0勝1和4敗，場均得球 1.0、失球 2.4；ESPN 本季賽程內查不到兩隊交手紀錄；ESPN 近21天角球：奧克蘭FC場均角球 3.7、被角球 5.0（3場），紐卡索噴射機場均角球 6.7、被角球 8.3（3場），聯賽平均總角球 11.1。三方估計機率：客勝 54%、和局 25%、主勝 21%（運彩賠率客勝 1.35、和局 3.9、主勝 5）。數據模型：依ESPN戰績（本季/主客場/近5/10場場均得失、場均積分、連勝連敗、休息天數、交手、排名/積分）換算攻防強度與預期得分，再以Poisson 進球期望分布估三方機率，數據權重 74%、賠率隱含只作校準權重 26%。關鍵數字：奧克蘭FC（ESPN）近9場3勝3和3敗，場均得球 1.4、失球 1.7，近5場場均得球 1.4、失球 1.6，客場場均得球 1.8、失球 2.4，連敗1場，休息4天；紐卡索噴射機（ESPN）近7場0勝3和4敗，場均得球 1.1、失球 2.1，近5場場均得球 1.0、失球 2.4，主場場均得球 0.5、失球 2.0，連敗1場，休息5天；預期得球 客 1.9／主 1.3（聯賽平均每隊約 1.38）。選估計機率最高的「奧克蘭FC客勝」；和局估計 25%，未達選和局的價值條件（估計需明顯高於賠率隱含且接近最高機率），故不選和局。預計比分 2:1（分布最可能比分，約 9.6%），大小分大分（約 58%），讓分/受讓紐卡索噴射機受讓（約 71%），角球小角球預測約 12 顆（預期 11.5 顆，約 63%）。每日微調：依昨日（2026-12-30）足球獨贏 0%（0/3），今日機率向賠率隱含收縮 21%、選邊門檻+2.8 個百分點、信心-11（上限 65），獨贏連續 10 天低於目標已加重修正，朝週 65%／月 70% 目標訓練。",
-        "source": "台灣運彩",
-        "sourceUrls": [
-          {
-            "title": "台灣運彩每日賽事頁（核對官方賠率）",
-            "url": "https://www.sportslottery.com.tw/sportsbook/daily-coupons"
-          },
-          {
-            "title": "ESPN API 歷史戰績（Australian A-League Men）Auckland FC at Newcastle Jets",
-            "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.1/teams/22344/schedule?lang=en&region=us"
-          }
-        ],
-        "league": "",
-        "gradeStatus": "graded",
-        "result": "miss",
-        "spreadResult": "hit",
-        "totalResult": "hit",
-        "cornersResult": "pending",
-        "scoreResult": "miss",
-        "actualScore": "1:3",
-        "actualCorners": null,
-        "actualTotal": 4,
-        "gradeNote": "終場奧克蘭FC 1:3紐卡索噴射機，總進球4，奧克蘭FC未獲勝",
-        "gradeReason": "",
-        "gradeBasis": "獨贏：依終場比分 1:3 判定（未命中）\n讓分/受讓：盤口線查不到，依預測比分 2:1 的所選方預測分差 -1 對答案（實際分差 +2，達到或超過預測分差，命中）\n大小分：盤口線查不到，依分析時門檻 2.8（聯賽平均總分，非官方盤口線）對答案（實際總分 4，大分需實際總分高於門檻，命中）\n比分：預測 2:1、實際 1:3（未命中）\n角球：盤口線查不到，依預測總角球 12 顆對答案，但實際總角球數查不到，待補查（待判定）",
-        "liveClock": ""
-      }
-    },
-    {
-      "event_id": "space-3093",
-      "sport": "籃球",
-      "league": "",
-      "country": "",
-      "home_team": "KT音速彈",
-      "away_team": "高陽天槍",
-      "commence_time": "2026-12-31T18:00:00+08:00",
-      "status": "已核查完成",
-      "prediction": {
-        "pick": "KT音速彈主勝",
-        "market": "獨贏",
-        "odds": 1.6,
-        "winProb": 74,
-        "confidence": 69,
-        "probAway": 26,
-        "probDraw": null,
-        "probHome": 74,
-        "spreadPick": "高陽天槍受讓",
-        "spreadSide": "away",
-        "spreadLine": null,
-        "spreadProb": 52,
-        "spreadConfidence": 34,
-        "spreadReasoning": "預期分差：高陽天槍預期得分 75.3、KT音速彈預期得分 88.2（預計比分 75:88）；分布計算高陽天槍實際分差達到或超過預測分差 -13 的機率約 52%，高於另一邊，故讓分/受讓選高陽天槍受讓。讓分盤口線查不到，賽後依預測比分的預測分差對答案，照樣計入受讓盤準確度。（每日微調：昨日籃球讓分/受讓 60%（6/10），機率向 50% 收縮 6%、信心-3、上限 81）",
-        "totalPick": "小分",
-        "totalLine": null,
-        "totalThreshold": 168,
-        "totalProb": 60,
-        "totalConfidence": 40,
-        "totalReasoning": "預期總分約 163.5（高陽天槍預期得分 75.3＋KT音速彈預期得分 88.2，由兩隊本季/近5/10場/主客場場均得失合成；聯賽平均總分約 168.0），大小分門檻 168（盤口線查不到，以聯賽平均總分為門檻，非官方線）；預期總分低於門檻 4.5，依差距相對總分波動推估大分機率約 40%、小分約 60%，故選小分（約 60%）。賽後依同一門檻對答案（大分實際總分高於門檻、小分低於門檻），照樣計入大小分準確度。（每日微調：昨日籃球大小分 50%（5/10），機率向 50% 收縮 5%、信心-2、上限 83）",
-        "predictedScore": "75:88",
-        "altScores": [
-          "74:90",
-          "73:86"
-        ],
-        "periodScores": [
-          {
-            "away": 20,
-            "home": 23,
-            "label": "第1節"
-          },
-          {
-            "away": 16,
-            "home": 19,
-            "label": "第2節"
-          },
-          {
-            "away": 20,
-            "home": 25,
-            "label": "第3節"
-          },
-          {
-            "away": 19,
-            "home": 21,
-            "label": "第4節"
-          }
-        ],
-        "cornersPick": "",
-        "cornersPred": null,
-        "cornersLine": null,
-        "cornersProb": null,
-        "cornersConfidence": null,
-        "cornersReasoning": "",
-        "trend": "預期得分 75.3:88.2（總分約 163.5，聯賽平均約 168.0），配合選邊最可能比分 75:88（約 1%），大小分小分（預期總分 163.5 vs 門檻 168，約 60%），讓分/受讓看高陽天槍受讓。",
-        "reasoning": "公開戰績交叉比對：KT音速彈近3場公開賽果2勝1敗，近3場2勝1敗，場均得分 87.0、失分 77.3；高陽天槍公開戰績本季12勝12敗、近5場4勝1敗、排名第 6（來源《Suwon KT vs Goyang Sono prediction — 31 》）；交手：上次交手2026-11-01：Goyang 96-103 Suwon（來源：TheSportsDB 公開戰績（Korean Basketball League）Goyang Sono Skygunners at Suwon KT Sonicboom）。ESPN 逐場查詢紀錄：以英文名「Goyang Sono Skygunners／Suwon KT Sonicboom」查 ESPN search（客隊候選：無候選；主隊候選：無候選），查過聯賽 scoreboard（2026-12-31、2026-12-30）：nba（National Basketball Association）、wnba（Women's National Basketball Association）、mens-college-basketball（NCAA Men's Basketball）、womens-college-basketball（NCAA Women's Basketball）、nba-development（NBA G League）、nbl（National Basketball League）、fiba（FIBA World Cup）；結果：查過 7 個聯賽 scoreboard 未對到本場，客隊「Goyang Sono Skygunners」在 ESPN search 查不到候選球隊/選手，查不到可引用的 ESPN 歷史戰績，不編造，改依運彩賠率與公開背景判斷。三方估計機率：客勝 26%、主勝 74%（運彩賠率客勝 1.85、主勝 1.6）。數據模型：依TheSportsDB戰績（本季/主客場/近5/10場場均得失、場均積分、連勝連敗、休息天數、交手、排名/積分）換算攻防強度與預期得分，再以場均得分與節奏常態分布估三方機率，數據權重 74%、賠率隱含只作校準權重 26%。關鍵數字：高陽天槍（TheSportsDB）本季12勝12敗，場均得分 81.5、失分 79.6，排名第6；KT音速彈（TheSportsDB）近3場2勝1敗，場均得分 87.0、失分 77.3，近5場場均得分 87.0、失分 77.3，主場場均得分 87.0、失分 77.3，連勝2場；預期得分 客 75.3／主 88.2（聯賽平均每隊約 84）。選估計機率最高的「KT音速彈主勝」。預計比分 75:88（分布最可能比分，約 1%），大小分小分（約 60%），讓分/受讓高陽天槍受讓（約 52%）。每日微調：依昨日（2026-12-30）籃球獨贏 60%（6/10），今日機率向賠率隱含收縮 14%、選邊門檻+1.8 個百分點、信心-7（上限 73），獨贏連續 10 天低於目標已加重修正，朝週 65%／月 70% 目標訓練。",
-        "source": "台灣運彩",
-        "sourceUrls": [
-          {
-            "title": "台灣運彩每日賽事頁（核對官方賠率）",
-            "url": "https://www.sportslottery.com.tw/sportsbook/daily-coupons"
-          },
-          {
-            "title": "TheSportsDB 公開戰績（Korean Basketball League）Goyang Sono Skygunners at Suwon KT Sonicboom",
-            "url": "https://www.thesportsdb.com/api/v1/json/123/eventsseason.php?id=5124&s=2026-2027"
-          },
-          {
-            "title": "公開資料：Suwon KT vs Goyang Sono prediction — 31 December 2026",
-            "url": "http://eskape.pro/en/predictions/basketball/2026-12-31/suwon-kt-goyang-sono"
-          },
-          {
-            "title": "Suwon KT vs Goyang Sono — Basketball AI Prediction",
-            "url": "https://betbrothers.ai/basketball/match/goyang-sono-vs-suwon-kt"
-          }
-        ],
-        "league": "",
-        "gradeStatus": "graded",
-        "result": "hit",
-        "spreadResult": "hit",
-        "totalResult": "miss",
-        "cornersResult": "pending",
-        "scoreResult": "miss",
-        "actualScore": "90:92",
-        "actualCorners": null,
-        "actualTotal": 182,
-        "gradeNote": "終場 90:92，總分 182，KT音速彈主勝命中。",
-        "gradeReason": "",
-        "gradeBasis": "獨贏：依終場比分 90:92 判定（命中）\n讓分/受讓：盤口線查不到，依預測比分 75:88 的所選方預測分差 -13 對答案（實際分差 -2，達到或超過預測分差，命中）\n大小分：盤口線查不到，依分析時門檻 168（聯賽平均總分，非官方盤口線）對答案（實際總分 182，小分需實際總分低於門檻，未命中）\n比分：預測 75:88、實際 90:92（未命中）",
-        "liveClock": ""
-      }
-    },
-    {
-      "event_id": "space-3102",
-      "sport": "排球",
-      "league": "",
-      "country": "",
-      "home_team": "首爾友利卡",
-      "away_team": "現代資本天行者",
-      "commence_time": "2026-12-31T18:00:00+08:00",
-      "status": "已核查完成",
-      "prediction": {
-        "pick": "現代資本天行者客勝",
-        "market": "獨贏",
-        "odds": 1.52,
-        "winProb": 53,
-        "confidence": 56,
-        "probAway": 53,
-        "probDraw": null,
-        "probHome": 47,
-        "spreadPick": "首爾友利卡受讓",
-        "spreadSide": "home",
-        "spreadLine": null,
-        "spreadProb": 84,
-        "spreadConfidence": 68,
-        "spreadReasoning": "預期分差：現代資本天行者預期得局 1.9、首爾友利卡預期得局 1.8（預計比分 3:1）；分布計算首爾友利卡實際分差達到或超過預測分差 -2 的機率約 87%，高於另一邊，故讓分/受讓選首爾友利卡受讓。讓分盤口線查不到，賽後依預測比分的預測分差對答案，照樣計入受讓盤準確度。（每日微調：昨日排球讓分/受讓 0%（0/1），機率向 50% 收縮 7%、信心-3、上限 81）",
-        "totalPick": "小分",
-        "totalLine": null,
-        "totalThreshold": 3.9,
-        "totalProb": 58,
-        "totalConfidence": 39,
-        "totalReasoning": "預期總局約 3.7（現代資本天行者預期得局 1.9＋首爾友利卡預期得局 1.8，由兩隊本季/近5/10場/主客場場均得失合成；聯賽平均總局約 3.9），大小分門檻 3.9（盤口線查不到，以聯賽平均總分為門檻，非官方線）；預期總局低於門檻 0.2，依差距相對總分波動推估大分機率約 42%、小分約 58%，故選小分（約 58%）。賽後依同一門檻對答案（大分實際總分高於門檻、小分低於門檻），照樣計入大小分準確度。（每日微調：昨日排球大小分 100%（1/1），機率向 50% 收縮 1%、信心-1、上限 86）",
-        "predictedScore": "3:1",
-        "altScores": [
-          "3:2",
-          "2:3"
-        ],
-        "periodScores": [
-          {
-            "away": 26,
-            "home": 24,
-            "label": "第1局"
-          },
-          {
-            "away": 25,
-            "home": 18,
-            "label": "第2局"
-          },
-          {
-            "away": 22,
-            "home": 25,
-            "label": "第3局"
-          },
-          {
-            "away": 25,
-            "home": 18,
-            "label": "第4局"
-          }
-        ],
-        "cornersPick": "",
-        "cornersPred": null,
-        "cornersLine": null,
-        "cornersProb": null,
-        "cornersConfidence": null,
-        "cornersReasoning": "",
-        "trend": "預期得局 1.9:1.8（總局約 3.7，聯賽平均約 3.9），配合選邊最可能比分 3:1（約 19.4%），大小分小分（預期總局 3.7 vs 門檻 3.9，約 58%），讓分/受讓看首爾友利卡受讓。",
-        "reasoning": "公開戰績交叉比對：現代資本天行者近3場公開賽果2勝1敗，主場1勝0敗、客場1勝1敗，近3場2勝1敗，場均得局 2.0、失局 1.3；首爾友利卡近3場公開賽果2勝1敗，主場1勝1敗、客場1勝0敗，近3場2勝1敗，場均得局 2.0、失局 1.7；交手近1次現代資本天行者1勝0敗（來源：TheSportsDB 公開戰績（Korean V-League）Hyundai Capital Skywalkers at Seoul Woori Card WooriWON）。ESPN 逐場查詢紀錄：以英文名「Hyundai Capital Skywalkers／Seoul Woori Card WooriWON」查 ESPN search（客隊候選：無候選；主隊候選：無候選），查過聯賽 scoreboard（2026-12-31、2026-12-30）：womens-college-volleyball（NCAA Women's Volleyball）、mens-college-volleyball（NCAA Men's Volleyball）；結果：查過 2 個聯賽 scoreboard 未對到本場，客隊「Hyundai Capital Skywalkers」在 ESPN search 查不到候選球隊/選手，查不到可引用的 ESPN 歷史戰績，不編造，改依運彩賠率與公開背景判斷。三方估計機率：客勝 53%、主勝 47%（運彩賠率客勝 1.52、主勝 1.98）。數據模型：依TheSportsDB戰績（本季/主客場/近5/10場場均得失、場均積分、連勝連敗、休息天數、交手、排名/積分）換算攻防強度與預期得分，再以盤數二項分布估三方機率，數據權重 74%、賠率隱含只作校準權重 26%。關鍵數字：現代資本天行者（TheSportsDB）近3場2勝1敗，場均得局 2.0、失局 1.3，近5場場均得局 2.0、失局 1.3，客場場均得局 1.5、失局 1.5，連勝2場；首爾友利卡（TheSportsDB）近3場2勝1敗，場均得局 2.0、失局 1.7，近5場場均得局 2.0、失局 1.7，主場場均得局 1.5、失局 2.5，連敗1場；交手近1次、場均總局 3.0；預期得局 客 1.9／主 1.8（聯賽平均每隊約 1.95）。選估計機率最高的「現代資本天行者客勝」。預計比分 3:1（分布最可能比分，約 19.4%），大小分小分（約 58%），讓分/受讓首爾友利卡受讓（約 87%）。每日微調：依昨日（2026-12-30）排球獨贏 100%（1/1），今日機率向賠率隱含收縮 10%、選邊門檻+1.2 個百分點、信心-5（上限 78），獨贏連續 10 天低於目標已加重修正，朝週 65%／月 70% 目標訓練。",
-        "source": "台灣運彩",
-        "sourceUrls": [
-          {
-            "title": "台灣運彩每日賽事頁（核對官方賠率）",
-            "url": "https://www.sportslottery.com.tw/sportsbook/daily-coupons"
-          },
-          {
-            "title": "TheSportsDB 公開戰績（Korean V-League）Hyundai Capital Skywalkers at Seoul Woori Card WooriWON",
-            "url": "https://www.thesportsdb.com/api/v1/json/123/eventsseason.php?id=5757&s=2026-2027"
-          }
-        ],
-        "league": "",
-        "gradeStatus": "graded",
-        "result": "hit",
-        "spreadResult": "miss",
-        "totalResult": "hit",
-        "cornersResult": "pending",
-        "scoreResult": "miss",
-        "actualScore": "3:0",
-        "actualCorners": null,
-        "actualTotal": 3,
-        "gradeNote": "終場現代資本天行者客場以3:0擊敗首爾友利卡，總局數3，客勝命中。",
-        "gradeReason": "",
-        "gradeBasis": "獨贏：依終場比分 3:0 判定（命中）\n讓分/受讓：盤口線查不到，依預測比分 3:1 的所選方預測分差 -2 對答案（實際分差 -3，未達預測分差，未命中）\n大小分：盤口線查不到，依分析時門檻 3.9（聯賽平均總分，非官方盤口線）對答案（實際總分 3，小分需實際總分低於門檻，命中）\n比分：預測 3:1、實際 3:0（未命中）",
-        "liveClock": ""
-      }
-    },
-    {
-      "event_id": "space-3103",
-      "sport": "排球",
-      "league": "",
-      "country": "",
-      "home_team": "現代建設",
-      "away_team": "道路公社",
-      "commence_time": "2026-12-31T18:00:00+08:00",
-      "status": "已核查完成",
-      "prediction": {
-        "pick": "道路公社客勝",
-        "market": "獨贏",
-        "odds": 1.23,
-        "winProb": 82,
-        "confidence": 75,
-        "probAway": 82,
-        "probDraw": null,
-        "probHome": 18,
-        "spreadPick": "現代建設受讓",
-        "spreadSide": "home",
-        "spreadLine": null,
-        "spreadProb": 90,
-        "spreadConfidence": 74,
-        "spreadReasoning": "預期分差：道路公社預期得局 2.7、現代建設預期得局 1.2（預計比分 3:0）；分布計算現代建設實際分差達到或超過預測分差 -3 的機率約 93%，高於另一邊，故讓分/受讓選現代建設受讓。讓分盤口線查不到，賽後依預測比分的預測分差對答案，照樣計入受讓盤準確度。（每日微調：昨日排球讓分/受讓 0%（0/1），機率向 50% 收縮 7%、信心-3、上限 81）",
-        "totalPick": "大分",
-        "totalLine": null,
-        "totalThreshold": 3.9,
-        "totalProb": 51,
-        "totalConfidence": 33,
-        "totalReasoning": "預期總局約 3.9（道路公社預期得局 2.7＋現代建設預期得局 1.2，由兩隊本季/近5/10場/主客場場均得失合成；聯賽平均總局約 3.9），大小分門檻 3.9（盤口線查不到，以聯賽平均總分為門檻，非官方線）；預期總局約等於門檻，依差距相對總分波動推估大分機率約 51%、小分約 49%，故選大分（約 51%）。賽後依同一門檻對答案（大分實際總分高於門檻、小分低於門檻），照樣計入大小分準確度。（每日微調：昨日排球大小分 100%（1/1），機率向 50% 收縮 1%、信心-1、上限 86）",
-        "predictedScore": "3:0",
-        "altScores": [
-          "3:1",
-          "3:2"
-        ],
-        "periodScores": [
-          {
-            "away": 25,
-            "home": 19,
-            "label": "第1局"
-          },
-          {
-            "away": 25,
-            "home": 17,
-            "label": "第2局"
-          },
-          {
-            "away": 25,
-            "home": 18,
-            "label": "第3局"
-          },
-          {
-            "away": 25,
-            "home": 22,
-            "label": "第4局"
-          }
-        ],
-        "cornersPick": "",
-        "cornersPred": null,
-        "cornersLine": null,
-        "cornersProb": null,
-        "cornersConfidence": null,
-        "cornersReasoning": "",
-        "trend": "預期得局 2.7:1.2（總局約 3.9，聯賽平均約 3.9），配合選邊最可能比分 3:0（約 38.9%），大小分大分（預期總局 3.9 vs 門檻 3.9，約 51%），讓分/受讓看現代建設受讓。",
-        "reasoning": "公開戰績交叉比對：現代建設近3場公開賽果0勝3敗，主場0勝1敗、客場0勝2敗，近3場0勝3敗，場均得局 0.3、失局 3.0；道路公社公開戰績本季11勝4敗、近5場4勝1敗、排名第 1、積分33（來源《V League, Women》）；交手：2026-12-15 Korea Expressway 3-1 Hyundai（來源：TheSportsDB 公開戰績（Korean Womens V-League）Korea Expressway Hi-Pass at Hyundai E&C Hillstate）。ESPN 逐場查詢紀錄：以英文名「Korea Expressway Hi-Pass／Hyundai E&C Hillstate」查 ESPN search（客隊候選：無候選；主隊候選：無候選），查過聯賽 scoreboard（2026-12-31、2026-12-30）：womens-college-volleyball（NCAA Women's Volleyball）、mens-college-volleyball（NCAA Men's Volleyball）；結果：查過 2 個聯賽 scoreboard 未對到本場，客隊「Korea Expressway Hi-Pass」在 ESPN search 查不到候選球隊/選手，查不到可引用的 ESPN 歷史戰績，不編造，改依運彩賠率與公開背景判斷。三方估計機率：客勝 82%、主勝 18%（運彩賠率客勝 1.23、主勝 2.9）。數據模型：依TheSportsDB戰績（本季/主客場/近5/10場場均得失、場均積分、連勝連敗、休息天數、交手、排名/積分）換算攻防強度與預期得分，再以盤數二項分布估三方機率，數據權重 74%、賠率隱含只作校準權重 26%。關鍵數字：道路公社（TheSportsDB）本季11勝4敗，排名第1、積分33；現代建設（TheSportsDB）近3場0勝3敗，場均得局 0.3、失局 3.0，近5場場均得局 0.3、失局 3.0，連敗3場；預期得局 客 2.7／主 1.2（聯賽平均每隊約 1.95）。選估計機率最高的「道路公社客勝」。預計比分 3:0（分布最可能比分，約 38.9%），大小分大分（約 51%），讓分/受讓現代建設受讓（約 93%）。每日微調：依昨日（2026-12-30）排球獨贏 100%（1/1），今日機率向賠率隱含收縮 10%、選邊門檻+1.2 個百分點、信心-5（上限 78），獨贏連續 10 天低於目標已加重修正，朝週 65%／月 70% 目標訓練。",
-        "source": "台灣運彩",
-        "sourceUrls": [
-          {
-            "title": "台灣運彩每日賽事頁（核對官方賠率）",
-            "url": "https://www.sportslottery.com.tw/sportsbook/daily-coupons"
-          },
-          {
-            "title": "TheSportsDB 公開戰績（Korean Womens V-League）Korea Expressway Hi-Pass at Hyundai E&C Hillstate",
-            "url": "https://www.thesportsdb.com/api/v1/json/123/eventsseason.php?id=5756&s=2026-2027"
-          },
-          {
-            "title": "公開資料：V League, Women",
-            "url": "https://sportradar.com/?q=3312040882066050075"
-          },
-          {
-            "title": "Hyundai E&C Hillstate W vs Expressway Co W prediction — 31 December 2026",
-            "url": "http://eskape.pro/en/predictions/volleyball/2026-12-31/hyundai-e-c-hillstate-w-expressway-co-w"
-          },
-          {
-            "title": "Korea V-League: Hyundai vs Expressway - First Match After Trade",
-            "url": "https://peakkeep.com/en/sports/volleyball/vleague/hyundai-hillstate-vs-korea-expressway-preview-20261115"
-          }
-        ],
-        "league": "",
-        "gradeStatus": "graded",
-        "result": "hit",
-        "spreadResult": "hit",
-        "totalResult": "hit",
-        "cornersResult": "pending",
-        "scoreResult": "miss",
-        "actualScore": "3:2",
-        "actualCorners": null,
-        "actualTotal": 5,
-        "gradeNote": "終場道路公社以3:2擊敗現代建設，總局數5，客勝命中。",
-        "gradeReason": "",
-        "gradeBasis": "獨贏：依終場比分 3:2 判定（命中）\n讓分/受讓：盤口線查不到，依預測比分 3:0 的所選方預測分差 -3 對答案（實際分差 -1，達到或超過預測分差，命中）\n大小分：盤口線查不到，依分析時門檻 3.9（聯賽平均總分，非官方盤口線）對答案（實際總分 5，大分需實際總分高於門檻，命中）\n比分：預測 3:0、實際 3:2（未命中）",
-        "liveClock": ""
-      }
-    },
-    {
-      "event_id": "space-3104",
-      "sport": "冰球",
-      "league": "",
-      "country": "",
-      "home_team": "科隆鯊魚",
-      "away_team": "布萊梅港企鵝",
-      "commence_time": "2026-12-31T20:00:00+08:00",
-      "status": "已核查完成",
-      "prediction": {
-        "pick": "布萊梅港企鵝客勝",
-        "market": "獨贏",
-        "odds": 2.75,
-        "winProb": 57,
-        "confidence": 51,
-        "probAway": 57,
-        "probDraw": 14,
-        "probHome": 29,
-        "spreadPick": "布萊梅港企鵝讓分",
-        "spreadSide": "away",
-        "spreadLine": null,
-        "spreadProb": 68,
-        "spreadConfidence": 51,
-        "spreadReasoning": "預期分差：布萊梅港企鵝預期得球 3.9、科隆鯊魚預期得球 2.1（預計比分 3:2）；分布計算布萊梅港企鵝實際分差達到或超過預測分差 +1 的機率約 70%，高於另一邊，故讓分/受讓選布萊梅港企鵝讓分。讓分盤口線查不到，賽後依預測比分的預測分差對答案，照樣計入受讓盤準確度。（每日微調：昨日冰球讓分/受讓 37.5%（3/8），機率向 50% 收縮 10%、信心-5、上限 77）",
-        "totalPick": "大分",
-        "totalLine": null,
-        "totalThreshold": 5.9,
-        "totalProb": 52,
-        "totalConfidence": 33,
-        "totalReasoning": "預期總球約 6.0（布萊梅港企鵝預期得球 3.9＋科隆鯊魚預期得球 2.1，由兩隊本季/近5/10場/主客場場均得失合成；聯賽平均總球約 5.9），大小分門檻 5.9（盤口線查不到，以聯賽平均總分為門檻，非官方線）；預期總球高於門檻 0.1，依差距相對總分波動推估大分機率約 52%、小分約 48%，故選大分（約 52%）。賽後依同一門檻對答案（大分實際總分高於門檻、小分低於門檻），照樣計入大小分準確度。（每日微調：昨日冰球大小分 50%（4/8），機率向 50% 收縮 5%、信心-2、上限 83）",
-        "predictedScore": "3:2",
-        "altScores": [
-          "4:2",
-          "3:1"
-        ],
-        "periodScores": [
-          {
-            "away": 1,
-            "home": 0,
-            "label": "第1節"
-          },
-          {
-            "away": 1,
-            "home": 1,
-            "label": "第2節"
-          },
-          {
-            "away": 1,
-            "home": 1,
-            "label": "第3節"
-          }
-        ],
-        "cornersPick": "",
-        "cornersPred": null,
-        "cornersLine": null,
-        "cornersProb": null,
-        "cornersConfidence": null,
-        "cornersReasoning": "",
-        "trend": "預期得球 3.9:2.1（總球約 6.0，聯賽平均約 5.9），配合選邊最可能比分 3:2（約 5.4%），大小分大分（預期總球 6.0 vs 門檻 5.9，約 52%），讓分/受讓看布萊梅港企鵝讓分。",
-        "reasoning": "公開戰績交叉比對：布萊梅港企鵝近3場公開賽果3勝0敗，主場2勝0敗、客場1勝0敗，近3場3勝0敗，場均得球 2.7、失球 1.3；科隆鯊魚近3場公開賽果1勝2敗，近3場1勝2敗，場均得球 3.0、失球 4.7（來源：TheSportsDB 公開戰績（German DEL）Fischtown Pinguins at Kolner Haie）。ESPN 逐場查詢紀錄：以英文名「Fischtown Pinguins／Kolner Haie」查 ESPN search（客隊候選：無候選；主隊候選：無候選），查過聯賽 scoreboard（2026-12-31、2026-12-30）：nhl（National Hockey League）、mens-college-hockey（NCAA Men's Ice Hockey）、pwhl（PWHL）；結果：查過 3 個聯賽 scoreboard 未對到本場，客隊「Fischtown Pinguins」在 ESPN search 查不到候選球隊/選手，查不到可引用的 ESPN 歷史戰績，不編造，改依運彩賠率與公開背景判斷。三方估計機率：客勝 57%、和局 14%、主勝 29%（運彩賠率客勝 2.75、和局 3.55、主勝 1.65）。數據模型：依TheSportsDB戰績（本季/主客場/近5/10場場均得失、場均積分、連勝連敗、休息天數、交手、排名/積分）換算攻防強度與預期得分，再以Poisson 進球期望分布估三方機率，數據權重 74%、賠率隱含只作校準權重 26%。關鍵數字：布萊梅港企鵝（TheSportsDB）近3場3勝0和0敗，場均得球 2.7、失球 1.3，近5場場均得球 2.7、失球 1.3，連勝3場；科隆鯊魚（TheSportsDB）近3場1勝0和2敗，場均得球 3.0、失球 4.7，近5場場均得球 3.0、失球 4.7，主場場均得球 3.0、失球 4.7，連敗1場；預期得球 客 3.9／主 2.1（聯賽平均每隊約 2.95）。選「布萊梅港企鵝客勝」是價值判斷：估計機率比賠率隱含高約 27.9 個百分點，且與最高機率接近，不跟著最低賠率走，信心相應調降。預計比分 3:2（分布最可能比分，約 5.4%），大小分大分（約 52%），讓分/受讓布萊梅港企鵝讓分（約 70%）。每日微調：依昨日（2026-12-30）冰球獨贏 62.5%（5/8），今日機率向賠率隱含收縮 13%、選邊門檻+1.7 個百分點、信心-6（上限 74），獨贏連續 10 天低於目標已加重修正，朝週 65%／月 70% 目標訓練。",
-        "source": "台灣運彩",
-        "sourceUrls": [
-          {
-            "title": "台灣運彩每日賽事頁（核對官方賠率）",
-            "url": "https://www.sportslottery.com.tw/sportsbook/daily-coupons"
-          },
-          {
-            "title": "TheSportsDB 公開戰績（German DEL）Fischtown Pinguins at Kolner Haie",
-            "url": "https://www.thesportsdb.com/api/v1/json/123/eventsseason.php?id=4925&s=2026-2027"
-          }
-        ],
-        "league": "",
-        "gradeStatus": "graded",
-        "result": "hit",
-        "spreadResult": "hit",
-        "totalResult": "miss",
-        "cornersResult": "pending",
-        "scoreResult": "hit",
-        "actualScore": "3:2",
-        "actualCorners": null,
-        "actualTotal": 5,
-        "gradeNote": "布萊梅港企鵝延長賽3:2勝科隆鯊魚，正規時間為和局，獨贏客勝未命中。",
-        "gradeReason": "",
-        "gradeBasis": "獨贏：依終場比分 3:2 判定（命中）\n讓分/受讓：盤口線查不到，依預測比分 3:2 的所選方預測分差 +1 對答案（實際分差 +1，達到或超過預測分差，命中）\n大小分：盤口線查不到，依分析時門檻 5.9（聯賽平均總分，非官方盤口線）對答案（實際總分 5，大分需實際總分高於門檻，未命中）\n比分：預測 3:2、實際 3:2（命中）",
-        "liveClock": ""
-      }
-    },
-    {
-      "event_id": "space-3094",
-      "sport": "籃球",
-      "league": "",
-      "country": "",
-      "home_team": "艾巴柏林",
-      "away_team": "羅斯托克海狼",
-      "commence_time": "2026-12-31T21:00:00+08:00",
-      "status": "已核查完成",
-      "prediction": {
-        "pick": "艾巴柏林主勝",
-        "market": "獨贏",
-        "odds": 1.16,
-        "winProb": 90,
-        "confidence": 70,
-        "probAway": 10,
-        "probDraw": null,
-        "probHome": 90,
-        "spreadPick": "羅斯托克海狼受讓",
-        "spreadSide": "away",
-        "spreadLine": null,
-        "spreadProb": 52,
-        "spreadConfidence": 34,
-        "spreadReasoning": "預期分差：羅斯托克海狼預期得分 64.6、艾巴柏林預期得分 109.5（預計比分 65:110）；分布計算羅斯托克海狼實際分差達到或超過預測分差 -45 的機率約 52%，高於另一邊，故讓分/受讓選羅斯托克海狼受讓。讓分盤口線查不到，賽後依預測比分的預測分差對答案，照樣計入受讓盤準確度。（每日微調：昨日籃球讓分/受讓 60%（6/10），機率向 50% 收縮 6%、信心-3、上限 81）",
-        "totalPick": "大分",
-        "totalLine": null,
-        "totalThreshold": 168,
-        "totalProb": 64,
-        "totalConfidence": 44,
-        "totalReasoning": "預期總分約 174.1（羅斯托克海狼預期得分 64.6＋艾巴柏林預期得分 109.5，由兩隊本季/近5/10場/主客場場均得失合成；聯賽平均總分約 168.0），大小分門檻 168（盤口線查不到，以聯賽平均總分為門檻，非官方線）；預期總分高於門檻 6.1，依差距相對總分波動推估大分機率約 64%、小分約 36%，故選大分（約 64%）。賽後依同一門檻對答案（大分實際總分高於門檻、小分低於門檻），照樣計入大小分準確度。（每日微調：昨日籃球大小分 50%（5/10），機率向 50% 收縮 5%、信心-2、上限 83）",
-        "predictedScore": "65:110",
-        "altScores": [
-          "64:112",
-          "63:108"
-        ],
-        "periodScores": [
-          {
-            "away": 13,
-            "home": 24,
-            "label": "第1節"
-          },
-          {
-            "away": 17,
-            "home": 30,
-            "label": "第2節"
-          },
-          {
-            "away": 18,
-            "home": 24,
-            "label": "第3節"
-          },
-          {
-            "away": 17,
-            "home": 32,
-            "label": "第4節"
-          }
-        ],
-        "cornersPick": "",
-        "cornersPred": null,
-        "cornersLine": null,
-        "cornersProb": null,
-        "cornersConfidence": null,
-        "cornersReasoning": "",
-        "trend": "預期得分 64.6:109.5（總分約 174.1，聯賽平均約 168.0），配合選邊最可能比分 65:110（約 1%），大小分大分（預期總分 174.1 vs 門檻 168，約 64%），讓分/受讓看羅斯托克海狼受讓。",
-        "reasoning": "公開戰績交叉比對：羅斯托克海狼近3場公開賽果1勝2敗，主場1勝1敗、客場0勝1敗，近3場1勝2敗，場均得分 79.3、失分 86.3；艾巴柏林近3場公開賽果3勝0敗，近3場3勝0敗，場均得分 90.0、失分 81.3（來源：TheSportsDB 公開戰績（German BBL）Rostock Seawolves at Alba Berlin）。ESPN 逐場查詢紀錄：以英文名「Rostock Seawolves／Alba Berlin」查 ESPN search（客隊候選：無候選；主隊候選：Alba Caballero［womens-college-basketball Massachusetts Minutewomen，相似度 0.90］），查過聯賽 scoreboard（2026-12-31、2026-12-30）：womens-college-basketball（NCAA Women's Basketball）；結果：查過 1 個聯賽 scoreboard 未對到本場，客隊「Rostock Seawolves」在 ESPN search 查不到候選球隊/選手，查不到可引用的 ESPN 歷史戰績，不編造，改依運彩賠率與公開背景判斷。三方估計機率：客勝 10%、主勝 90%（運彩賠率客勝 3.2、主勝 1.16）。數據模型：依TheSportsDB戰績（本季/主客場/近5/10場場均得失、場均積分、連勝連敗、休息天數、交手、排名/積分）換算攻防強度與預期得分，再以場均得分與節奏常態分布估三方機率，數據權重 74%、賠率隱含只作校準權重 26%。關鍵數字：羅斯托克海狼（TheSportsDB）近3場1勝2敗，場均得分 79.3、失分 86.3，近5場場均得分 79.3、失分 86.3，連敗2場；艾巴柏林（TheSportsDB）近3場3勝0敗，場均得分 90.0、失分 81.3，近5場場均得分 90.0、失分 81.3，主場場均得分 90.0、失分 81.3，連勝3場；預期得分 客 64.6／主 109.5（聯賽平均每隊約 84）。選估計機率最高的「艾巴柏林主勝」。預計比分 65:110（分布最可能比分，約 1%），大小分大分（約 64%），讓分/受讓羅斯托克海狼受讓（約 52%）。每日微調：依昨日（2026-12-30）籃球獨贏 60%（6/10），今日機率向賠率隱含收縮 14%、選邊門檻+1.8 個百分點、信心-7（上限 73），獨贏連續 10 天低於目標已加重修正，朝週 65%／月 70% 目標訓練。",
-        "source": "台灣運彩",
-        "sourceUrls": [
-          {
-            "title": "台灣運彩每日賽事頁（核對官方賠率）",
-            "url": "https://www.sportslottery.com.tw/sportsbook/daily-coupons"
-          },
-          {
-            "title": "TheSportsDB 公開戰績（German BBL）Rostock Seawolves at Alba Berlin",
-            "url": "https://www.thesportsdb.com/api/v1/json/123/eventsseason.php?id=4441&s=2026-2027"
-          }
-        ],
-        "league": "",
-        "gradeStatus": "graded",
-        "result": "miss",
-        "spreadResult": "hit",
-        "totalResult": "hit",
-        "cornersResult": "pending",
-        "scoreResult": "miss",
-        "actualScore": "97:86",
-        "actualCorners": null,
-        "actualTotal": 183,
-        "gradeNote": "終場 97:86，客隊羅斯托克海狼擊敗主隊艾巴柏林，總得分 183。",
-        "gradeReason": "",
-        "gradeBasis": "獨贏：依終場比分 97:86 判定（未命中）\n讓分/受讓：盤口線查不到，依預測比分 65:110 的所選方預測分差 -45 對答案（實際分差 +11，達到或超過預測分差，命中）\n大小分：盤口線查不到，依分析時門檻 168（聯賽平均總分，非官方盤口線）對答案（實際總分 183，大分需實際總分高於門檻，命中）\n比分：預測 65:110、實際 97:86（未命中）",
-        "liveClock": ""
-      }
-    },
-    {
-      "event_id": "space-3101",
-      "sport": "足球",
-      "league": "",
-      "country": "",
-      "home_team": "AC米蘭",
-      "away_team": "拿玻里",
-      "commence_time": "2026-12-31T23:10:00+08:00",
-      "status": "已核查完成",
-      "prediction": {
-        "pick": "AC米蘭主勝",
-        "market": "獨贏",
-        "odds": 3.9,
-        "winProb": 49,
-        "confidence": 42,
-        "probAway": 25,
-        "probDraw": 26,
-        "probHome": 49,
-        "spreadPick": "拿玻里受讓",
-        "spreadSide": "away",
-        "spreadLine": null,
-        "spreadProb": 79,
-        "spreadConfidence": 63,
-        "spreadReasoning": "預期分差：拿玻里預期得球 0.8、AC米蘭預期得球 2.0（預計比分 0:2）；分布計算拿玻里實際分差達到或超過預測分差 -2 的機率約 79%，高於另一邊，故讓分/受讓選拿玻里受讓。讓分盤口線查不到，賽後依預測比分的預測分差對答案，照樣計入受讓盤準確度。（每日微調：昨日足球讓分/受讓 100%（3/3），機率向 50% 收縮 1%、信心-1、上限 87）",
-        "totalPick": "大分",
-        "totalLine": null,
-        "totalThreshold": 2.8,
-        "totalProb": 51,
-        "totalConfidence": 33,
-        "totalReasoning": "預期總球約 2.8（拿玻里預期得球 0.8＋AC米蘭預期得球 2.0，由兩隊本季/近5/10場/主客場場均得失合成；聯賽平均總球約 2.8），大小分門檻 2.8（盤口線查不到，以聯賽平均總分為門檻，非官方線）；預期總球約等於門檻，依差距相對總分波動推估大分機率約 51%、小分約 49%，故選大分（約 51%）。賽後依同一門檻對答案（大分實際總分高於門檻、小分低於門檻），照樣計入大小分準確度。（每日微調：昨日足球大小分 66.7%（2/3），機率向 50% 收縮 2%、信心-1、上限 86）",
-        "predictedScore": "0:2",
-        "altScores": [
-          "0:1",
-          "1:1"
-        ],
-        "periodScores": [
-          {
-            "away": 0,
-            "home": 1,
-            "label": "上半場"
-          },
-          {
-            "away": 0,
-            "home": 1,
-            "label": "下半場"
-          }
-        ],
-        "cornersPick": "小角球",
-        "cornersPred": 10,
-        "cornersLine": null,
-        "cornersProb": 60,
-        "cornersConfidence": 29,
-        "cornersReasoning": "角球數據不足：查不到兩隊場均角球/被角球，預期總角球依聯賽平均約 9.9 顆（ESPN 該聯賽近21天平均）；預測 10 顆，分布計算實際總角球不超過 10 顆機率約 60%，故選小角球，信心壓低。角球盤口線查不到，賽後依預測總角球數對答案，照樣計入角球準確度。（每日微調：昨日足球角球 100%（1/1），機率向 50% 收縮 -3%、信心+1、上限 90）",
-        "trend": "預期得球 0.8:2.0（總球約 2.8，聯賽平均約 2.8），配合選邊最可能比分 0:2（約 12.1%），大小分大分（預期總球 2.8 vs 門檻 2.8，約 51%），讓分/受讓看拿玻里受讓，角球預期約 9.9 顆偏小角球。",
-        "reasoning": "ESPN 歷史交叉比對（ita.1）：拿玻里本季5勝6和5敗，主場3勝3和2敗、客場2勝3和3敗，近5場1勝3和1敗，場均得球 0.8、失球 0.8；AC米蘭本季10勝5和1敗，主場6勝1和1敗、客場4勝4和0敗，近5場3勝2和0敗，場均得球 1.8、失球 0.6；交手近1次拿玻里0勝1和0敗。三方估計機率：客勝 25%、和局 26%、主勝 49%（運彩賠率客勝 1.75、和局 2.75、主勝 3.9）。數據模型：依ESPN戰績（本季/主客場/近5/10場場均得失、場均積分、連勝連敗、休息天數、交手、排名/積分）換算攻防強度與預期得分，再以Poisson 進球期望分布估三方機率，數據權重 82%、賠率隱含只作校準權重 18%。關鍵數字：拿玻里（ESPN）本季5勝6和5敗，場均得球 1.4、失球 1.1，近5場場均得球 0.8、失球 0.8，客場場均得球 1.4、失球 1.3，休息10天；AC米蘭（ESPN）本季10勝5和1敗，場均得球 2.0、失球 1.0，近5場場均得球 1.8、失球 0.6，主場場均得球 2.5、失球 1.1，休息11天；交手近1次1和、場均總球 2.0；預期得球 客 0.8／主 2.0（聯賽平均每隊約 1.38）。選「AC米蘭主勝」是價值判斷：估計機率比賠率隱含高約 27.5 個百分點，且與最高機率接近，不跟著最低賠率走，信心相應調降。預計比分 0:2（分布最可能比分，約 12.1%），大小分大分（約 51%），讓分/受讓拿玻里受讓（約 79%），角球小角球預測約 10 顆（預期 9.9 顆，約 60%）。每日微調：依昨日（2026-12-30）足球獨贏 0%（0/3），今日機率向賠率隱含收縮 21%、選邊門檻+2.8 個百分點、信心-11（上限 65），獨贏連續 10 天低於目標已加重修正，朝週 65%／月 70% 目標訓練。",
-        "source": "台灣運彩",
-        "sourceUrls": [
-          {
-            "title": "台灣運彩每日賽事頁（核對官方賠率）",
-            "url": "https://www.sportslottery.com.tw/sportsbook/daily-coupons"
-          },
-          {
-            "title": "ESPN API 歷史戰績（Italian Serie A）Napoli at AC Milan",
-            "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/teams/114/schedule?lang=en&region=us"
-          }
-        ],
-        "league": "",
-        "gradeStatus": "graded",
-        "result": "miss",
-        "spreadResult": "hit",
-        "totalResult": "miss",
-        "cornersResult": "pending",
-        "scoreResult": "miss",
-        "actualScore": "1:1",
-        "actualCorners": null,
-        "actualTotal": 2,
-        "gradeNote": "終場拿玻里與AC米蘭1:1和局，總進球2，AC米蘭主勝未命中",
-        "gradeReason": "",
-        "gradeBasis": "獨贏：依終場比分 1:1 判定（未命中）\n讓分/受讓：盤口線查不到，依預測比分 0:2 的所選方預測分差 -2 對答案（實際分差 0，達到或超過預測分差，命中）\n大小分：盤口線查不到，依分析時門檻 2.8（聯賽平均總分，非官方盤口線）對答案（實際總分 2，大分需實際總分高於門檻，未命中）\n比分：預測 0:2、實際 1:1（未命中）\n角球：盤口線查不到，依預測總角球 10 顆對答案，但實際總角球數查不到，待補查（待判定）",
-        "liveClock": ""
-      }
-    }
-  ],
+  "graded_recent": [],
   "uncertain": [
     {
-      "event_id": "space-3096",
-      "sport": "足球",
-      "league": "",
-      "country": "",
-      "home_team": "布里斯班獅吼",
-      "away_team": "阿德萊德聯",
-      "commence_time": "2026-12-31T16:35:00+08:00",
-      "status": "查不到/不確定",
-      "prediction": {
-        "pick": "布里斯班獅吼主勝",
-        "market": "獨贏",
-        "odds": 2.1,
-        "winProb": 42,
-        "confidence": 44,
-        "probAway": 31,
-        "probDraw": 27,
-        "probHome": 42,
-        "spreadPick": "阿德萊德聯受讓",
-        "spreadSide": "away",
-        "spreadLine": null,
-        "spreadProb": 79,
-        "spreadConfidence": 63,
-        "spreadReasoning": "預期分差：阿德萊德聯預期得球 1.1、布里斯班獅吼預期得球 1.4（預計比分 0:1）；分布計算阿德萊德聯實際分差達到或超過預測分差 -1 的機率約 79%，高於另一邊，故讓分/受讓選阿德萊德聯受讓。讓分盤口線查不到，賽後依預測比分的預測分差對答案，照樣計入受讓盤準確度。（每日微調：昨日足球讓分/受讓 100%（3/3），機率向 50% 收縮 1%、信心-1、上限 87）",
-        "totalPick": "小分",
-        "totalLine": null,
-        "totalThreshold": 2.8,
-        "totalProb": 57,
-        "totalConfidence": 38,
-        "totalReasoning": "預期總球約 2.5（阿德萊德聯預期得球 1.1＋布里斯班獅吼預期得球 1.4，由兩隊本季/近5/10場/主客場場均得失合成；聯賽平均總球約 2.8），大小分門檻 2.8（盤口線查不到，以聯賽平均總分為門檻，非官方線）；預期總球低於門檻 0.3，依差距相對總分波動推估大分機率約 43%、小分約 57%，故選小分（約 57%）。賽後依同一門檻對答案（大分實際總分高於門檻、小分低於門檻），照樣計入大小分準確度。（每日微調：昨日足球大小分 66.7%（2/3），機率向 50% 收縮 2%、信心-1、上限 86）",
-        "predictedScore": "0:1",
-        "altScores": [
-          "1:1",
-          "0:0"
-        ],
-        "periodScores": [
-          {
-            "away": 0,
-            "home": 0,
-            "label": "上半場"
-          },
-          {
-            "away": 0,
-            "home": 1,
-            "label": "下半場"
-          }
-        ],
-        "cornersPick": "小角球",
-        "cornersPred": 8,
-        "cornersLine": null,
-        "cornersProb": 59,
-        "cornersConfidence": 38,
-        "cornersReasoning": "角球數據不足：查不到兩隊場均角球/被角球，預期總角球依聯賽平均約 8 顆（ESPN 該聯賽近21天平均）；預測 8 顆，分布計算實際總角球不超過 8 顆機率約 59%，故選小角球，信心壓低。角球盤口線查不到，賽後依預測總角球數對答案，照樣計入角球準確度。（每日微調：昨日足球角球 100%（1/1），機率向 50% 收縮 -3%、信心+1、上限 90）",
-        "trend": "預期得球 1.1:1.4（總球約 2.5，聯賽平均約 2.8），配合選邊最可能比分 0:1（約 10.6%），大小分小分（預期總球 2.5 vs 門檻 2.8，約 57%），讓分/受讓看阿德萊德聯受讓，角球預期約 8 顆偏小角球。",
-        "reasoning": "ESPN 歷史交叉比對（aus.w.1）：阿德萊德聯本季1勝3和3敗，主場1勝1和2敗、客場0勝2和1敗，近5場1勝1和3敗，場均得球 0.8、失球 1.6；布里斯班獅吼本季3勝6敗，主場2勝3敗、客場1勝3敗，近5場2勝3敗，場均得球 0.8、失球 1.6；ESPN 本季賽程內查不到兩隊交手紀錄；ESPN 近21天角球：阿德萊德聯場均角球 查不到、被角球 查不到（0場），布里斯班獅吼場均角球 6.0、被角球 4.7（3場），聯賽平均總角球 6.9。三方估計機率：客勝 31%、和局 27%、主勝 42%（運彩賠率客勝 2.55、和局 3.3、主勝 2.1）。數據模型：依ESPN戰績（本季/主客場/近5/10場場均得失、場均積分、連勝連敗、休息天數、交手、排名/積分）換算攻防強度與預期得分，再以Poisson 進球期望分布估三方機率，數據權重 74%、賠率隱含只作校準權重 26%。關鍵數字：阿德萊德聯（ESPN）近7場1勝3和3敗，場均得球 0.9、失球 1.4，近5場場均得球 0.8、失球 1.6，客場場均得球 1.0、失球 1.7，連勝1場，休息4天；布里斯班獅吼（ESPN）近9場3勝0和6敗，場均得球 1.0、失球 1.8，近5場場均得球 0.8、失球 1.6，主場場均得球 1.0、失球 1.2，連敗2場，休息1天；預期得球 客 1.1／主 1.4（聯賽平均每隊約 1.38）。選估計機率最高的「布里斯班獅吼主勝」；和局估計 27%，未達選和局的價值條件（估計需明顯高於賠率隱含且接近最高機率），故不選和局。預計比分 0:1（分布最可能比分，約 10.6%），大小分小分（約 57%），讓分/受讓阿德萊德聯受讓（約 79%），角球小角球預測約 8 顆（預期 8 顆，約 59%）。每日微調：依昨日（2026-12-30）足球獨贏 0%（0/3），今日機率向賠率隱含收縮 21%、選邊門檻+2.8 個百分點、信心-11（上限 65），獨贏連續 10 天低於目標已加重修正，朝週 65%／月 70% 目標訓練。",
-        "source": "台灣運彩",
-        "sourceUrls": [
-          {
-            "title": "台灣運彩每日賽事頁（核對官方賠率）",
-            "url": "https://www.sportslottery.com.tw/sportsbook/daily-coupons"
-          },
-          {
-            "title": "ESPN API 歷史戰績（Australian A-League Women）Adelaide United  at Brisbane Roar",
-            "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.w.1/teams/20286/schedule?lang=en&region=us"
-          }
-        ],
-        "league": "",
-        "gradeStatus": "uncertain",
-        "result": "pending",
-        "spreadResult": "pending",
-        "totalResult": "pending",
-        "cornersResult": "pending",
-        "scoreResult": "pending",
-        "actualScore": "",
-        "actualCorners": null,
-        "actualTotal": null,
-        "gradeNote": "公開資料尚未查到賽果；每 1 小時自動再查，查滿 30 次停",
-        "gradeReason": "查不到賽果",
-        "gradeBasis": "",
-        "liveClock": ""
-      }
-    },
-    {
-      "event_id": "space-3098",
-      "sport": "足球",
-      "league": "",
-      "country": "",
-      "home_team": "麥克阿瑟FC",
-      "away_team": "雪梨FC",
-      "commence_time": "2026-12-31T18:35:00+08:00",
-      "status": "查不到/不確定",
-      "prediction": {
-        "pick": "麥克阿瑟FC主勝",
-        "market": "獨贏",
-        "odds": 3.6,
-        "winProb": 33,
-        "confidence": 31,
-        "probAway": 36,
-        "probDraw": 31,
-        "probHome": 33,
-        "spreadPick": "雪梨FC受讓",
-        "spreadSide": "away",
-        "spreadLine": null,
-        "spreadProb": 82,
-        "spreadConfidence": 66,
-        "spreadReasoning": "預期分差：雪梨FC預期得球 1.1、麥克阿瑟FC預期得球 1.2（預計比分 0:1）；分布計算雪梨FC實際分差達到或超過預測分差 -1 的機率約 82%，高於另一邊，故讓分/受讓選雪梨FC受讓。讓分盤口線查不到，賽後依預測比分的預測分差對答案，照樣計入受讓盤準確度。（每日微調：昨日足球讓分/受讓 100%（3/3），機率向 50% 收縮 1%、信心-1、上限 87）",
-        "totalPick": "小分",
-        "totalLine": null,
-        "totalThreshold": 2.8,
-        "totalProb": 61,
-        "totalConfidence": 42,
-        "totalReasoning": "預期總球約 2.3（雪梨FC預期得球 1.1＋麥克阿瑟FC預期得球 1.2，由兩隊本季/近5/10場/主客場場均得失合成；聯賽平均總球約 2.8），大小分門檻 2.8（盤口線查不到，以聯賽平均總分為門檻，非官方線）；預期總球低於門檻 0.5，依差距相對總分波動推估大分機率約 39%、小分約 61%，故選小分（約 61%）。賽後依同一門檻對答案（大分實際總分高於門檻、小分低於門檻），照樣計入大小分準確度。（每日微調：昨日足球大小分 66.7%（2/3），機率向 50% 收縮 2%、信心-1、上限 86）",
-        "predictedScore": "0:1",
-        "altScores": [
-          "1:1",
-          "0:0"
-        ],
-        "periodScores": [
-          {
-            "away": 0,
-            "home": 0,
-            "label": "上半場"
-          },
-          {
-            "away": 0,
-            "home": 1,
-            "label": "下半場"
-          }
-        ],
-        "cornersPick": "小角球",
-        "cornersPred": 11,
-        "cornersLine": null,
-        "cornersProb": 59,
-        "cornersConfidence": 44,
-        "cornersReasoning": "預期總角球約 10.9 顆（雪梨FC場均角球 7.0、被角球 3.3；麥克阿瑟FC場均角球 5.7、被角球 6.0，聯賽平均總角球約 11.1 顆）；預測 11 顆，Poisson 分布計算實際總角球不超過 11 顆機率約 59%，故選小角球。角球盤口線查不到，賽後依預測總角球數對答案，照樣計入角球準確度。（每日微調：昨日足球角球 100%（1/1），機率向 50% 收縮 -3%、信心+1、上限 90）",
-        "trend": "預期得球 1.1:1.2（總球約 2.3，聯賽平均約 2.8），配合選邊最可能比分 0:1（約 11.5%），大小分小分（預期總球 2.3 vs 門檻 2.8，約 61%），讓分/受讓看雪梨FC受讓，角球預期約 10.9 顆偏小角球。",
-        "reasoning": "ESPN 歷史交叉比對（aus.1）：雪梨FC本季4勝4和1敗，主場3勝3和0敗、客場1勝1和1敗，近5場2勝3和0敗，場均得球 1.2、失球 0.8；麥克阿瑟FC本季4勝3和2敗，主場2勝1和2敗、客場2勝2和0敗，近5場3勝1和1敗，場均得球 1.6、失球 1.0；交手近1次雪梨FC0勝1和0敗；ESPN 近21天角球：雪梨FC場均角球 7.0、被角球 3.3（3場），麥克阿瑟FC場均角球 5.7、被角球 6.0（3場），聯賽平均總角球 11.1。三方估計機率：客勝 36%、和局 31%、主勝 33%（運彩賠率客勝 1.7、和局 3.15、主勝 3.6）。數據模型：依ESPN戰績（本季/主客場/近5/10場場均得失、場均積分、連勝連敗、休息天數、交手、排名/積分）換算攻防強度與預期得分，再以Poisson 進球期望分布估三方機率，數據權重 82%、賠率隱含只作校準權重 18%。關鍵數字：雪梨FC（ESPN）近9場4勝4和1敗，場均得球 1.4、失球 0.9，近5場場均得球 1.2、失球 0.8，客場場均得球 0.7、失球 0.7，休息3天；麥克阿瑟FC（ESPN）近9場4勝3和2敗，場均得球 1.3、失球 1.0，近5場場均得球 1.6、失球 1.0，主場場均得球 1.4、失球 1.2，休息3天；交手近1次1和、場均總球 2.0；預期得球 客 1.1／主 1.2（聯賽平均每隊約 1.38）。選「麥克阿瑟FC主勝」是價值判斷：估計機率比賠率隱含高約 9.5 個百分點，且與最高機率接近，不跟著最低賠率走，信心相應調降。預計比分 0:1（分布最可能比分，約 11.5%），大小分小分（約 61%），讓分/受讓雪梨FC受讓（約 82%），角球小角球預測約 11 顆（預期 10.9 顆，約 59%）。每日微調：依昨日（2026-12-30）足球獨贏 0%（0/3），今日機率向賠率隱含收縮 21%、選邊門檻+2.8 個百分點、信心-11（上限 65），獨贏連續 10 天低於目標已加重修正，朝週 65%／月 70% 目標訓練。",
-        "source": "台灣運彩",
-        "sourceUrls": [
-          {
-            "title": "台灣運彩每日賽事頁（核對官方賠率）",
-            "url": "https://www.sportslottery.com.tw/sportsbook/daily-coupons"
-          },
-          {
-            "title": "ESPN API 歷史戰績（Australian A-League Men）Sydney FC at Macarthur FC",
-            "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/aus.1/teams/5327/schedule?lang=en&region=us"
-          }
-        ],
-        "league": "",
-        "gradeStatus": "uncertain",
-        "result": "pending",
-        "spreadResult": "pending",
-        "totalResult": "pending",
-        "cornersResult": "pending",
-        "scoreResult": "pending",
-        "actualScore": "",
-        "actualCorners": null,
-        "actualTotal": null,
-        "gradeNote": "公開資料尚未查到賽果，來源為12月28日雪梨FC主場對麥克阿瑟FC，與預測場次日期及主客不符。；每 1 小時自動再查，查滿 30 次停",
-        "gradeReason": "查不到賽果",
-        "gradeBasis": "",
-        "liveClock": ""
-      }
-    },
-    {
-      "event_id": "space-3099",
-      "sport": "足球",
-      "league": "",
-      "country": "",
-      "home_team": "武里南聯",
-      "away_team": "曼谷聯",
-      "commence_time": "2026-12-31T19:30:00+08:00",
-      "status": "查不到/不確定",
-      "prediction": {
-        "pick": "武里南聯主勝",
-        "market": "獨贏",
-        "odds": null,
-        "winProb": 61,
-        "confidence": 58,
-        "probAway": 19,
-        "probDraw": 20,
-        "probHome": 61,
-        "spreadPick": "曼谷聯受讓",
-        "spreadSide": "away",
-        "spreadLine": null,
-        "spreadProb": 79,
-        "spreadConfidence": 63,
-        "spreadReasoning": "預期分差：曼谷聯預期得球 0.9、武里南聯預期得球 2.1（預計比分 0:2）；分布計算曼谷聯實際分差達到或超過預測分差 -2 的機率約 79%，高於另一邊，故讓分/受讓選曼谷聯受讓。讓分盤口線查不到，賽後依預測比分的預測分差對答案，照樣計入受讓盤準確度。（每日微調：昨日足球讓分/受讓 100%（3/3），機率向 50% 收縮 1%、信心-1、上限 87）",
-        "totalPick": "大分",
-        "totalLine": null,
-        "totalThreshold": 2.8,
-        "totalProb": 55,
-        "totalConfidence": 37,
-        "totalReasoning": "預期總球約 3.0（曼谷聯預期得球 0.9＋武里南聯預期得球 2.1，由兩隊本季/近5/10場/主客場場均得失合成；聯賽平均總球約 2.8），大小分門檻 2.8（盤口線查不到，以聯賽平均總分為門檻，非官方線）；預期總球高於門檻 0.2，依差距相對總分波動推估大分機率約 55%、小分約 45%，故選大分（約 55%）。賽後依同一門檻對答案（大分實際總分高於門檻、小分低於門檻），照樣計入大小分準確度。（每日微調：昨日足球大小分 66.7%（2/3），機率向 50% 收縮 2%、信心-1、上限 86）",
-        "predictedScore": "0:2",
-        "altScores": [
-          "1:1",
-          "1:2"
-        ],
-        "periodScores": [
-          {
-            "away": 0,
-            "home": 1,
-            "label": "上半場"
-          },
-          {
-            "away": 0,
-            "home": 1,
-            "label": "下半場"
-          }
-        ],
-        "cornersPick": "小角球",
-        "cornersPred": 10,
-        "cornersLine": null,
-        "cornersProb": 62,
-        "cornersConfidence": 31,
-        "cornersReasoning": "角球數據不足：查不到兩隊場均角球/被角球，預期總角球依聯賽平均約 9.7 顆（基準 9.6 顆，依已核查完成賽事實際平均校正）；預測 10 顆，分布計算實際總角球不超過 10 顆機率約 62%，故選小角球，信心壓低。角球盤口線查不到，賽後依預測總角球數對答案，照樣計入角球準確度。（每日微調：昨日足球角球 100%（1/1），機率向 50% 收縮 -3%、信心+1、上限 90）",
-        "trend": "預期得球 0.9:2.1（總球約 3.0，聯賽平均約 2.8），配合選邊最可能比分 0:2（約 10.9%），大小分大分（預期總球 3.0 vs 門檻 2.8，約 55%），讓分/受讓看曼谷聯受讓，角球預期約 9.7 顆偏小角球。",
-        "reasoning": "ESPN 歷史交叉比對（tha.1）：曼谷聯本季13勝11和6敗，主場9勝3和3敗、客場4勝8和3敗，近5場1勝2和2敗，場均得球 1.4、失球 1.8；武里南聯本季22勝3和5敗，主場12勝2和1敗、客場10勝1和4敗，近5場2勝1和2敗，場均得球 1.4、失球 1.6；交手近2次曼谷聯1勝1敗。三方估計機率：客勝 19%、和局 20%、主勝 61%（運彩賠率未提供）。數據模型：依ESPN戰績（本季/主客場/近5/10場場均得失、場均積分、連勝連敗、休息天數、交手、排名/積分）換算攻防強度與預期得分，再以Poisson 進球期望分布估三方機率，數據權重 82%、賠率隱含只作校準權重 18%。關鍵數字：曼谷聯（ESPN）本季13勝11和6敗，場均得球 1.4、失球 1.1，近5場場均得球 1.4、失球 1.8，客場場均得球 0.8、失球 0.8，休息235天；武里南聯（ESPN）本季22勝3和5敗，場均得球 2.5、失球 1.1，近5場場均得球 1.4、失球 1.6，主場場均得球 2.9、失球 0.7，休息235天；交手近2次、場均總球 2.5；預期得球 客 0.9／主 2.1（聯賽平均每隊約 1.38）。選估計機率最高的「武里南聯主勝」；和局估計 20%，未達選和局的價值條件（估計需明顯高於賠率隱含且接近最高機率），故不選和局。預計比分 0:2（分布最可能比分，約 10.9%），大小分大分（約 55%），讓分/受讓曼谷聯受讓（約 79%），角球小角球預測約 10 顆（預期 9.7 顆，約 62%）。每日微調：依昨日（2026-12-30）足球獨贏 0%（0/3），今日機率向賠率隱含收縮 21%、選邊門檻+2.8 個百分點、信心-11（上限 65），獨贏連續 10 天低於目標已加重修正，朝週 65%／月 70% 目標訓練。",
-        "source": "台灣運彩",
-        "sourceUrls": [
-          {
-            "title": "台灣運彩每日賽事頁（核對官方賠率）",
-            "url": "https://www.sportslottery.com.tw/sportsbook/daily-coupons"
-          },
-          {
-            "title": "ESPN API 歷史戰績（Thai League 1）Bangkok United at Buriram United",
-            "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tha.1/teams/7522/schedule?lang=en&region=us"
-          }
-        ],
-        "league": "",
-        "gradeStatus": "uncertain",
-        "result": "pending",
-        "spreadResult": "pending",
-        "totalResult": "pending",
-        "cornersResult": "pending",
-        "scoreResult": "pending",
-        "actualScore": "",
-        "actualCorners": null,
-        "actualTotal": null,
-        "gradeNote": "公開資料尚未查到賽果，來源為巴吞聯對武里南聯，並非曼谷聯對武里南聯。；每 1 小時自動再查，查滿 30 次停",
-        "gradeReason": "查不到賽果",
-        "gradeBasis": "",
-        "liveClock": ""
-      }
-    },
-    {
-      "event_id": "space-3100",
-      "sport": "足球",
-      "league": "",
-      "country": "",
-      "home_team": "艾華達",
-      "away_team": "沙迦",
-      "commence_time": "2026-12-31T22:00:00+08:00",
-      "status": "查不到/不確定",
-      "prediction": {
-        "pick": "沙迦客勝",
-        "market": "獨贏",
-        "odds": 2.85,
-        "winProb": 42,
-        "confidence": 36,
-        "probAway": 42,
-        "probDraw": 24,
-        "probHome": 34,
-        "spreadPick": "艾華達受讓",
-        "spreadSide": "home",
-        "spreadLine": null,
-        "spreadProb": 73,
-        "spreadConfidence": 58,
-        "spreadReasoning": "預期分差：沙迦預期得球 1.7、艾華達預期得球 1.2（預計比分 2:1）；分布計算艾華達實際分差達到或超過預測分差 -1 的機率約 73%，高於另一邊，故讓分/受讓選艾華達受讓。讓分盤口線查不到，賽後依預測比分的預測分差對答案，照樣計入受讓盤準確度。（每日微調：昨日足球讓分/受讓 100%（3/3），機率向 50% 收縮 1%、信心-1、上限 87）",
-        "totalPick": "大分",
-        "totalLine": null,
-        "totalThreshold": 2.8,
-        "totalProb": 53,
-        "totalConfidence": 35,
-        "totalReasoning": "預期總球約 2.9（沙迦預期得球 1.7＋艾華達預期得球 1.2，由兩隊本季/近5/10場/主客場場均得失合成；聯賽平均總球約 2.8），大小分門檻 2.8（盤口線查不到，以聯賽平均總分為門檻，非官方線）；預期總球高於門檻 0.1，依差距相對總分波動推估大分機率約 53%、小分約 47%，故選大分（約 53%）。賽後依同一門檻對答案（大分實際總分高於門檻、小分低於門檻），照樣計入大小分準確度。（每日微調：昨日足球大小分 66.7%（2/3），機率向 50% 收縮 2%、信心-1、上限 86）",
-        "predictedScore": "2:1",
-        "altScores": [
-          "1:1",
-          "1:0"
-        ],
-        "periodScores": [
-          {
-            "away": 1,
-            "home": 0,
-            "label": "上半場"
-          },
-          {
-            "away": 1,
-            "home": 1,
-            "label": "下半場"
-          }
-        ],
-        "cornersPick": "小角球",
-        "cornersPred": 10,
-        "cornersLine": null,
-        "cornersProb": 63,
-        "cornersConfidence": 31,
-        "cornersReasoning": "角球數據不足：查不到兩隊場均角球/被角球，預期總角球依聯賽平均約 9.6 顆（基準 9.6 顆，依已核查完成賽事實際平均校正）；預測 10 顆，分布計算實際總角球不超過 10 顆機率約 63%，故選小角球，信心壓低。角球盤口線查不到，賽後依預測總角球數對答案，照樣計入角球準確度。（每日微調：昨日足球角球 100%（1/1），機率向 50% 收縮 -3%、信心+1、上限 90）",
-        "trend": "預期得球 1.7:1.2（總球約 2.9，聯賽平均約 2.8），配合選邊最可能比分 2:1（約 9.6%），大小分大分（預期總球 2.9 vs 門檻 2.8，約 53%），讓分/受讓看艾華達受讓，角球預期約 9.6 顆偏小角球。",
-        "reasoning": "公開戰績交叉比對：沙迦近3場公開賽果2勝1敗，主場1勝1敗、客場1勝0敗，近3場2勝1敗，場均得球 2.3、失球 1.0；艾華達近3場公開賽果1勝2敗，主場1勝1敗、客場0勝1敗，近3場1勝2敗，場均得球 1.3、失球 1.3（來源：TheSportsDB 公開戰績（UAE Pro League）Sharjah at Al Wahda）。ESPN 逐場查詢紀錄：以英文名「Sharjah／Al Wahda」查 ESPN search（客隊候選：Sharjah［afc.champions AFC Champions League Elite，相似度 1.00］；主隊候選：Al Wahda FC［afc.cup AFC Champions League Two，相似度 1.00］），查過聯賽 scoreboard（2026-12-31、2026-12-30）：afc.champions（AFC Champions League Elite）、afc.cup（AFC Champions League Two）；結果：查過 2 個聯賽 scoreboard 未對到本場，客隊候選屬 afc.champions、主隊候選屬 afc.cup，不同聯盟無法確認是同一場，查不到可引用的 ESPN 歷史戰績，不編造，改依運彩賠率與公開背景判斷。三方估計機率：客勝 42%、和局 24%、主勝 34%（運彩賠率客勝 2.85、和局 3.1、主勝 1.95）。數據模型：依TheSportsDB戰績（本季/主客場/近5/10場場均得失、場均積分、連勝連敗、休息天數、交手、排名/積分）換算攻防強度與預期得分，再以Poisson 進球期望分布估三方機率，數據權重 74%、賠率隱含只作校準權重 26%。關鍵數字：沙迦（TheSportsDB）近3場2勝0和1敗，場均得球 2.3、失球 1.0，近5場場均得球 2.3、失球 1.0，連勝1場；艾華達（TheSportsDB）近3場1勝0和2敗，場均得球 1.3、失球 1.3，近5場場均得球 1.3、失球 1.3，主場場均得球 2.0、失球 1.5，連勝1場；預期得球 客 1.7／主 1.2（聯賽平均每隊約 1.38）。選「沙迦客勝」是價值判斷：估計機率比賠率隱含高約 12.4 個百分點，且與最高機率接近，不跟著最低賠率走，信心相應調降。預計比分 2:1（分布最可能比分，約 9.6%），大小分大分（約 53%），讓分/受讓艾華達受讓（約 73%），角球小角球預測約 10 顆（預期 9.6 顆，約 63%）。每日微調：依昨日（2026-12-30）足球獨贏 0%（0/3），今日機率向賠率隱含收縮 21%、選邊門檻+2.8 個百分點、信心-11（上限 65），獨贏連續 10 天低於目標已加重修正，朝週 65%／月 70% 目標訓練。",
-        "source": "台灣運彩",
-        "sourceUrls": [
-          {
-            "title": "台灣運彩每日賽事頁（核對官方賠率）",
-            "url": "https://www.sportslottery.com.tw/sportsbook/daily-coupons"
-          },
-          {
-            "title": "TheSportsDB 公開戰績（UAE Pro League）Sharjah at Al Wahda",
-            "url": "https://www.thesportsdb.com/api/v1/json/123/eventsseason.php?id=4678&s=2026-2027"
-          }
-        ],
-        "league": "",
-        "gradeStatus": "uncertain",
-        "result": "pending",
-        "spreadResult": "pending",
-        "totalResult": "pending",
-        "cornersResult": "pending",
-        "scoreResult": "pending",
-        "actualScore": "",
-        "actualCorners": null,
-        "actualTotal": null,
-        "gradeNote": "公開資料尚未查到賽果；每 1 小時自動再查，查滿 30 次停",
-        "gradeReason": "查不到賽果",
-        "gradeBasis": "",
-        "liveClock": ""
-      }
+      "attempts": 1,
+      "date": "2027-01-01",
+      "sport": "網球",
+      "away_team": "尤莉亞.普汀塞娃",
+      "home_team": "多娜.維基克",
+      "commence_time": "2027-01-01T11:10:00+08:00",
+      "confidence": 49,
+      "pick": "尤莉亞.普汀塞娃客勝",
+      "predicted_score": "1:2",
+      "checked_at": "2027-01-01T13:28:01.556614+08:00",
+      "graded": {
+        "direction": null,
+        "total": null,
+        "spread": null,
+        "corners": null,
+        "score": null
+      },
+      "note": "查不到實際比分（免費 API 無此場結果），不計入準確度分母"
     }
   ],
+  "data_coverage": {
+    "both": 2,
+    "one": 0,
+    "none": 27,
+    "sources_used": {
+      "TheSportsDB": 2
+    },
+    "note": "both=兩隊都查到免費 API 戰績，one=一隊，none=查不到（資料不足、信心壓低）"
+  },
   "cross_check": {
     "source": "The Odds API（國際莊家賠率，非台灣運彩）",
     "enabled": false,
@@ -2210,10 +226,8 @@
     "unavailable": 0,
     "note": "共識/分歧僅供篩選參考，不保證提高勝率；空間、GitHub、共識場次命中率靠之後對答案分別統計驗證。",
     "accuracy_tracking": {
-      "space": null,
-      "github": null,
-      "consensus": null,
-      "note": "結構已保留兩邊預測，尚無對答案統計，不編造歷史命中率。"
+      "github_graded_matches": 0,
+      "note": "準確度只統計 GitHub 自己預測（見 github_accuracy_summary），不使用空間數字；共識命中率待樣本累積。"
     }
   },
   "games": [
@@ -2226,6 +240,9 @@
       "commence_time": "2027-01-01T11:10:00+08:00",
       "home_team": "多娜.維基克",
       "away_team": "尤莉亞.普汀塞娃",
+      "away_team_en": "Yulia Putintseva",
+      "home_team_en": "Donna Vekic",
+      "league_key": "",
       "status": "已開賽待對答案",
       "batch": "凌晨12點批次",
       "odds_snapshot": {
@@ -2322,21 +339,21 @@
         "pick": "尤莉亞.普汀塞娃客勝",
         "side": "away",
         "odds": 1.52,
-        "confidence": 57,
+        "confidence": 49,
         "period_scores": [
           {
             "label": "第1盤",
-            "away": 6,
-            "home": 4
+            "away": 4,
+            "home": 6
           },
           {
             "label": "第2盤",
-            "away": 6,
-            "home": 4
+            "away": 4,
+            "home": 6
           }
         ],
-        "trend": "預期得分 1.1:0.9（總分約 2.0），獨贏看尤莉亞.普汀塞娃客勝（56.6%），大小分小分（門檻 2.5），讓分/受讓看多娜.維基克受讓。",
-        "reasoning": "GitHub 獨立運算：運彩賠率去水後三方機率 客 56.6%／主 43.4%，依球類基準與機率差推估預期得分 客 1.1／主 0.9，預計比分 2:1；大小分依預期總分 2.0 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。資料基礎：僅運彩賠率去水機率＋球類基準，未查到可引用的公開戰績數字，資料不足、信心壓低，不宣稱有戰績數據分析。",
+        "trend": "預期得分 1.0:1.0（總分約 2.0），獨贏看尤莉亞.普汀塞娃客勝（56.6%），大小分小分（門檻 2.5），讓分/受讓看多娜.維基克受讓。",
+        "reasoning": "GitHub 獨立運算：免費 API 查過 ESPN 公開 API、TheSportsDB，查不到可配對的公開戰績數字（尤莉亞.普汀塞娃（Yulia Putintseva）在查過的來源找不到可配對戰績；多娜.維基克（Donna Vekic）在查過的來源找不到可配對戰績），資料不足、信心壓低，不編造戰績。三方機率 客 56.6%／主 43.4%，預期得分 客 1.0／主 1.0，預計比分 1:2；大小分依預期總分 2.0 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
         "prob": 0.5657,
         "prob_away": 56.6,
         "prob_draw": null,
@@ -2350,13 +367,29 @@
           "pick": "小分",
           "threshold": 2.5,
           "expected_total": 2.0,
-          "prob": 0.6,
+          "prob": 0.6029,
           "note": "門檻為模型基準，非運彩官方盤口線"
         },
-        "predicted_score": "2:1",
-        "expected_score": "1.1:0.9",
+        "predicted_score": "1:2",
+        "expected_score": "1.0:1.0",
         "corners": null,
-        "basis": "資料基礎：僅台灣運彩賠率去水機率＋球類基準預期得分，未查戰績數據，不宣稱有數據分析。"
+        "basis": "資料基礎：台灣運彩賠率去水機率＋球類基準；免費 API 查過 ESPN 公開 API、TheSportsDB 無可配對戰績，資料不足。",
+        "data_sources": {
+          "status": "none",
+          "checked_sources": [
+            "ESPN 公開 API",
+            "TheSportsDB"
+          ],
+          "sources_used": [],
+          "away_en": "Yulia Putintseva",
+          "home_en": "Donna Vekic",
+          "away": null,
+          "home": null,
+          "notes": [
+            "尤莉亞.普汀塞娃（Yulia Putintseva）在查過的來源找不到可配對戰績",
+            "多娜.維基克（Donna Vekic）在查過的來源找不到可配對戰績"
+          ]
+        }
       },
       "cross_analysis": {
         "status": "分歧",
@@ -2382,6 +415,9 @@
       "commence_time": "2027-01-01T13:30:00+08:00",
       "home_team": "北區",
       "away_team": "東方",
+      "away_team_en": "Eastern SC",
+      "home_team_en": "North District",
+      "league_key": "",
       "status": "未開賽",
       "batch": "中午12點批次",
       "odds_snapshot": {
@@ -2478,7 +514,7 @@
         "pick": "北區主勝",
         "side": "home",
         "odds": 1.6,
-        "confidence": 50,
+        "confidence": 52,
         "period_scores": [
           {
             "label": "上半場",
@@ -2491,12 +527,12 @@
             "home": 1
           }
         ],
-        "trend": "預期得分 1.0:1.5（總分約 2.5），獨贏看北區主勝（50.0%），大小分小分（門檻 2.8），讓分/受讓看東方受讓。",
-        "reasoning": "GitHub 獨立運算：運彩賠率去水後三方機率 客 25.8%／和 24.2%／主 50.0%，和局機率 24.2%，已逐場評估，未高於選邊故不選和局。依球類基準與機率差推估預期得分 客 1.0／主 1.5，預計比分 1:2；大小分依預期總分 2.5 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。資料基礎：僅運彩賠率去水機率＋球類基準，未查到可引用的公開戰績數字，資料不足、信心壓低，不宣稱有戰績數據分析。",
-        "prob": 0.4998,
-        "prob_away": 25.8,
+        "trend": "預期得分 1.3:1.3（總分約 2.7），獨贏看北區主勝（47.9%），大小分小分（門檻 2.8），讓分/受讓看東方受讓。",
+        "reasoning": "GitHub 獨立運算：免費 API 戰績：Eastern SC 近1場 1勝0和0敗、場均得 2.0、失 1.0、主場 1勝0和0敗（TheSportsDB）；North District 近1場 0勝1和0敗、場均得 3.0、失 3.0、主場 0勝1和0敗（TheSportsDB）。戰績強度差使客勝機率調整 +2.1 個百分點（賠率去水客 25.8%／主 50.0%）。三方機率 客 27.9%／和 24.2%／主 47.9%，和局機率 24.2%，已逐場評估，未高於選邊故不選和局。預期得分 客 1.3／主 1.3，預計比分 1:2；大小分依預期總分 2.7 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
+        "prob": 0.4789,
+        "prob_away": 27.9,
         "prob_draw": 24.2,
-        "prob_home": 50.0,
+        "prob_home": 47.9,
         "spread": {
           "pick": "東方受讓",
           "line": null,
@@ -2505,26 +541,66 @@
         "total": {
           "pick": "小分",
           "threshold": 2.8,
-          "expected_total": 2.5,
-          "prob": 0.5536,
+          "expected_total": 2.7,
+          "prob": 0.5214,
           "note": "門檻為模型基準，非運彩官方盤口線"
         },
         "predicted_score": "1:2",
-        "expected_score": "1.0:1.5",
+        "expected_score": "1.3:1.3",
         "corners": {
           "pick": "大角球",
-          "estimated_total": 10.1,
+          "estimated_total": 10.2,
           "line": null,
           "note": "模型估算，非運彩官方角球盤口"
         },
-        "basis": "資料基礎：僅台灣運彩賠率去水機率＋球類基準預期得分，未查戰績數據，不宣稱有數據分析。"
+        "basis": "資料基礎：台灣運彩賠率去水機率＋TheSportsDB 真實戰績（查過：ESPN 公開 API、OpenLigaDB、TheSportsDB）。",
+        "data_sources": {
+          "status": "both",
+          "checked_sources": [
+            "ESPN 公開 API",
+            "OpenLigaDB",
+            "TheSportsDB"
+          ],
+          "sources_used": [
+            "TheSportsDB"
+          ],
+          "away_en": "Eastern SC",
+          "home_en": "North District",
+          "away": {
+            "team_en": "Eastern SC",
+            "league": "Hong-Kong Premier League",
+            "source": "TheSportsDB",
+            "games": 1,
+            "wins": 1,
+            "draws": 0,
+            "losses": 0,
+            "avg_for": 2.0,
+            "avg_against": 1.0,
+            "streak": "",
+            "summary": "Eastern SC 近1場 1勝0和0敗、場均得 2.0、失 1.0、主場 1勝0和0敗（TheSportsDB）"
+          },
+          "home": {
+            "team_en": "North District",
+            "league": "Hong-Kong Premier League",
+            "source": "TheSportsDB",
+            "games": 1,
+            "wins": 0,
+            "draws": 1,
+            "losses": 0,
+            "avg_for": 3.0,
+            "avg_against": 3.0,
+            "streak": "",
+            "summary": "North District 近1場 0勝1和0敗、場均得 3.0、失 3.0、主場 0勝1和0敗（TheSportsDB）"
+          },
+          "notes": []
+        }
       },
       "cross_analysis": {
         "status": "共識",
         "agree": true,
         "space_side": "home",
         "github_side": "home",
-        "prob_diff_pp": -9.0,
+        "prob_diff_pp": -11.1,
         "note": "兩邊同方向，列共識場次（信心加權呈現，實際效果靠對答案統計驗證，不保證提高勝率）。"
       },
       "source": {
@@ -2543,6 +619,9 @@
       "commence_time": "2027-01-01T14:00:00+08:00",
       "home_team": "傑志",
       "away_team": "理文",
+      "away_team_en": "Lee Man",
+      "home_team_en": "Kitchee",
+      "league_key": "",
       "status": "未開賽",
       "batch": "中午12點批次",
       "odds_snapshot": {
@@ -2635,7 +714,7 @@
         "pick": "傑志主勝",
         "side": "home",
         "odds": 1.65,
-        "confidence": 52,
+        "confidence": 60,
         "period_scores": [
           {
             "label": "上半場",
@@ -2648,12 +727,12 @@
             "home": 1
           }
         ],
-        "trend": "預期得分 0.9:1.6（總分約 2.5），獨贏看傑志主勝（52.0%），大小分小分（門檻 2.8），讓分/受讓看理文受讓。",
-        "reasoning": "GitHub 獨立運算：運彩賠率去水後三方機率 客 23.5%／和 24.5%／主 52.0%，和局機率 24.5%，已逐場評估，未高於選邊故不選和局。依球類基準與機率差推估預期得分 客 0.9／主 1.6，預計比分 1:2；大小分依預期總分 2.5 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。資料基礎：僅運彩賠率去水機率＋球類基準，未查到可引用的公開戰績數字，資料不足、信心壓低，不宣稱有戰績數據分析。",
-        "prob": 0.5199,
-        "prob_away": 23.5,
+        "trend": "預期得分 1.0:1.4（總分約 2.4），獨贏看傑志主勝（56.1%），大小分小分（門檻 2.8），讓分/受讓看理文受讓。",
+        "reasoning": "GitHub 獨立運算：免費 API 戰績：Lee Man 近1場 0勝0和1敗、場均得 0.0、失 1.0、主場 0勝0和1敗（TheSportsDB）；Kitchee 近1場 1勝0和0敗、場均得 2.0、失 0.0、主場 1勝0和0敗（TheSportsDB）。戰績強度差使客勝機率調整 -4.1 個百分點（賠率去水客 23.5%／主 52.0%）。三方機率 客 19.4%／和 24.5%／主 56.1%，和局機率 24.5%，已逐場評估，未高於選邊故不選和局。預期得分 客 1.0／主 1.4，預計比分 1:2；大小分依預期總分 2.4 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
+        "prob": 0.5611,
+        "prob_away": 19.4,
         "prob_draw": 24.5,
-        "prob_home": 52.0,
+        "prob_home": 56.1,
         "spread": {
           "pick": "理文受讓",
           "line": null,
@@ -2662,26 +741,66 @@
         "total": {
           "pick": "小分",
           "threshold": 2.8,
-          "expected_total": 2.5,
-          "prob": 0.5536,
+          "expected_total": 2.4,
+          "prob": 0.5779,
           "note": "門檻為模型基準，非運彩官方盤口線"
         },
         "predicted_score": "1:2",
-        "expected_score": "0.9:1.6",
+        "expected_score": "1.0:1.4",
         "corners": {
           "pick": "大角球",
-          "estimated_total": 10.1,
+          "estimated_total": 10.0,
           "line": null,
           "note": "模型估算，非運彩官方角球盤口"
         },
-        "basis": "資料基礎：僅台灣運彩賠率去水機率＋球類基準預期得分，未查戰績數據，不宣稱有數據分析。"
+        "basis": "資料基礎：台灣運彩賠率去水機率＋TheSportsDB 真實戰績（查過：ESPN 公開 API、OpenLigaDB、TheSportsDB）。",
+        "data_sources": {
+          "status": "both",
+          "checked_sources": [
+            "ESPN 公開 API",
+            "OpenLigaDB",
+            "TheSportsDB"
+          ],
+          "sources_used": [
+            "TheSportsDB"
+          ],
+          "away_en": "Lee Man",
+          "home_en": "Kitchee",
+          "away": {
+            "team_en": "Lee Man",
+            "league": "Hong-Kong Premier League",
+            "source": "TheSportsDB",
+            "games": 1,
+            "wins": 0,
+            "draws": 0,
+            "losses": 1,
+            "avg_for": 0.0,
+            "avg_against": 1.0,
+            "streak": "",
+            "summary": "Lee Man 近1場 0勝0和1敗、場均得 0.0、失 1.0、主場 0勝0和1敗（TheSportsDB）"
+          },
+          "home": {
+            "team_en": "Kitchee",
+            "league": "Hong-Kong Premier League",
+            "source": "TheSportsDB",
+            "games": 1,
+            "wins": 1,
+            "draws": 0,
+            "losses": 0,
+            "avg_for": 2.0,
+            "avg_against": 0.0,
+            "streak": "",
+            "summary": "Kitchee 近1場 1勝0和0敗、場均得 2.0、失 0.0、主場 1勝0和0敗（TheSportsDB）"
+          },
+          "notes": []
+        }
       },
       "cross_analysis": {
         "status": "分歧",
         "agree": false,
         "space_side": "away",
         "github_side": "home",
-        "prob_diff_pp": 1.0,
+        "prob_diff_pp": 5.1,
         "note": "兩邊方向不同，標出分歧，理由見兩邊各自說明。"
       },
       "source": {
@@ -2700,6 +819,9 @@
       "commence_time": "2027-01-01T14:05:00+08:00",
       "home_team": "川崎雷霆勇者",
       "away_team": "秋田北部喜悅",
+      "away_team_en": "Akita Northern Happinets",
+      "home_team_en": "Kawasaki Brave Thunders",
+      "league_key": "",
       "status": "未開賽",
       "batch": "中午12點批次",
       "odds_snapshot": {
@@ -2802,31 +924,31 @@
         "pick": "川崎雷霆勇者主勝",
         "side": "home",
         "odds": 1.33,
-        "confidence": 64,
+        "confidence": 56,
         "period_scores": [
           {
             "label": "第1節",
-            "away": 13,
-            "home": 29
+            "away": 19,
+            "home": 23
           },
           {
             "label": "第2節",
-            "away": 13,
-            "home": 29
+            "away": 19,
+            "home": 23
           },
           {
             "label": "第3節",
-            "away": 13,
-            "home": 29
+            "away": 19,
+            "home": 23
           },
           {
             "label": "第4節",
-            "away": 13,
-            "home": 29
+            "away": 19,
+            "home": 23
           }
         ],
-        "trend": "預期得分 53.4:114.6（總分約 168.0），獨贏看川崎雷霆勇者主勝（63.9%），大小分大分（門檻 168），讓分/受讓看川崎雷霆勇者讓分。",
-        "reasoning": "GitHub 獨立運算：運彩賠率去水後三方機率 客 36.1%／主 63.9%，依球類基準與機率差推估預期得分 客 53.4／主 114.6，預計比分 53:115；大小分依預期總分 168.0 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。資料基礎：僅運彩賠率去水機率＋球類基準，未查到可引用的公開戰績數字，資料不足、信心壓低，不宣稱有戰績數據分析。",
+        "trend": "預期得分 76.3:92.0（總分約 168.3），獨贏看川崎雷霆勇者主勝（63.9%），大小分大分（門檻 168），讓分/受讓看川崎雷霆勇者讓分。",
+        "reasoning": "GitHub 獨立運算：免費 API 查過 ESPN 公開 API、TheSportsDB，查不到可配對的公開戰績數字（秋田北部喜悅（Akita Northern Happinets）在查過的來源找不到可配對戰績；川崎雷霆勇者（Kawasaki Brave Thunders）在查過的來源找不到可配對戰績），資料不足、信心壓低，不編造戰績。三方機率 客 36.1%／主 63.9%，預期得分 客 76.3／主 92.0，預計比分 76:92；大小分依預期總分 168.3 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
         "prob": 0.6386,
         "prob_away": 36.1,
         "prob_draw": null,
@@ -2839,14 +961,30 @@
         "total": {
           "pick": "大分",
           "threshold": 168,
-          "expected_total": 168.0,
-          "prob": 0.5,
+          "expected_total": 168.3,
+          "prob": 0.5008,
           "note": "門檻為模型基準，非運彩官方盤口線"
         },
-        "predicted_score": "53:115",
-        "expected_score": "53.4:114.6",
+        "predicted_score": "76:92",
+        "expected_score": "76.3:92.0",
         "corners": null,
-        "basis": "資料基礎：僅台灣運彩賠率去水機率＋球類基準預期得分，未查戰績數據，不宣稱有數據分析。"
+        "basis": "資料基礎：台灣運彩賠率去水機率＋球類基準；免費 API 查過 ESPN 公開 API、TheSportsDB 無可配對戰績，資料不足。",
+        "data_sources": {
+          "status": "none",
+          "checked_sources": [
+            "ESPN 公開 API",
+            "TheSportsDB"
+          ],
+          "sources_used": [],
+          "away_en": "Akita Northern Happinets",
+          "home_en": "Kawasaki Brave Thunders",
+          "away": null,
+          "home": null,
+          "notes": [
+            "秋田北部喜悅（Akita Northern Happinets）在查過的來源找不到可配對戰績",
+            "川崎雷霆勇者（Kawasaki Brave Thunders）在查過的來源找不到可配對戰績"
+          ]
+        }
       },
       "cross_analysis": {
         "status": "共識",
@@ -2872,6 +1010,9 @@
       "commence_time": "2027-01-01T14:30:00+08:00",
       "home_team": "大埔",
       "away_team": "南華",
+      "away_team_en": "South China",
+      "home_team_en": "Tai Po",
+      "league_key": "",
       "status": "未開賽",
       "batch": "中午12點批次",
       "odds_snapshot": {
@@ -2972,7 +1113,7 @@
         "pick": "大埔主勝",
         "side": "home",
         "odds": 1.17,
-        "confidence": 72,
+        "confidence": 64,
         "period_scores": [
           {
             "label": "上半場",
@@ -2981,12 +1122,12 @@
           },
           {
             "label": "下半場",
-            "away": 0,
+            "away": 1,
             "home": 1
           }
         ],
-        "trend": "預期得分 0.4:2.1（總分約 2.5），獨贏看大埔主勝（72.1%），大小分小分（門檻 2.8），讓分/受讓看大埔讓分。",
-        "reasoning": "GitHub 獨立運算：運彩賠率去水後三方機率 客 11.4%／和 16.5%／主 72.1%，和局機率 16.5%，已逐場評估，未高於選邊故不選和局。依球類基準與機率差推估預期得分 客 0.4／主 2.1，預計比分 0:2；大小分依預期總分 2.5 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。資料基礎：僅運彩賠率去水機率＋球類基準，未查到可引用的公開戰績數字，資料不足、信心壓低，不宣稱有戰績數據分析。",
+        "trend": "預期得分 0.9:1.5（總分約 2.4），獨贏看大埔主勝（72.1%），大小分小分（門檻 2.8），讓分/受讓看大埔讓分。",
+        "reasoning": "GitHub 獨立運算：免費 API 查過 ESPN 公開 API、OpenLigaDB、TheSportsDB，查不到可配對的公開戰績數字（南華（South China）在查過的來源找不到可配對戰績；大埔（Tai Po）在查過的來源找不到可配對戰績），資料不足、信心壓低，不編造戰績。三方機率 客 11.4%／和 16.5%／主 72.1%，和局機率 16.5%，已逐場評估，未高於選邊故不選和局。預期得分 客 0.9／主 1.5，預計比分 1:2；大小分依預期總分 2.4 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
         "prob": 0.7207,
         "prob_away": 11.4,
         "prob_draw": 16.5,
@@ -2999,19 +1140,36 @@
         "total": {
           "pick": "小分",
           "threshold": 2.8,
-          "expected_total": 2.5,
-          "prob": 0.5536,
+          "expected_total": 2.4,
+          "prob": 0.5655,
           "note": "門檻為模型基準，非運彩官方盤口線"
         },
-        "predicted_score": "0:2",
-        "expected_score": "0.4:2.1",
+        "predicted_score": "1:2",
+        "expected_score": "0.9:1.5",
         "corners": {
           "pick": "大角球",
           "estimated_total": 10.1,
           "line": null,
           "note": "模型估算，非運彩官方角球盤口"
         },
-        "basis": "資料基礎：僅台灣運彩賠率去水機率＋球類基準預期得分，未查戰績數據，不宣稱有數據分析。"
+        "basis": "資料基礎：台灣運彩賠率去水機率＋球類基準；免費 API 查過 ESPN 公開 API、OpenLigaDB、TheSportsDB 無可配對戰績，資料不足。",
+        "data_sources": {
+          "status": "none",
+          "checked_sources": [
+            "ESPN 公開 API",
+            "OpenLigaDB",
+            "TheSportsDB"
+          ],
+          "sources_used": [],
+          "away_en": "South China",
+          "home_en": "Tai Po",
+          "away": null,
+          "home": null,
+          "notes": [
+            "南華（South China）在查過的來源找不到可配對戰績",
+            "大埔（Tai Po）在查過的來源找不到可配對戰績"
+          ]
+        }
       },
       "cross_analysis": {
         "status": "共識",
@@ -3037,6 +1195,9 @@
       "commence_time": "2027-01-01T15:00:00+08:00",
       "home_team": "武漢江城U17",
       "away_team": "南京城市U17",
+      "away_team_en": "Nanjing City U17",
+      "home_team_en": "Wuhan Jiangcheng U17",
+      "league_key": "",
       "status": "未開賽",
       "batch": "中午12點批次",
       "odds_snapshot": {
@@ -3129,7 +1290,7 @@
         "pick": "南京城市U17客勝",
         "side": "away",
         "odds": 1.22,
-        "confidence": 70,
+        "confidence": 62,
         "period_scores": [
           {
             "label": "上半場",
@@ -3139,11 +1300,11 @@
           {
             "label": "下半場",
             "away": 1,
-            "home": 0
+            "home": 1
           }
         ],
-        "trend": "預期得分 2.3:0.2（總分約 2.5），獨贏看南京城市U17客勝（70.5%），大小分小分（門檻 2.8），讓分/受讓看南京城市U17讓分。",
-        "reasoning": "GitHub 獨立運算：運彩賠率去水後三方機率 客 70.5%／和 16.9%／主 12.6%，和局機率 16.9%，已逐場評估，未高於選邊故不選和局。依球類基準與機率差推估預期得分 客 2.3／主 0.2，預計比分 2:0；大小分依預期總分 2.5 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。資料基礎：僅運彩賠率去水機率＋球類基準，未查到可引用的公開戰績數字，資料不足、信心壓低，不宣稱有戰績數據分析。",
+        "trend": "預期得分 1.8:0.8（總分約 2.6），獨贏看南京城市U17客勝（70.5%），大小分小分（門檻 2.8），讓分/受讓看南京城市U17讓分。",
+        "reasoning": "GitHub 獨立運算：免費 API 查過 無（青年隊或無英文名對照），查不到可配對的公開戰績數字（南京城市U17 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充；武漢江城U17 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充），資料不足、信心壓低，不編造戰績。三方機率 客 70.5%／和 16.9%／主 12.6%，和局機率 16.9%，已逐場評估，未高於選邊故不選和局。預期得分 客 1.8／主 0.8，預計比分 2:1；大小分依預期總分 2.6 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
         "prob": 0.7049,
         "prob_away": 70.5,
         "prob_draw": 16.9,
@@ -3156,19 +1317,32 @@
         "total": {
           "pick": "小分",
           "threshold": 2.8,
-          "expected_total": 2.5,
-          "prob": 0.5536,
+          "expected_total": 2.6,
+          "prob": 0.5422,
           "note": "門檻為模型基準，非運彩官方盤口線"
         },
-        "predicted_score": "2:0",
-        "expected_score": "2.3:0.2",
+        "predicted_score": "2:1",
+        "expected_score": "1.8:0.8",
         "corners": {
           "pick": "大角球",
-          "estimated_total": 10.1,
+          "estimated_total": 10.2,
           "line": null,
           "note": "模型估算，非運彩官方角球盤口"
         },
-        "basis": "資料基礎：僅台灣運彩賠率去水機率＋球類基準預期得分，未查戰績數據，不宣稱有數據分析。"
+        "basis": "資料基礎：台灣運彩賠率去水機率＋球類基準；免費 API 查過 無（青年隊或無英文名對照） 無可配對戰績，資料不足。",
+        "data_sources": {
+          "status": "none",
+          "checked_sources": [],
+          "sources_used": [],
+          "away_en": "Nanjing City U17",
+          "home_en": "Wuhan Jiangcheng U17",
+          "away": null,
+          "home": null,
+          "notes": [
+            "南京城市U17 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充",
+            "武漢江城U17 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充"
+          ]
+        }
       },
       "cross_analysis": {
         "status": "共識",
@@ -3194,6 +1368,9 @@
       "commence_time": "2027-01-01T15:00:00+08:00",
       "home_team": "雲南玉昆U17",
       "away_team": "遼寧鐵人U17",
+      "away_team_en": "",
+      "home_team_en": "",
+      "league_key": "",
       "status": "未開賽",
       "batch": "中午12點批次",
       "odds_snapshot": {
@@ -3282,7 +1459,7 @@
         "pick": "遼寧鐵人U17客勝",
         "side": "away",
         "odds": 2.1,
-        "confidence": 41,
+        "confidence": 33,
         "period_scores": [
           {
             "label": "上半場",
@@ -3291,12 +1468,12 @@
           },
           {
             "label": "下半場",
-            "away": 0,
+            "away": 1,
             "home": 1
           }
         ],
-        "trend": "預期得分 1.5:1.0（總分約 2.5），獨贏看遼寧鐵人U17客勝（41.2%），大小分小分（門檻 2.8），讓分/受讓看雲南玉昆U17受讓。",
-        "reasoning": "GitHub 獨立運算：運彩賠率去水後三方機率 客 41.2%／和 25.5%／主 33.3%，和局機率 25.5%，已逐場評估，未高於選邊故不選和局。依球類基準與機率差推估預期得分 客 1.5／主 1.0，預計比分 1:1；大小分依預期總分 2.5 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。資料基礎：僅運彩賠率去水機率＋球類基準，未查到可引用的公開戰績數字，資料不足、信心壓低，不宣稱有戰績數據分析。",
+        "trend": "預期得分 1.4:1.1（總分約 2.5），獨贏看遼寧鐵人U17客勝（41.2%），大小分小分（門檻 2.8），讓分/受讓看雲南玉昆U17受讓。",
+        "reasoning": "GitHub 獨立運算：免費 API 查過 無（青年隊或無英文名對照），查不到可配對的公開戰績數字（遼寧鐵人U17 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充；雲南玉昆U17 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充），資料不足、信心壓低，不編造戰績。三方機率 客 41.2%／和 25.5%／主 33.3%，和局機率 25.5%，已逐場評估，未高於選邊故不選和局。預期得分 客 1.4／主 1.1，預計比分 2:1；大小分依預期總分 2.5 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
         "prob": 0.4123,
         "prob_away": 41.2,
         "prob_draw": 25.5,
@@ -3310,18 +1487,31 @@
           "pick": "小分",
           "threshold": 2.8,
           "expected_total": 2.5,
-          "prob": 0.5536,
+          "prob": 0.552,
           "note": "門檻為模型基準，非運彩官方盤口線"
         },
-        "predicted_score": "1:1",
-        "expected_score": "1.5:1.0",
+        "predicted_score": "2:1",
+        "expected_score": "1.4:1.1",
         "corners": {
           "pick": "大角球",
           "estimated_total": 10.1,
           "line": null,
           "note": "模型估算，非運彩官方角球盤口"
         },
-        "basis": "資料基礎：僅台灣運彩賠率去水機率＋球類基準預期得分，未查戰績數據，不宣稱有數據分析。"
+        "basis": "資料基礎：台灣運彩賠率去水機率＋球類基準；免費 API 查過 無（青年隊或無英文名對照） 無可配對戰績，資料不足。",
+        "data_sources": {
+          "status": "none",
+          "checked_sources": [],
+          "sources_used": [],
+          "away_en": "",
+          "home_en": "",
+          "away": null,
+          "home": null,
+          "notes": [
+            "遼寧鐵人U17 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充",
+            "雲南玉昆U17 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充"
+          ]
+        }
       },
       "cross_analysis": {
         "status": "分歧",
@@ -3347,6 +1537,9 @@
       "commence_time": "2027-01-01T15:00:00+08:00",
       "home_team": "梅州客家U17",
       "away_team": "陝西聯合U17",
+      "away_team_en": "Shaanxi Union U17",
+      "home_team_en": "Meizhou Hakka U17",
+      "league_key": "",
       "status": "未開賽",
       "batch": "中午12點批次",
       "odds_snapshot": {
@@ -3439,7 +1632,7 @@
         "pick": "梅州客家U17主勝",
         "side": "home",
         "odds": 1.44,
-        "confidence": 60,
+        "confidence": 52,
         "period_scores": [
           {
             "label": "上半場",
@@ -3452,8 +1645,8 @@
             "home": 1
           }
         ],
-        "trend": "預期得分 0.7:1.8（總分約 2.5），獨贏看梅州客家U17主勝（59.8%），大小分小分（門檻 2.8），讓分/受讓看陝西聯合U17受讓。",
-        "reasoning": "GitHub 獨立運算：運彩賠率去水後三方機率 客 17.8%／和 22.4%／主 59.8%，和局機率 22.4%，已逐場評估，未高於選邊故不選和局。依球類基準與機率差推估預期得分 客 0.7／主 1.8，預計比分 1:2；大小分依預期總分 2.5 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。資料基礎：僅運彩賠率去水機率＋球類基準，未查到可引用的公開戰績數字，資料不足、信心壓低，不宣稱有戰績數據分析。",
+        "trend": "預期得分 1.0:1.4（總分約 2.5），獨贏看梅州客家U17主勝（59.8%），大小分小分（門檻 2.8），讓分/受讓看陝西聯合U17受讓。",
+        "reasoning": "GitHub 獨立運算：免費 API 查過 無（青年隊或無英文名對照），查不到可配對的公開戰績數字（陝西聯合U17 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充；梅州客家U17 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充），資料不足、信心壓低，不編造戰績。三方機率 客 17.8%／和 22.4%／主 59.8%，和局機率 22.4%，已逐場評估，未高於選邊故不選和局。預期得分 客 1.0／主 1.4，預計比分 1:2；大小分依預期總分 2.5 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
         "prob": 0.5985,
         "prob_away": 17.8,
         "prob_draw": 22.4,
@@ -3467,18 +1660,31 @@
           "pick": "小分",
           "threshold": 2.8,
           "expected_total": 2.5,
-          "prob": 0.5536,
+          "prob": 0.5618,
           "note": "門檻為模型基準，非運彩官方盤口線"
         },
         "predicted_score": "1:2",
-        "expected_score": "0.7:1.8",
+        "expected_score": "1.0:1.4",
         "corners": {
           "pick": "大角球",
           "estimated_total": 10.1,
           "line": null,
           "note": "模型估算，非運彩官方角球盤口"
         },
-        "basis": "資料基礎：僅台灣運彩賠率去水機率＋球類基準預期得分，未查戰績數據，不宣稱有數據分析。"
+        "basis": "資料基礎：台灣運彩賠率去水機率＋球類基準；免費 API 查過 無（青年隊或無英文名對照） 無可配對戰績，資料不足。",
+        "data_sources": {
+          "status": "none",
+          "checked_sources": [],
+          "sources_used": [],
+          "away_en": "Shaanxi Union U17",
+          "home_en": "Meizhou Hakka U17",
+          "away": null,
+          "home": null,
+          "notes": [
+            "陝西聯合U17 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充",
+            "梅州客家U17 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充"
+          ]
+        }
       },
       "cross_analysis": {
         "status": "共識",
@@ -3504,6 +1710,9 @@
       "commence_time": "2027-01-01T15:00:00+08:00",
       "home_team": "上海海港U17",
       "away_team": "青島西海岸U17",
+      "away_team_en": "",
+      "home_team_en": "",
+      "league_key": "",
       "status": "未開賽",
       "batch": "中午12點批次",
       "odds_snapshot": {
@@ -3592,7 +1801,7 @@
         "pick": "上海海港U17主勝",
         "side": "home",
         "odds": 1.65,
-        "confidence": 52,
+        "confidence": 44,
         "period_scores": [
           {
             "label": "上半場",
@@ -3605,8 +1814,8 @@
             "home": 1
           }
         ],
-        "trend": "預期得分 0.9:1.6（總分約 2.5），獨贏看上海海港U17主勝（52.3%），大小分小分（門檻 2.8），讓分/受讓看青島西海岸U17受讓。",
-        "reasoning": "GitHub 獨立運算：運彩賠率去水後三方機率 客 24.3%／和 23.3%／主 52.3%，和局機率 23.3%，已逐場評估，未高於選邊故不選和局。依球類基準與機率差推估預期得分 客 0.9／主 1.6，預計比分 1:2；大小分依預期總分 2.5 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。資料基礎：僅運彩賠率去水機率＋球類基準，未查到可引用的公開戰績數字，資料不足、信心壓低，不宣稱有戰績數據分析。",
+        "trend": "預期得分 1.1:1.3（總分約 2.5），獨贏看上海海港U17主勝（52.3%），大小分小分（門檻 2.8），讓分/受讓看青島西海岸U17受讓。",
+        "reasoning": "GitHub 獨立運算：免費 API 查過 無（青年隊或無英文名對照），查不到可配對的公開戰績數字（青島西海岸U17 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充；上海海港U17 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充），資料不足、信心壓低，不編造戰績。三方機率 客 24.3%／和 23.3%／主 52.3%，和局機率 23.3%，已逐場評估，未高於選邊故不選和局。預期得分 客 1.1／主 1.3，預計比分 1:2；大小分依預期總分 2.5 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
         "prob": 0.5234,
         "prob_away": 24.3,
         "prob_draw": 23.3,
@@ -3620,18 +1829,31 @@
           "pick": "小分",
           "threshold": 2.8,
           "expected_total": 2.5,
-          "prob": 0.5536,
+          "prob": 0.5591,
           "note": "門檻為模型基準，非運彩官方盤口線"
         },
         "predicted_score": "1:2",
-        "expected_score": "0.9:1.6",
+        "expected_score": "1.1:1.3",
         "corners": {
           "pick": "大角球",
           "estimated_total": 10.1,
           "line": null,
           "note": "模型估算，非運彩官方角球盤口"
         },
-        "basis": "資料基礎：僅台灣運彩賠率去水機率＋球類基準預期得分，未查戰績數據，不宣稱有數據分析。"
+        "basis": "資料基礎：台灣運彩賠率去水機率＋球類基準；免費 API 查過 無（青年隊或無英文名對照） 無可配對戰績，資料不足。",
+        "data_sources": {
+          "status": "none",
+          "checked_sources": [],
+          "sources_used": [],
+          "away_en": "",
+          "home_en": "",
+          "away": null,
+          "home": null,
+          "notes": [
+            "青島西海岸U17 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充",
+            "上海海港U17 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充"
+          ]
+        }
       },
       "cross_analysis": {
         "status": "共識",
@@ -3657,6 +1879,9 @@
       "commence_time": "2027-01-01T15:00:00+08:00",
       "home_team": "北京國安U17",
       "away_team": "成都蓉城U17",
+      "away_team_en": "",
+      "home_team_en": "",
+      "league_key": "",
       "status": "未開賽",
       "batch": "中午12點批次",
       "odds_snapshot": {
@@ -3745,21 +1970,21 @@
         "pick": "北京國安U17主勝",
         "side": "home",
         "odds": 2.3,
-        "confidence": 38,
+        "confidence": 30,
         "period_scores": [
           {
             "label": "上半場",
-            "away": 1,
+            "away": 0,
             "home": 1
           },
           {
             "label": "下半場",
-            "away": 0,
-            "home": 0
+            "away": 1,
+            "home": 1
           }
         ],
         "trend": "預期得分 1.3:1.2（總分約 2.5），獨贏看北京國安U17主勝（37.7%），大小分小分（門檻 2.8），讓分/受讓看成都蓉城U17受讓。",
-        "reasoning": "GitHub 獨立運算：運彩賠率去水後三方機率 客 36.9%／和 25.5%／主 37.7%，和局機率 25.5%，已逐場評估，未高於選邊故不選和局。依球類基準與機率差推估預期得分 客 1.3／主 1.2，預計比分 1:1；大小分依預期總分 2.5 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。資料基礎：僅運彩賠率去水機率＋球類基準，未查到可引用的公開戰績數字，資料不足、信心壓低，不宣稱有戰績數據分析。",
+        "reasoning": "GitHub 獨立運算：免費 API 查過 無（青年隊或無英文名對照），查不到可配對的公開戰績數字（成都蓉城U17 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充；北京國安U17 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充），資料不足、信心壓低，不編造戰績。三方機率 客 36.9%／和 25.5%／主 37.7%，和局機率 25.5%，已逐場評估，未高於選邊故不選和局。預期得分 客 1.3／主 1.2，預計比分 1:2；大小分依預期總分 2.5 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
         "prob": 0.3766,
         "prob_away": 36.9,
         "prob_draw": 25.5,
@@ -3773,10 +1998,10 @@
           "pick": "小分",
           "threshold": 2.8,
           "expected_total": 2.5,
-          "prob": 0.5536,
+          "prob": 0.5537,
           "note": "門檻為模型基準，非運彩官方盤口線"
         },
-        "predicted_score": "1:1",
+        "predicted_score": "1:2",
         "expected_score": "1.3:1.2",
         "corners": {
           "pick": "大角球",
@@ -3784,7 +2009,20 @@
           "line": null,
           "note": "模型估算，非運彩官方角球盤口"
         },
-        "basis": "資料基礎：僅台灣運彩賠率去水機率＋球類基準預期得分，未查戰績數據，不宣稱有數據分析。"
+        "basis": "資料基礎：台灣運彩賠率去水機率＋球類基準；免費 API 查過 無（青年隊或無英文名對照） 無可配對戰績，資料不足。",
+        "data_sources": {
+          "status": "none",
+          "checked_sources": [],
+          "sources_used": [],
+          "away_en": "",
+          "home_en": "",
+          "away": null,
+          "home": null,
+          "notes": [
+            "成都蓉城U17 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充",
+            "北京國安U17 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充"
+          ]
+        }
       },
       "cross_analysis": {
         "status": "共識",
@@ -3810,6 +2048,9 @@
       "commence_time": "2027-01-01T15:00:00+08:00",
       "home_team": "上海申花U17",
       "away_team": "天津津門虎U17",
+      "away_team_en": "",
+      "home_team_en": "",
+      "league_key": "",
       "status": "未開賽",
       "batch": "中午12點批次",
       "odds_snapshot": {
@@ -3898,7 +2139,7 @@
         "pick": "上海申花U17主勝",
         "side": "home",
         "odds": 1.27,
-        "confidence": 68,
+        "confidence": 60,
         "period_scores": [
           {
             "label": "上半場",
@@ -3907,12 +2148,12 @@
           },
           {
             "label": "下半場",
-            "away": 0,
+            "away": 1,
             "home": 1
           }
         ],
-        "trend": "預期得分 0.5:2.0（總分約 2.5），獨贏看上海申花U17主勝（68.1%），大小分小分（門檻 2.8），讓分/受讓看上海申花U17讓分。",
-        "reasoning": "GitHub 獨立運算：運彩賠率去水後三方機率 客 13.5%／和 18.4%／主 68.1%，和局機率 18.4%，已逐場評估，未高於選邊故不選和局。依球類基準與機率差推估預期得分 客 0.5／主 2.0，預計比分 0:2；大小分依預期總分 2.5 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。資料基礎：僅運彩賠率去水機率＋球類基準，未查到可引用的公開戰績數字，資料不足、信心壓低，不宣稱有戰績數據分析。",
+        "trend": "預期得分 0.9:1.5（總分約 2.4），獨贏看上海申花U17主勝（68.1%），大小分小分（門檻 2.8），讓分/受讓看上海申花U17讓分。",
+        "reasoning": "GitHub 獨立運算：免費 API 查過 無（青年隊或無英文名對照），查不到可配對的公開戰績數字（天津津門虎U17 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充；上海申花U17 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充），資料不足、信心壓低，不編造戰績。三方機率 客 13.5%／和 18.4%／主 68.1%，和局機率 18.4%，已逐場評估，未高於選邊故不選和局。預期得分 客 0.9／主 1.5，預計比分 1:2；大小分依預期總分 2.4 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
         "prob": 0.6809,
         "prob_away": 13.5,
         "prob_draw": 18.4,
@@ -3925,19 +2166,32 @@
         "total": {
           "pick": "小分",
           "threshold": 2.8,
-          "expected_total": 2.5,
-          "prob": 0.5536,
+          "expected_total": 2.4,
+          "prob": 0.5643,
           "note": "門檻為模型基準，非運彩官方盤口線"
         },
-        "predicted_score": "0:2",
-        "expected_score": "0.5:2.0",
+        "predicted_score": "1:2",
+        "expected_score": "0.9:1.5",
         "corners": {
           "pick": "大角球",
           "estimated_total": 10.1,
           "line": null,
           "note": "模型估算，非運彩官方角球盤口"
         },
-        "basis": "資料基礎：僅台灣運彩賠率去水機率＋球類基準預期得分，未查戰績數據，不宣稱有數據分析。"
+        "basis": "資料基礎：台灣運彩賠率去水機率＋球類基準；免費 API 查過 無（青年隊或無英文名對照） 無可配對戰績，資料不足。",
+        "data_sources": {
+          "status": "none",
+          "checked_sources": [],
+          "sources_used": [],
+          "away_en": "",
+          "home_en": "",
+          "away": null,
+          "home": null,
+          "notes": [
+            "天津津門虎U17 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充",
+            "上海申花U17 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充"
+          ]
+        }
       },
       "cross_analysis": {
         "status": "共識",
@@ -3963,6 +2217,9 @@
       "commence_time": "2027-01-01T15:00:00+08:00",
       "home_team": "長春亞泰U17",
       "away_team": "深圳新鵬城U17",
+      "away_team_en": "Shenzhen Peng City U17",
+      "home_team_en": "Changchun Yatai U17",
+      "league_key": "",
       "status": "未開賽",
       "batch": "中午12點批次",
       "odds_snapshot": {
@@ -4055,7 +2312,7 @@
         "pick": "深圳新鵬城U17客勝",
         "side": "away",
         "odds": 1.57,
-        "confidence": 55,
+        "confidence": 47,
         "period_scores": [
           {
             "label": "上半場",
@@ -4068,8 +2325,8 @@
             "home": 1
           }
         ],
-        "trend": "預期得分 1.9:0.6（總分約 2.5），獨贏看深圳新鵬城U17客勝（55.2%），大小分小分（門檻 2.8），讓分/受讓看長春亞泰U17受讓。",
-        "reasoning": "GitHub 獨立運算：運彩賠率去水後三方機率 客 55.2%／和 22.0%／主 22.8%，和局機率 22.0%，已逐場評估，未高於選邊故不選和局。依球類基準與機率差推估預期得分 客 1.9／主 0.6，預計比分 2:1；大小分依預期總分 2.5 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。資料基礎：僅運彩賠率去水機率＋球類基準，未查到可引用的公開戰績數字，資料不足、信心壓低，不宣稱有戰績數據分析。",
+        "trend": "預期得分 1.6:0.9（總分約 2.5），獨贏看深圳新鵬城U17客勝（55.2%），大小分小分（門檻 2.8），讓分/受讓看長春亞泰U17受讓。",
+        "reasoning": "GitHub 獨立運算：免費 API 查過 無（青年隊或無英文名對照），查不到可配對的公開戰績數字（深圳新鵬城U17 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充；長春亞泰U17 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充），資料不足、信心壓低，不編造戰績。三方機率 客 55.2%／和 22.0%／主 22.8%，和局機率 22.0%，已逐場評估，未高於選邊故不選和局。預期得分 客 1.6／主 0.9，預計比分 2:1；大小分依預期總分 2.5 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
         "prob": 0.5523,
         "prob_away": 55.2,
         "prob_draw": 22.0,
@@ -4083,18 +2340,31 @@
           "pick": "小分",
           "threshold": 2.8,
           "expected_total": 2.5,
-          "prob": 0.5536,
+          "prob": 0.5472,
           "note": "門檻為模型基準，非運彩官方盤口線"
         },
         "predicted_score": "2:1",
-        "expected_score": "1.9:0.6",
+        "expected_score": "1.6:0.9",
         "corners": {
           "pick": "大角球",
           "estimated_total": 10.1,
           "line": null,
           "note": "模型估算，非運彩官方角球盤口"
         },
-        "basis": "資料基礎：僅台灣運彩賠率去水機率＋球類基準預期得分，未查戰績數據，不宣稱有數據分析。"
+        "basis": "資料基礎：台灣運彩賠率去水機率＋球類基準；免費 API 查過 無（青年隊或無英文名對照） 無可配對戰績，資料不足。",
+        "data_sources": {
+          "status": "none",
+          "checked_sources": [],
+          "sources_used": [],
+          "away_en": "Shenzhen Peng City U17",
+          "home_en": "Changchun Yatai U17",
+          "away": null,
+          "home": null,
+          "notes": [
+            "深圳新鵬城U17 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充",
+            "長春亞泰U17 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充"
+          ]
+        }
       },
       "cross_analysis": {
         "status": "共識",
@@ -4120,6 +2390,9 @@
       "commence_time": "2027-01-01T15:00:00+08:00",
       "home_team": "武漢三鎮U17",
       "away_team": "河南隊U17",
+      "away_team_en": "",
+      "home_team_en": "",
+      "league_key": "",
       "status": "未開賽",
       "batch": "中午12點批次",
       "odds_snapshot": {
@@ -4208,7 +2481,7 @@
         "pick": "武漢三鎮U17主勝",
         "side": "home",
         "odds": 1.33,
-        "confidence": 65,
+        "confidence": 57,
         "period_scores": [
           {
             "label": "上半場",
@@ -4221,8 +2494,8 @@
             "home": 1
           }
         ],
-        "trend": "預期得分 0.5:2.0（總分約 2.5），獨贏看武漢三鎮U17主勝（65.3%），大小分小分（門檻 2.8），讓分/受讓看武漢三鎮U17讓分。",
-        "reasoning": "GitHub 獨立運算：運彩賠率去水後三方機率 客 14.7%／和 20.0%／主 65.3%，和局機率 20.0%，已逐場評估，未高於選邊故不選和局。依球類基準與機率差推估預期得分 客 0.5／主 2.0，預計比分 1:2；大小分依預期總分 2.5 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。資料基礎：僅運彩賠率去水機率＋球類基準，未查到可引用的公開戰績數字，資料不足、信心壓低，不宣稱有戰績數據分析。",
+        "trend": "預期得分 1.0:1.5（總分約 2.4），獨贏看武漢三鎮U17主勝（65.3%），大小分小分（門檻 2.8），讓分/受讓看武漢三鎮U17讓分。",
+        "reasoning": "GitHub 獨立運算：免費 API 查過 無（青年隊或無英文名對照），查不到可配對的公開戰績數字（河南隊U17 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充；武漢三鎮U17 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充），資料不足、信心壓低，不編造戰績。三方機率 客 14.7%／和 20.0%／主 65.3%，和局機率 20.0%，已逐場評估，未高於選邊故不選和局。預期得分 客 1.0／主 1.5，預計比分 1:2；大小分依預期總分 2.4 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
         "prob": 0.6531,
         "prob_away": 14.7,
         "prob_draw": 20.0,
@@ -4235,19 +2508,32 @@
         "total": {
           "pick": "小分",
           "threshold": 2.8,
-          "expected_total": 2.5,
-          "prob": 0.5536,
+          "expected_total": 2.4,
+          "prob": 0.5635,
           "note": "門檻為模型基準，非運彩官方盤口線"
         },
         "predicted_score": "1:2",
-        "expected_score": "0.5:2.0",
+        "expected_score": "1.0:1.5",
         "corners": {
           "pick": "大角球",
           "estimated_total": 10.1,
           "line": null,
           "note": "模型估算，非運彩官方角球盤口"
         },
-        "basis": "資料基礎：僅台灣運彩賠率去水機率＋球類基準預期得分，未查戰績數據，不宣稱有數據分析。"
+        "basis": "資料基礎：台灣運彩賠率去水機率＋球類基準；免費 API 查過 無（青年隊或無英文名對照） 無可配對戰績，資料不足。",
+        "data_sources": {
+          "status": "none",
+          "checked_sources": [],
+          "sources_used": [],
+          "away_en": "",
+          "home_en": "",
+          "away": null,
+          "home": null,
+          "notes": [
+            "河南隊U17 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充",
+            "武漢三鎮U17 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充"
+          ]
+        }
       },
       "cross_analysis": {
         "status": "共識",
@@ -4273,6 +2559,9 @@
       "commence_time": "2027-01-01T15:00:00+08:00",
       "home_team": "山東泰山U17",
       "away_team": "河北隊U17",
+      "away_team_en": "",
+      "home_team_en": "",
+      "league_key": "",
       "status": "未開賽",
       "batch": "中午12點批次",
       "odds_snapshot": {
@@ -4369,7 +2658,7 @@
         "pick": "山東泰山U17主勝",
         "side": "home",
         "odds": 1.11,
-        "confidence": 77,
+        "confidence": 69,
         "period_scores": [
           {
             "label": "上半場",
@@ -4378,12 +2667,12 @@
           },
           {
             "label": "下半場",
-            "away": 0,
+            "away": 1,
             "home": 1
           }
         ],
-        "trend": "預期得分 0.3:2.2（總分約 2.5），獨贏看山東泰山U17主勝（77.1%），大小分小分（門檻 2.8），讓分/受讓看山東泰山U17讓分。",
-        "reasoning": "GitHub 獨立運算：運彩賠率去水後三方機率 客 9.3%／和 13.6%／主 77.1%，和局機率 13.6%，已逐場評估，未高於選邊故不選和局。依球類基準與機率差推估預期得分 客 0.3／主 2.2，預計比分 0:2；大小分依預期總分 2.5 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。資料基礎：僅運彩賠率去水機率＋球類基準，未查到可引用的公開戰績數字，資料不足、信心壓低，不宣稱有戰績數據分析。",
+        "trend": "預期得分 0.8:1.6（總分約 2.4），獨贏看山東泰山U17主勝（77.1%），大小分小分（門檻 2.8），讓分/受讓看山東泰山U17讓分。",
+        "reasoning": "GitHub 獨立運算：免費 API 查過 無（青年隊或無英文名對照），查不到可配對的公開戰績數字（河北隊U17 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充；山東泰山U17 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充），資料不足、信心壓低，不編造戰績。三方機率 客 9.3%／和 13.6%／主 77.1%，和局機率 13.6%，已逐場評估，未高於選邊故不選和局。預期得分 客 0.8／主 1.6，預計比分 1:2；大小分依預期總分 2.4 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
         "prob": 0.7711,
         "prob_away": 9.3,
         "prob_draw": 13.6,
@@ -4396,19 +2685,32 @@
         "total": {
           "pick": "小分",
           "threshold": 2.8,
-          "expected_total": 2.5,
-          "prob": 0.5536,
+          "expected_total": 2.4,
+          "prob": 0.5669,
           "note": "門檻為模型基準，非運彩官方盤口線"
         },
-        "predicted_score": "0:2",
-        "expected_score": "0.3:2.2",
+        "predicted_score": "1:2",
+        "expected_score": "0.8:1.6",
         "corners": {
           "pick": "大角球",
           "estimated_total": 10.1,
           "line": null,
           "note": "模型估算，非運彩官方角球盤口"
         },
-        "basis": "資料基礎：僅台灣運彩賠率去水機率＋球類基準預期得分，未查戰績數據，不宣稱有數據分析。"
+        "basis": "資料基礎：台灣運彩賠率去水機率＋球類基準；免費 API 查過 無（青年隊或無英文名對照） 無可配對戰績，資料不足。",
+        "data_sources": {
+          "status": "none",
+          "checked_sources": [],
+          "sources_used": [],
+          "away_en": "",
+          "home_en": "",
+          "away": null,
+          "home": null,
+          "notes": [
+            "河北隊U17 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充",
+            "山東泰山U17 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充"
+          ]
+        }
       },
       "cross_analysis": {
         "status": "共識",
@@ -4434,6 +2736,9 @@
       "commence_time": "2027-01-01T15:00:00+08:00",
       "home_team": "青島海牛U17",
       "away_team": "大連英博U17",
+      "away_team_en": "",
+      "home_team_en": "",
+      "league_key": "",
       "status": "未開賽",
       "batch": "中午12點批次",
       "odds_snapshot": {
@@ -4522,7 +2827,7 @@
         "pick": "大連英博U17客勝",
         "side": "away",
         "odds": 1.4,
-        "confidence": 61,
+        "confidence": 53,
         "period_scores": [
           {
             "label": "上半場",
@@ -4532,11 +2837,11 @@
           {
             "label": "下半場",
             "away": 1,
-            "home": 0
+            "home": 1
           }
         ],
-        "trend": "預期得分 2.1:0.4（總分約 2.5），獨贏看大連英博U17客勝（61.3%），大小分小分（門檻 2.8），讓分/受讓看青島海牛U17受讓。",
-        "reasoning": "GitHub 獨立運算：運彩賠率去水後三方機率 客 61.3%／和 20.9%／主 17.7%，和局機率 20.9%，已逐場評估，未高於選邊故不選和局。依球類基準與機率差推估預期得分 客 2.1／主 0.4，預計比分 2:0；大小分依預期總分 2.5 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。資料基礎：僅運彩賠率去水機率＋球類基準，未查到可引用的公開戰績數字，資料不足、信心壓低，不宣稱有戰績數據分析。",
+        "trend": "預期得分 1.7:0.9（總分約 2.5），獨贏看大連英博U17客勝（61.3%），大小分小分（門檻 2.8），讓分/受讓看青島海牛U17受讓。",
+        "reasoning": "GitHub 獨立運算：免費 API 查過 無（青年隊或無英文名對照），查不到可配對的公開戰績數字（大連英博U17 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充；青島海牛U17 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充），資料不足、信心壓低，不編造戰績。三方機率 客 61.3%／和 20.9%／主 17.7%，和局機率 20.9%，已逐場評估，未高於選邊故不選和局。預期得分 客 1.7／主 0.9，預計比分 2:1；大小分依預期總分 2.5 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
         "prob": 0.6135,
         "prob_away": 61.3,
         "prob_draw": 20.9,
@@ -4550,18 +2855,31 @@
           "pick": "小分",
           "threshold": 2.8,
           "expected_total": 2.5,
-          "prob": 0.5536,
+          "prob": 0.545,
           "note": "門檻為模型基準，非運彩官方盤口線"
         },
-        "predicted_score": "2:0",
-        "expected_score": "2.1:0.4",
+        "predicted_score": "2:1",
+        "expected_score": "1.7:0.9",
         "corners": {
           "pick": "大角球",
-          "estimated_total": 10.1,
+          "estimated_total": 10.2,
           "line": null,
           "note": "模型估算，非運彩官方角球盤口"
         },
-        "basis": "資料基礎：僅台灣運彩賠率去水機率＋球類基準預期得分，未查戰績數據，不宣稱有數據分析。"
+        "basis": "資料基礎：台灣運彩賠率去水機率＋球類基準；免費 API 查過 無（青年隊或無英文名對照） 無可配對戰績，資料不足。",
+        "data_sources": {
+          "status": "none",
+          "checked_sources": [],
+          "sources_used": [],
+          "away_en": "",
+          "home_en": "",
+          "away": null,
+          "home": null,
+          "notes": [
+            "大連英博U17 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充",
+            "青島海牛U17 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充"
+          ]
+        }
       },
       "cross_analysis": {
         "status": "共識",
@@ -4587,6 +2905,9 @@
       "commence_time": "2027-01-01T15:00:00+08:00",
       "home_team": "浙江職業U17",
       "away_team": "石家莊功夫U17",
+      "away_team_en": "Shijiazhuang Gongfu U17",
+      "home_team_en": "Zhejiang Professional U17",
+      "league_key": "",
       "status": "未開賽",
       "batch": "中午12點批次",
       "odds_snapshot": {
@@ -4679,7 +3000,7 @@
         "pick": "浙江職業U17主勝",
         "side": "home",
         "odds": 1.68,
-        "confidence": 51,
+        "confidence": 43,
         "period_scores": [
           {
             "label": "上半場",
@@ -4692,8 +3013,8 @@
             "home": 1
           }
         ],
-        "trend": "預期得分 0.9:1.6（總分約 2.5），獨贏看浙江職業U17主勝（51.2%），大小分小分（門檻 2.8），讓分/受讓看石家莊功夫U17受讓。",
-        "reasoning": "GitHub 獨立運算：運彩賠率去水後三方機率 客 24.2%／和 24.6%／主 51.2%，和局機率 24.6%，已逐場評估，未高於選邊故不選和局。依球類基準與機率差推估預期得分 客 0.9／主 1.6，預計比分 1:2；大小分依預期總分 2.5 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。資料基礎：僅運彩賠率去水機率＋球類基準，未查到可引用的公開戰績數字，資料不足、信心壓低，不宣稱有戰績數據分析。",
+        "trend": "預期得分 1.1:1.3（總分約 2.5），獨贏看浙江職業U17主勝（51.2%），大小分小分（門檻 2.8），讓分/受讓看石家莊功夫U17受讓。",
+        "reasoning": "GitHub 獨立運算：免費 API 查過 無（青年隊或無英文名對照），查不到可配對的公開戰績數字（石家莊功夫U17 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充；浙江職業U17 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充），資料不足、信心壓低，不編造戰績。三方機率 客 24.2%／和 24.6%／主 51.2%，和局機率 24.6%，已逐場評估，未高於選邊故不選和局。預期得分 客 1.1／主 1.3，預計比分 1:2；大小分依預期總分 2.5 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
         "prob": 0.512,
         "prob_away": 24.2,
         "prob_draw": 24.6,
@@ -4707,18 +3028,31 @@
           "pick": "小分",
           "threshold": 2.8,
           "expected_total": 2.5,
-          "prob": 0.5536,
+          "prob": 0.5589,
           "note": "門檻為模型基準，非運彩官方盤口線"
         },
         "predicted_score": "1:2",
-        "expected_score": "0.9:1.6",
+        "expected_score": "1.1:1.3",
         "corners": {
           "pick": "大角球",
           "estimated_total": 10.1,
           "line": null,
           "note": "模型估算，非運彩官方角球盤口"
         },
-        "basis": "資料基礎：僅台灣運彩賠率去水機率＋球類基準預期得分，未查戰績數據，不宣稱有數據分析。"
+        "basis": "資料基礎：台灣運彩賠率去水機率＋球類基準；免費 API 查過 無（青年隊或無英文名對照） 無可配對戰績，資料不足。",
+        "data_sources": {
+          "status": "none",
+          "checked_sources": [],
+          "sources_used": [],
+          "away_en": "Shijiazhuang Gongfu U17",
+          "home_en": "Zhejiang Professional U17",
+          "away": null,
+          "home": null,
+          "notes": [
+            "石家莊功夫U17 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充",
+            "浙江職業U17 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充"
+          ]
+        }
       },
       "cross_analysis": {
         "status": "共識",
@@ -4744,6 +3078,9 @@
       "commence_time": "2027-01-01T15:00:00+08:00",
       "home_team": "重慶銅梁龍U17",
       "away_team": "廣東廣州豹U17",
+      "away_team_en": "Guangdong Guangzhou Leopard U17",
+      "home_team_en": "Chongqing Tonglianglong U17",
+      "league_key": "",
       "status": "未開賽",
       "batch": "中午12點批次",
       "odds_snapshot": {
@@ -4836,7 +3173,7 @@
         "pick": "重慶銅梁龍U17主勝",
         "side": "home",
         "odds": 1.42,
-        "confidence": 60,
+        "confidence": 52,
         "period_scores": [
           {
             "label": "上半場",
@@ -4849,8 +3186,8 @@
             "home": 1
           }
         ],
-        "trend": "預期得分 0.7:1.8（總分約 2.5），獨贏看重慶銅梁龍U17主勝（59.9%），大小分小分（門檻 2.8），讓分/受讓看廣東廣州豹U17受讓。",
-        "reasoning": "GitHub 獨立運算：運彩賠率去水後三方機率 客 17.4%／和 22.7%／主 59.9%，和局機率 22.7%，已逐場評估，未高於選邊故不選和局。依球類基準與機率差推估預期得分 客 0.7／主 1.8，預計比分 1:2；大小分依預期總分 2.5 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。資料基礎：僅運彩賠率去水機率＋球類基準，未查到可引用的公開戰績數字，資料不足、信心壓低，不宣稱有戰績數據分析。",
+        "trend": "預期得分 1.0:1.4（總分約 2.5），獨贏看重慶銅梁龍U17主勝（59.9%），大小分小分（門檻 2.8），讓分/受讓看廣東廣州豹U17受讓。",
+        "reasoning": "GitHub 獨立運算：免費 API 查過 無（青年隊或無英文名對照），查不到可配對的公開戰績數字（廣東廣州豹U17 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充；重慶銅梁龍U17 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充），資料不足、信心壓低，不編造戰績。三方機率 客 17.4%／和 22.7%／主 59.9%，和局機率 22.7%，已逐場評估，未高於選邊故不選和局。預期得分 客 1.0／主 1.4，預計比分 1:2；大小分依預期總分 2.5 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
         "prob": 0.5994,
         "prob_away": 17.4,
         "prob_draw": 22.7,
@@ -4864,18 +3201,31 @@
           "pick": "小分",
           "threshold": 2.8,
           "expected_total": 2.5,
-          "prob": 0.5536,
+          "prob": 0.5619,
           "note": "門檻為模型基準，非運彩官方盤口線"
         },
         "predicted_score": "1:2",
-        "expected_score": "0.7:1.8",
+        "expected_score": "1.0:1.4",
         "corners": {
           "pick": "大角球",
           "estimated_total": 10.1,
           "line": null,
           "note": "模型估算，非運彩官方角球盤口"
         },
-        "basis": "資料基礎：僅台灣運彩賠率去水機率＋球類基準預期得分，未查戰績數據，不宣稱有數據分析。"
+        "basis": "資料基礎：台灣運彩賠率去水機率＋球類基準；免費 API 查過 無（青年隊或無英文名對照） 無可配對戰績，資料不足。",
+        "data_sources": {
+          "status": "none",
+          "checked_sources": [],
+          "sources_used": [],
+          "away_en": "Guangdong Guangzhou Leopard U17",
+          "home_en": "Chongqing Tonglianglong U17",
+          "away": null,
+          "home": null,
+          "notes": [
+            "廣東廣州豹U17 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充",
+            "重慶銅梁龍U17 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充"
+          ]
+        }
       },
       "cross_analysis": {
         "status": "共識",
@@ -4901,6 +3251,9 @@
       "commence_time": "2027-01-01T15:00:00+08:00",
       "home_team": "傑志青年隊",
       "away_team": "傑志青年隊(女)",
+      "away_team_en": "",
+      "home_team_en": "",
+      "league_key": "",
       "status": "未開賽",
       "batch": "中午12點批次",
       "odds_snapshot": {
@@ -4989,7 +3342,7 @@
         "pick": "傑志青年隊主勝",
         "side": "home",
         "odds": 1.01,
-        "confidence": 85,
+        "confidence": 77,
         "period_scores": [
           {
             "label": "上半場",
@@ -4998,12 +3351,12 @@
           },
           {
             "label": "下半場",
-            "away": 0,
+            "away": 1,
             "home": 1
           }
         ],
-        "trend": "預期得分 0.1:2.4（總分約 2.5），獨贏看傑志青年隊主勝（84.7%），大小分小分（門檻 2.8），讓分/受讓看傑志青年隊讓分。",
-        "reasoning": "GitHub 獨立運算：運彩賠率去水後三方機率 客 5.3%／和 9.9%／主 84.7%，和局機率 9.9%，已逐場評估，未高於選邊故不選和局。依球類基準與機率差推估預期得分 客 0.1／主 2.4，預計比分 0:2；大小分依預期總分 2.5 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。資料基礎：僅運彩賠率去水機率＋球類基準，未查到可引用的公開戰績數字，資料不足、信心壓低，不宣稱有戰績數據分析。",
+        "trend": "預期得分 0.8:1.7（總分約 2.4），獨贏看傑志青年隊主勝（84.7%），大小分小分（門檻 2.8），讓分/受讓看傑志青年隊讓分。",
+        "reasoning": "GitHub 獨立運算：免費 API 查過 無（青年隊或無英文名對照），查不到可配對的公開戰績數字（傑志青年隊(女) 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充；傑志青年隊 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充），資料不足、信心壓低，不編造戰績。三方機率 客 5.3%／和 9.9%／主 84.7%，和局機率 9.9%，已逐場評估，未高於選邊故不選和局。預期得分 客 0.8／主 1.7，預計比分 1:2；大小分依預期總分 2.4 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
         "prob": 0.8471,
         "prob_away": 5.3,
         "prob_draw": 9.9,
@@ -5016,19 +3369,32 @@
         "total": {
           "pick": "小分",
           "threshold": 2.8,
-          "expected_total": 2.5,
-          "prob": 0.5536,
+          "expected_total": 2.4,
+          "prob": 0.5692,
           "note": "門檻為模型基準，非運彩官方盤口線"
         },
-        "predicted_score": "0:2",
-        "expected_score": "0.1:2.4",
+        "predicted_score": "1:2",
+        "expected_score": "0.8:1.7",
         "corners": {
           "pick": "大角球",
           "estimated_total": 10.1,
           "line": null,
           "note": "模型估算，非運彩官方角球盤口"
         },
-        "basis": "資料基礎：僅台灣運彩賠率去水機率＋球類基準預期得分，未查戰績數據，不宣稱有數據分析。"
+        "basis": "資料基礎：台灣運彩賠率去水機率＋球類基準；免費 API 查過 無（青年隊或無英文名對照） 無可配對戰績，資料不足。",
+        "data_sources": {
+          "status": "none",
+          "checked_sources": [],
+          "sources_used": [],
+          "away_en": "",
+          "home_en": "",
+          "away": null,
+          "home": null,
+          "notes": [
+            "傑志青年隊(女) 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充",
+            "傑志青年隊 為青年隊，公開 API 無青年隊戰績，不以成年隊數據冒充"
+          ]
+        }
       },
       "cross_analysis": {
         "status": "共識",
@@ -5054,6 +3420,9 @@
       "commence_time": "2027-01-01T15:30:00+08:00",
       "home_team": "蔚山現代太陽神",
       "away_team": "首爾SK騎士",
+      "away_team_en": "Seoul SK Knights",
+      "home_team_en": "Ulsan Hyundai Mobis Phoebus",
+      "league_key": "",
       "status": "未開賽",
       "batch": "中午12點批次",
       "odds_snapshot": {
@@ -5156,7 +3525,7 @@
         "pick": "首爾SK騎士客勝",
         "side": "away",
         "odds": 1.66,
-        "confidence": 51,
+        "confidence": 43,
         "period_scores": [
           {
             "label": "第1節",
@@ -5179,8 +3548,8 @@
             "home": 21
           }
         ],
-        "trend": "預期得分 85.0:83.0（總分約 168.0），獨贏看首爾SK騎士客勝（51.5%），大小分大分（門檻 168），讓分/受讓看蔚山現代太陽神受讓。",
-        "reasoning": "GitHub 獨立運算：運彩賠率去水後三方機率 客 51.5%／主 48.5%，依球類基準與機率差推估預期得分 客 85.0／主 83.0，預計比分 85:83；大小分依預期總分 168.0 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。資料基礎：僅運彩賠率去水機率＋球類基準，未查到可引用的公開戰績數字，資料不足、信心壓低，不宣稱有戰績數據分析。",
+        "trend": "預期得分 82.6:85.4（總分約 168.0），獨贏看首爾SK騎士客勝（51.5%），大小分小分（門檻 168），讓分/受讓看蔚山現代太陽神受讓。",
+        "reasoning": "GitHub 獨立運算：免費 API 查過 ESPN 公開 API、TheSportsDB，查不到可配對的公開戰績數字（首爾SK騎士（Seoul SK Knights）在查過的來源找不到可配對戰績；蔚山現代太陽神（Ulsan Hyundai Mobis Phoebus）在查過的來源找不到可配對戰績），資料不足、信心壓低，不編造戰績。三方機率 客 51.5%／主 48.5%，預期得分 客 82.6／主 85.4，預計比分 83:85；大小分依預期總分 168.0 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
         "prob": 0.5146,
         "prob_away": 51.5,
         "prob_draw": null,
@@ -5191,16 +3560,32 @@
           "note": "盤口線查不到，依預測分差方向估計，非官方線"
         },
         "total": {
-          "pick": "大分",
+          "pick": "小分",
           "threshold": 168,
           "expected_total": 168.0,
-          "prob": 0.5,
+          "prob": 0.5001,
           "note": "門檻為模型基準，非運彩官方盤口線"
         },
-        "predicted_score": "85:83",
-        "expected_score": "85.0:83.0",
+        "predicted_score": "83:85",
+        "expected_score": "82.6:85.4",
         "corners": null,
-        "basis": "資料基礎：僅台灣運彩賠率去水機率＋球類基準預期得分，未查戰績數據，不宣稱有數據分析。"
+        "basis": "資料基礎：台灣運彩賠率去水機率＋球類基準；免費 API 查過 ESPN 公開 API、TheSportsDB 無可配對戰績，資料不足。",
+        "data_sources": {
+          "status": "none",
+          "checked_sources": [
+            "ESPN 公開 API",
+            "TheSportsDB"
+          ],
+          "sources_used": [],
+          "away_en": "Seoul SK Knights",
+          "home_en": "Ulsan Hyundai Mobis Phoebus",
+          "away": null,
+          "home": null,
+          "notes": [
+            "首爾SK騎士（Seoul SK Knights）在查過的來源找不到可配對戰績",
+            "蔚山現代太陽神（Ulsan Hyundai Mobis Phoebus）在查過的來源找不到可配對戰績"
+          ]
+        }
       },
       "cross_analysis": {
         "status": "共識",
@@ -5226,6 +3611,9 @@
       "commence_time": "2027-01-01T15:30:00+08:00",
       "home_team": "加義",
       "away_team": "青鋒",
+      "away_team_en": "Qingfeng",
+      "home_team_en": "Ka I",
+      "league_key": "",
       "status": "未開賽",
       "batch": "中午12點批次",
       "odds_snapshot": {
@@ -5318,7 +3706,7 @@
         "pick": "青鋒客勝",
         "side": "away",
         "odds": 1.23,
-        "confidence": 69,
+        "confidence": 61,
         "period_scores": [
           {
             "label": "上半場",
@@ -5328,11 +3716,11 @@
           {
             "label": "下半場",
             "away": 1,
-            "home": 0
+            "home": 1
           }
         ],
-        "trend": "預期得分 2.3:0.2（總分約 2.5），獨贏看青鋒客勝（69.4%），大小分小分（門檻 2.8），讓分/受讓看青鋒讓分。",
-        "reasoning": "GitHub 獨立運算：運彩賠率去水後三方機率 客 69.4%／和 17.4%／主 13.1%，和局機率 17.4%，已逐場評估，未高於選邊故不選和局。依球類基準與機率差推估預期得分 客 2.3／主 0.2，預計比分 2:0；大小分依預期總分 2.5 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。資料基礎：僅運彩賠率去水機率＋球類基準，未查到可引用的公開戰績數字，資料不足、信心壓低，不宣稱有戰績數據分析。",
+        "trend": "預期得分 1.8:0.8（總分約 2.6），獨贏看青鋒客勝（69.4%），大小分小分（門檻 2.8），讓分/受讓看青鋒讓分。",
+        "reasoning": "GitHub 獨立運算：免費 API 查過 ESPN 公開 API、OpenLigaDB、TheSportsDB，查不到可配對的公開戰績數字（青鋒（Qingfeng）在查過的來源找不到可配對戰績；加義（Ka I）在查過的來源找不到可配對戰績），資料不足、信心壓低，不編造戰績。三方機率 客 69.4%／和 17.4%／主 13.1%，和局機率 17.4%，已逐場評估，未高於選邊故不選和局。預期得分 客 1.8／主 0.8，預計比分 2:1；大小分依預期總分 2.6 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
         "prob": 0.6943,
         "prob_away": 69.4,
         "prob_draw": 17.4,
@@ -5345,19 +3733,36 @@
         "total": {
           "pick": "小分",
           "threshold": 2.8,
-          "expected_total": 2.5,
-          "prob": 0.5536,
+          "expected_total": 2.6,
+          "prob": 0.5425,
           "note": "門檻為模型基準，非運彩官方盤口線"
         },
-        "predicted_score": "2:0",
-        "expected_score": "2.3:0.2",
+        "predicted_score": "2:1",
+        "expected_score": "1.8:0.8",
         "corners": {
           "pick": "大角球",
-          "estimated_total": 10.1,
+          "estimated_total": 10.2,
           "line": null,
           "note": "模型估算，非運彩官方角球盤口"
         },
-        "basis": "資料基礎：僅台灣運彩賠率去水機率＋球類基準預期得分，未查戰績數據，不宣稱有數據分析。"
+        "basis": "資料基礎：台灣運彩賠率去水機率＋球類基準；免費 API 查過 ESPN 公開 API、OpenLigaDB、TheSportsDB 無可配對戰績，資料不足。",
+        "data_sources": {
+          "status": "none",
+          "checked_sources": [
+            "ESPN 公開 API",
+            "OpenLigaDB",
+            "TheSportsDB"
+          ],
+          "sources_used": [],
+          "away_en": "Qingfeng",
+          "home_en": "Ka I",
+          "away": null,
+          "home": null,
+          "notes": [
+            "青鋒（Qingfeng）在查過的來源找不到可配對戰績",
+            "加義（Ka I）在查過的來源找不到可配對戰績"
+          ]
+        }
       },
       "cross_analysis": {
         "status": "共識",
@@ -5383,6 +3788,9 @@
       "commence_time": "2027-01-01T15:30:00+08:00",
       "home_team": "澳科精英",
       "away_team": "澳門賓菲加",
+      "away_team_en": "Benfica Macau",
+      "home_team_en": "CPK",
+      "league_key": "",
       "status": "未開賽",
       "batch": "中午12點批次",
       "odds_snapshot": {
@@ -5479,7 +3887,7 @@
         "pick": "澳科精英主勝",
         "side": "home",
         "odds": 1.65,
-        "confidence": 52,
+        "confidence": 44,
         "period_scores": [
           {
             "label": "上半場",
@@ -5492,8 +3900,8 @@
             "home": 1
           }
         ],
-        "trend": "預期得分 0.9:1.6（總分約 2.5），獨贏看澳科精英主勝（52.3%），大小分小分（門檻 2.8），讓分/受讓看澳門賓菲加受讓。",
-        "reasoning": "GitHub 獨立運算：運彩賠率去水後三方機率 客 24.0%／和 23.7%／主 52.3%，和局機率 23.7%，已逐場評估，未高於選邊故不選和局。依球類基準與機率差推估預期得分 客 0.9／主 1.6，預計比分 1:2；大小分依預期總分 2.5 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。資料基礎：僅運彩賠率去水機率＋球類基準，未查到可引用的公開戰績數字，資料不足、信心壓低，不宣稱有戰績數據分析。",
+        "trend": "預期得分 1.1:1.3（總分約 2.5），獨贏看澳科精英主勝（52.3%），大小分小分（門檻 2.8），讓分/受讓看澳門賓菲加受讓。",
+        "reasoning": "GitHub 獨立運算：免費 API 查過 ESPN 公開 API、OpenLigaDB、TheSportsDB，查不到可配對的公開戰績數字（澳門賓菲加（Benfica Macau）在查過的來源找不到可配對戰績；澳科精英（CPK）在查過的來源找不到可配對戰績），資料不足、信心壓低，不編造戰績。三方機率 客 24.0%／和 23.7%／主 52.3%，和局機率 23.7%，已逐場評估，未高於選邊故不選和局。預期得分 客 1.1／主 1.3，預計比分 1:2；大小分依預期總分 2.5 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
         "prob": 0.5235,
         "prob_away": 24.0,
         "prob_draw": 23.7,
@@ -5507,18 +3915,35 @@
           "pick": "小分",
           "threshold": 2.8,
           "expected_total": 2.5,
-          "prob": 0.5536,
+          "prob": 0.5591,
           "note": "門檻為模型基準，非運彩官方盤口線"
         },
         "predicted_score": "1:2",
-        "expected_score": "0.9:1.6",
+        "expected_score": "1.1:1.3",
         "corners": {
           "pick": "大角球",
           "estimated_total": 10.1,
           "line": null,
           "note": "模型估算，非運彩官方角球盤口"
         },
-        "basis": "資料基礎：僅台灣運彩賠率去水機率＋球類基準預期得分，未查戰績數據，不宣稱有數據分析。"
+        "basis": "資料基礎：台灣運彩賠率去水機率＋球類基準；免費 API 查過 ESPN 公開 API、OpenLigaDB、TheSportsDB 無可配對戰績，資料不足。",
+        "data_sources": {
+          "status": "none",
+          "checked_sources": [
+            "ESPN 公開 API",
+            "OpenLigaDB",
+            "TheSportsDB"
+          ],
+          "sources_used": [],
+          "away_en": "Benfica Macau",
+          "home_en": "CPK",
+          "away": null,
+          "home": null,
+          "notes": [
+            "澳門賓菲加（Benfica Macau）在查過的來源找不到可配對戰績",
+            "澳科精英（CPK）在查過的來源找不到可配對戰績"
+          ]
+        }
       },
       "cross_analysis": {
         "status": "分歧",
@@ -5544,6 +3969,9 @@
       "commence_time": "2027-01-01T16:05:00+08:00",
       "home_team": "東京電擊",
       "away_team": "群馬雷鶴",
+      "away_team_en": "Gunma Crane Thunders",
+      "home_team_en": "Alvark Tokyo",
+      "league_key": "",
       "status": "未開賽",
       "batch": "中午12點批次",
       "odds_snapshot": {
@@ -5646,31 +4074,31 @@
         "pick": "東京電擊主勝",
         "side": "home",
         "odds": 1.45,
-        "confidence": 59,
+        "confidence": 51,
         "period_scores": [
           {
             "label": "第1節",
-            "away": 16,
-            "home": 26
+            "away": 20,
+            "home": 22
           },
           {
             "label": "第2節",
-            "away": 16,
-            "home": 26
+            "away": 20,
+            "home": 22
           },
           {
             "label": "第3節",
-            "away": 16,
-            "home": 26
+            "away": 20,
+            "home": 22
           },
           {
             "label": "第4節",
-            "away": 16,
-            "home": 26
+            "away": 20,
+            "home": 22
           }
         ],
-        "trend": "預期得分 63.8:104.2（總分約 168.0），獨贏看東京電擊主勝（58.8%），大小分大分（門檻 168），讓分/受讓看群馬雷鶴受讓。",
-        "reasoning": "GitHub 獨立運算：運彩賠率去水後三方機率 客 41.2%／主 58.8%，依球類基準與機率差推估預期得分 客 63.8／主 104.2，預計比分 64:104；大小分依預期總分 168.0 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。資料基礎：僅運彩賠率去水機率＋球類基準，未查到可引用的公開戰績數字，資料不足、信心壓低，不宣稱有戰績數據分析。",
+        "trend": "預期得分 78.4:89.8（總分約 168.2），獨贏看東京電擊主勝（58.8%），大小分大分（門檻 168），讓分/受讓看群馬雷鶴受讓。",
+        "reasoning": "GitHub 獨立運算：免費 API 查過 ESPN 公開 API、TheSportsDB，查不到可配對的公開戰績數字（群馬雷鶴（Gunma Crane Thunders）在查過的來源找不到可配對戰績；東京電擊（Alvark Tokyo）在查過的來源找不到可配對戰績），資料不足、信心壓低，不編造戰績。三方機率 客 41.2%／主 58.8%，預期得分 客 78.4／主 89.8，預計比分 78:90；大小分依預期總分 168.2 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
         "prob": 0.5881,
         "prob_away": 41.2,
         "prob_draw": null,
@@ -5683,14 +4111,30 @@
         "total": {
           "pick": "大分",
           "threshold": 168,
-          "expected_total": 168.0,
-          "prob": 0.5,
+          "expected_total": 168.2,
+          "prob": 0.5005,
           "note": "門檻為模型基準，非運彩官方盤口線"
         },
-        "predicted_score": "64:104",
-        "expected_score": "63.8:104.2",
+        "predicted_score": "78:90",
+        "expected_score": "78.4:89.8",
         "corners": null,
-        "basis": "資料基礎：僅台灣運彩賠率去水機率＋球類基準預期得分，未查戰績數據，不宣稱有數據分析。"
+        "basis": "資料基礎：台灣運彩賠率去水機率＋球類基準；免費 API 查過 ESPN 公開 API、TheSportsDB 無可配對戰績，資料不足。",
+        "data_sources": {
+          "status": "none",
+          "checked_sources": [
+            "ESPN 公開 API",
+            "TheSportsDB"
+          ],
+          "sources_used": [],
+          "away_en": "Gunma Crane Thunders",
+          "home_en": "Alvark Tokyo",
+          "away": null,
+          "home": null,
+          "notes": [
+            "群馬雷鶴（Gunma Crane Thunders）在查過的來源找不到可配對戰績",
+            "東京電擊（Alvark Tokyo）在查過的來源找不到可配對戰績"
+          ]
+        }
       },
       "cross_analysis": {
         "status": "共識",
@@ -5716,6 +4160,9 @@
       "commence_time": "2027-01-01T16:30:00+08:00",
       "home_team": "塔斯馬尼亞跳蟻",
       "away_team": "伯斯野貓",
+      "away_team_en": "Perth Wildcats",
+      "home_team_en": "Tasmania JackJumpers",
+      "league_key": "",
       "status": "未開賽",
       "batch": "中午12點批次",
       "odds_snapshot": {
@@ -5818,31 +4265,31 @@
         "pick": "塔斯馬尼亞跳蟻主勝",
         "side": "home",
         "odds": 1.33,
-        "confidence": 64,
+        "confidence": 56,
         "period_scores": [
           {
             "label": "第1節",
-            "away": 13,
-            "home": 29
+            "away": 19,
+            "home": 23
           },
           {
             "label": "第2節",
-            "away": 13,
-            "home": 29
+            "away": 19,
+            "home": 23
           },
           {
             "label": "第3節",
-            "away": 13,
-            "home": 29
+            "away": 19,
+            "home": 23
           },
           {
             "label": "第4節",
-            "away": 13,
-            "home": 29
+            "away": 19,
+            "home": 23
           }
         ],
-        "trend": "預期得分 53.4:114.6（總分約 168.0），獨贏看塔斯馬尼亞跳蟻主勝（63.9%），大小分大分（門檻 168），讓分/受讓看塔斯馬尼亞跳蟻讓分。",
-        "reasoning": "GitHub 獨立運算：運彩賠率去水後三方機率 客 36.1%／主 63.9%，依球類基準與機率差推估預期得分 客 53.4／主 114.6，預計比分 53:115；大小分依預期總分 168.0 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。資料基礎：僅運彩賠率去水機率＋球類基準，未查到可引用的公開戰績數字，資料不足、信心壓低，不宣稱有戰績數據分析。",
+        "trend": "預期得分 76.3:92.0（總分約 168.3），獨贏看塔斯馬尼亞跳蟻主勝（63.9%），大小分大分（門檻 168），讓分/受讓看塔斯馬尼亞跳蟻讓分。",
+        "reasoning": "GitHub 獨立運算：免費 API 查過 ESPN 公開 API、TheSportsDB，查不到可配對的公開戰績數字（伯斯野貓（Perth Wildcats）在查過的來源找不到可配對戰績；塔斯馬尼亞跳蟻（Tasmania JackJumpers）在查過的來源找不到可配對戰績），資料不足、信心壓低，不編造戰績。三方機率 客 36.1%／主 63.9%，預期得分 客 76.3／主 92.0，預計比分 76:92；大小分依預期總分 168.3 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
         "prob": 0.6386,
         "prob_away": 36.1,
         "prob_draw": null,
@@ -5855,14 +4302,30 @@
         "total": {
           "pick": "大分",
           "threshold": 168,
-          "expected_total": 168.0,
-          "prob": 0.5,
+          "expected_total": 168.3,
+          "prob": 0.5008,
           "note": "門檻為模型基準，非運彩官方盤口線"
         },
-        "predicted_score": "53:115",
-        "expected_score": "53.4:114.6",
+        "predicted_score": "76:92",
+        "expected_score": "76.3:92.0",
         "corners": null,
-        "basis": "資料基礎：僅台灣運彩賠率去水機率＋球類基準預期得分，未查戰績數據，不宣稱有數據分析。"
+        "basis": "資料基礎：台灣運彩賠率去水機率＋球類基準；免費 API 查過 ESPN 公開 API、TheSportsDB 無可配對戰績，資料不足。",
+        "data_sources": {
+          "status": "none",
+          "checked_sources": [
+            "ESPN 公開 API",
+            "TheSportsDB"
+          ],
+          "sources_used": [],
+          "away_en": "Perth Wildcats",
+          "home_en": "Tasmania JackJumpers",
+          "away": null,
+          "home": null,
+          "notes": [
+            "伯斯野貓（Perth Wildcats）在查過的來源找不到可配對戰績",
+            "塔斯馬尼亞跳蟻（Tasmania JackJumpers）在查過的來源找不到可配對戰績"
+          ]
+        }
       },
       "cross_analysis": {
         "status": "共識",
@@ -5888,6 +4351,9 @@
       "commence_time": "2027-01-01T17:00:00+08:00",
       "home_team": "M.赫瓦林斯卡",
       "away_team": "B.班西琪",
+      "away_team_en": "Belinda Bencic",
+      "home_team_en": "Maja Chwalinska",
+      "league_key": "",
       "status": "未開賽",
       "batch": "中午12點批次",
       "odds_snapshot": {
@@ -5984,7 +4450,7 @@
         "pick": "B.班西琪客勝",
         "side": "away",
         "odds": 1.38,
-        "confidence": 62,
+        "confidence": 54,
         "period_scores": [
           {
             "label": "第1盤",
@@ -5997,8 +4463,8 @@
             "home": 4
           }
         ],
-        "trend": "預期得分 1.2:0.8（總分約 2.0），獨贏看B.班西琪客勝（62.0%），大小分小分（門檻 2.5），讓分/受讓看M.赫瓦林斯卡受讓。",
-        "reasoning": "GitHub 獨立運算：運彩賠率去水後三方機率 客 62.0%／主 38.0%，依球類基準與機率差推估預期得分 客 1.2／主 0.8，預計比分 2:0；大小分依預期總分 2.0 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。資料基礎：僅運彩賠率去水機率＋球類基準，未查到可引用的公開戰績數字，資料不足、信心壓低，不宣稱有戰績數據分析。",
+        "trend": "預期得分 1.0:1.0（總分約 2.0），獨贏看B.班西琪客勝（62.0%），大小分小分（門檻 2.5），讓分/受讓看M.赫瓦林斯卡受讓。",
+        "reasoning": "GitHub 獨立運算：免費 API 查過 ESPN 公開 API、TheSportsDB，查不到可配對的公開戰績數字（B.班西琪（Belinda Bencic）在查過的來源找不到可配對戰績；M.赫瓦林斯卡（Maja Chwalinska）在查過的來源找不到可配對戰績），資料不足、信心壓低，不編造戰績。三方機率 客 62.0%／主 38.0%，預期得分 客 1.0／主 1.0，預計比分 2:1；大小分依預期總分 2.0 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
         "prob": 0.6198,
         "prob_away": 62.0,
         "prob_draw": null,
@@ -6012,13 +4478,29 @@
           "pick": "小分",
           "threshold": 2.5,
           "expected_total": 2.0,
-          "prob": 0.6,
+          "prob": 0.6053,
           "note": "門檻為模型基準，非運彩官方盤口線"
         },
-        "predicted_score": "2:0",
-        "expected_score": "1.2:0.8",
+        "predicted_score": "2:1",
+        "expected_score": "1.0:1.0",
         "corners": null,
-        "basis": "資料基礎：僅台灣運彩賠率去水機率＋球類基準預期得分，未查戰績數據，不宣稱有數據分析。"
+        "basis": "資料基礎：台灣運彩賠率去水機率＋球類基準；免費 API 查過 ESPN 公開 API、TheSportsDB 無可配對戰績，資料不足。",
+        "data_sources": {
+          "status": "none",
+          "checked_sources": [
+            "ESPN 公開 API",
+            "TheSportsDB"
+          ],
+          "sources_used": [],
+          "away_en": "Belinda Bencic",
+          "home_en": "Maja Chwalinska",
+          "away": null,
+          "home": null,
+          "notes": [
+            "B.班西琪（Belinda Bencic）在查過的來源找不到可配對戰績",
+            "M.赫瓦林斯卡（Maja Chwalinska）在查過的來源找不到可配對戰績"
+          ]
+        }
       },
       "cross_analysis": {
         "status": "共識",
@@ -6044,6 +4526,9 @@
       "commence_time": "2027-01-01T18:10:00+08:00",
       "home_team": "胡卡奇",
       "away_team": "傑羅姆.金姆",
+      "away_team_en": "Jerome Kym",
+      "home_team_en": "Hubert Hurkacz",
+      "league_key": "",
       "status": "未開賽",
       "batch": "中午12點批次",
       "odds_snapshot": {
@@ -6136,7 +4621,7 @@
         "pick": "胡卡奇主勝",
         "side": "home",
         "odds": 1.26,
-        "confidence": 67,
+        "confidence": 59,
         "period_scores": [
           {
             "label": "第1盤",
@@ -6149,8 +4634,8 @@
             "home": 6
           }
         ],
-        "trend": "預期得分 0.4:1.6（總分約 2.0），獨贏看胡卡奇主勝（67.4%），大小分小分（門檻 2.5），讓分/受讓看胡卡奇讓分。",
-        "reasoning": "GitHub 獨立運算：運彩賠率去水後三方機率 客 32.6%／主 67.4%，依球類基準與機率差推估預期得分 客 0.4／主 1.6，預計比分 0:2；大小分依預期總分 2.0 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。資料基礎：僅運彩賠率去水機率＋球類基準，未查到可引用的公開戰績數字，資料不足、信心壓低，不宣稱有戰績數據分析。",
+        "trend": "預期得分 0.7:1.3（總分約 2.0），獨贏看胡卡奇主勝（67.4%），大小分小分（門檻 2.5），讓分/受讓看胡卡奇讓分。",
+        "reasoning": "GitHub 獨立運算：免費 API 查過 ESPN 公開 API、TheSportsDB，查不到可配對的公開戰績數字（傑羅姆.金姆（Jerome Kym）在查過的來源找不到可配對戰績；胡卡奇（Hubert Hurkacz）在查過的來源找不到可配對戰績），資料不足、信心壓低，不編造戰績。三方機率 客 32.6%／主 67.4%，預期得分 客 0.7／主 1.3，預計比分 0:2；大小分依預期總分 2.0 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
         "prob": 0.6736,
         "prob_away": 32.6,
         "prob_draw": null,
@@ -6164,13 +4649,29 @@
           "pick": "小分",
           "threshold": 2.5,
           "expected_total": 2.0,
-          "prob": 0.6,
+          "prob": 0.5924,
           "note": "門檻為模型基準，非運彩官方盤口線"
         },
         "predicted_score": "0:2",
-        "expected_score": "0.4:1.6",
+        "expected_score": "0.7:1.3",
         "corners": null,
-        "basis": "資料基礎：僅台灣運彩賠率去水機率＋球類基準預期得分，未查戰績數據，不宣稱有數據分析。"
+        "basis": "資料基礎：台灣運彩賠率去水機率＋球類基準；免費 API 查過 ESPN 公開 API、TheSportsDB 無可配對戰績，資料不足。",
+        "data_sources": {
+          "status": "none",
+          "checked_sources": [
+            "ESPN 公開 API",
+            "TheSportsDB"
+          ],
+          "sources_used": [],
+          "away_en": "Jerome Kym",
+          "home_en": "Hubert Hurkacz",
+          "away": null,
+          "home": null,
+          "notes": [
+            "傑羅姆.金姆（Jerome Kym）在查過的來源找不到可配對戰績",
+            "胡卡奇（Hubert Hurkacz）在查過的來源找不到可配對戰績"
+          ]
+        }
       },
       "cross_analysis": {
         "status": "共識",
@@ -6196,6 +4697,9 @@
       "commence_time": "2027-01-01T18:30:00+08:00",
       "home_team": "台北競技",
       "away_team": "台中磐石",
+      "away_team_en": "Taichung Rock",
+      "home_team_en": "AC Taipei",
+      "league_key": "",
       "status": "未開賽",
       "batch": "中午12點批次",
       "odds_snapshot": {
@@ -6284,7 +4788,7 @@
         "pick": "台中磐石客勝",
         "side": "away",
         "odds": 1.57,
-        "confidence": 55,
+        "confidence": 47,
         "period_scores": [
           {
             "label": "上半場",
@@ -6297,8 +4801,8 @@
             "home": 1
           }
         ],
-        "trend": "預期得分 1.9:0.6（總分約 2.5），獨贏看台中磐石客勝（54.8%），大小分小分（門檻 2.8），讓分/受讓看台北競技受讓。",
-        "reasoning": "GitHub 獨立運算：運彩賠率去水後三方機率 客 54.8%／和 23.9%／主 21.3%，和局機率 23.9%，已逐場評估，未高於選邊故不選和局。依球類基準與機率差推估預期得分 客 1.9／主 0.6，預計比分 2:1；大小分依預期總分 2.5 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。資料基礎：僅運彩賠率去水機率＋球類基準，未查到可引用的公開戰績數字，資料不足、信心壓低，不宣稱有戰績數據分析。",
+        "trend": "預期得分 1.6:0.9（總分約 2.5），獨贏看台中磐石客勝（54.8%），大小分小分（門檻 2.8），讓分/受讓看台北競技受讓。",
+        "reasoning": "GitHub 獨立運算：免費 API 查過 ESPN 公開 API、OpenLigaDB、TheSportsDB，查不到可配對的公開戰績數字（台中磐石（Taichung Rock）在查過的來源找不到可配對戰績；台北競技（AC Taipei）在查過的來源找不到可配對戰績），資料不足、信心壓低，不編造戰績。三方機率 客 54.8%／和 23.9%／主 21.3%，和局機率 23.9%，已逐場評估，未高於選邊故不選和局。預期得分 客 1.6／主 0.9，預計比分 2:1；大小分依預期總分 2.5 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
         "prob": 0.5483,
         "prob_away": 54.8,
         "prob_draw": 23.9,
@@ -6312,18 +4816,35 @@
           "pick": "小分",
           "threshold": 2.8,
           "expected_total": 2.5,
-          "prob": 0.5536,
+          "prob": 0.547,
           "note": "門檻為模型基準，非運彩官方盤口線"
         },
         "predicted_score": "2:1",
-        "expected_score": "1.9:0.6",
+        "expected_score": "1.6:0.9",
         "corners": {
           "pick": "大角球",
           "estimated_total": 10.1,
           "line": null,
           "note": "模型估算，非運彩官方角球盤口"
         },
-        "basis": "資料基礎：僅台灣運彩賠率去水機率＋球類基準預期得分，未查戰績數據，不宣稱有數據分析。"
+        "basis": "資料基礎：台灣運彩賠率去水機率＋球類基準；免費 API 查過 ESPN 公開 API、OpenLigaDB、TheSportsDB 無可配對戰績，資料不足。",
+        "data_sources": {
+          "status": "none",
+          "checked_sources": [
+            "ESPN 公開 API",
+            "OpenLigaDB",
+            "TheSportsDB"
+          ],
+          "sources_used": [],
+          "away_en": "Taichung Rock",
+          "home_en": "AC Taipei",
+          "away": null,
+          "home": null,
+          "notes": [
+            "台中磐石（Taichung Rock）在查過的來源找不到可配對戰績",
+            "台北競技（AC Taipei）在查過的來源找不到可配對戰績"
+          ]
+        }
       },
       "cross_analysis": {
         "status": "分歧",
@@ -6349,6 +4870,9 @@
       "commence_time": "2027-01-01T18:30:00+08:00",
       "home_team": "銘傳大學",
       "away_team": "新北航源FC",
+      "away_team_en": "Hang Yuen",
+      "home_team_en": "Ming Chuan University",
+      "league_key": "",
       "status": "未開賽",
       "batch": "中午12點批次",
       "odds_snapshot": {
@@ -6445,7 +4969,7 @@
         "pick": "新北航源FC客勝",
         "side": "away",
         "odds": 1.08,
-        "confidence": 80,
+        "confidence": 72,
         "period_scores": [
           {
             "label": "上半場",
@@ -6454,12 +4978,12 @@
           },
           {
             "label": "下半場",
-            "away": 2,
-            "home": 0
+            "away": 1,
+            "home": 1
           }
         ],
-        "trend": "預期得分 2.5:0.0（總分約 2.5），獨贏看新北航源FC客勝（80.2%），大小分小分（門檻 2.8），讓分/受讓看新北航源FC讓分。",
-        "reasoning": "GitHub 獨立運算：運彩賠率去水後三方機率 客 80.2%／和 11.9%／主 7.9%，和局機率 11.9%，已逐場評估，未高於選邊故不選和局。依球類基準與機率差推估預期得分 客 2.5／主 0.0，預計比分 3:0；大小分依預期總分 2.5 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。資料基礎：僅運彩賠率去水機率＋球類基準，未查到可引用的公開戰績數字，資料不足、信心壓低，不宣稱有戰績數據分析。",
+        "trend": "預期得分 1.9:0.7（總分約 2.6），獨贏看新北航源FC客勝（80.2%），大小分小分（門檻 2.8），讓分/受讓看新北航源FC讓分。",
+        "reasoning": "GitHub 獨立運算：免費 API 查過 ESPN 公開 API、OpenLigaDB、TheSportsDB，查不到可配對的公開戰績數字（新北航源FC（Hang Yuen）在查過的來源找不到可配對戰績；銘傳大學（Ming Chuan University）在查過的來源找不到可配對戰績），資料不足、信心壓低，不編造戰績。三方機率 客 80.2%／和 11.9%／主 7.9%，和局機率 11.9%，已逐場評估，未高於選邊故不選和局。預期得分 客 1.9／主 0.7，預計比分 2:1；大小分依預期總分 2.6 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
         "prob": 0.8025,
         "prob_away": 80.2,
         "prob_draw": 11.9,
@@ -6472,19 +4996,36 @@
         "total": {
           "pick": "小分",
           "threshold": 2.8,
-          "expected_total": 2.5,
-          "prob": 0.5496,
+          "expected_total": 2.6,
+          "prob": 0.5394,
           "note": "門檻為模型基準，非運彩官方盤口線"
         },
-        "predicted_score": "3:0",
-        "expected_score": "2.5:0.0",
+        "predicted_score": "2:1",
+        "expected_score": "1.9:0.7",
         "corners": {
           "pick": "大角球",
-          "estimated_total": 10.1,
+          "estimated_total": 10.2,
           "line": null,
           "note": "模型估算，非運彩官方角球盤口"
         },
-        "basis": "資料基礎：僅台灣運彩賠率去水機率＋球類基準預期得分，未查戰績數據，不宣稱有數據分析。"
+        "basis": "資料基礎：台灣運彩賠率去水機率＋球類基準；免費 API 查過 ESPN 公開 API、OpenLigaDB、TheSportsDB 無可配對戰績，資料不足。",
+        "data_sources": {
+          "status": "none",
+          "checked_sources": [
+            "ESPN 公開 API",
+            "OpenLigaDB",
+            "TheSportsDB"
+          ],
+          "sources_used": [],
+          "away_en": "Hang Yuen",
+          "home_en": "Ming Chuan University",
+          "away": null,
+          "home": null,
+          "notes": [
+            "新北航源FC（Hang Yuen）在查過的來源找不到可配對戰績",
+            "銘傳大學（Ming Chuan University）在查過的來源找不到可配對戰績"
+          ]
+        }
       },
       "cross_analysis": {
         "status": "共識",
@@ -6510,6 +5051,9 @@
       "commence_time": "2027-01-01T20:45:00+08:00",
       "home_team": "艾倫.索特",
       "away_team": "萊恩.喬伊斯",
+      "away_team_en": "Ryan Joyce",
+      "home_team_en": "Alan Soutar",
+      "league_key": "",
       "status": "未開賽",
       "batch": "中午12點批次",
       "odds_snapshot": {
@@ -6591,7 +5135,7 @@
         "pick": "艾倫.索特主勝",
         "side": "home",
         "odds": 1.68,
-        "confidence": 51,
+        "confidence": 43,
         "period_scores": [
           {
             "label": "第1局",
@@ -6604,8 +5148,8 @@
             "home": 2
           }
         ],
-        "trend": "預期得分 1.7:2.4（總分約 4.1），獨贏看艾倫.索特主勝（51.0%），大小分大分（門檻 4.0），讓分/受讓看萊恩.喬伊斯受讓。",
-        "reasoning": "GitHub 獨立運算：運彩賠率去水後三方機率 客 49.0%／主 51.0%，依球類基準與機率差推估預期得分 客 1.7／主 2.4，預計比分 0:2；大小分依預期總分 4.1 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。資料基礎：僅運彩賠率去水機率＋球類基準，未查到可引用的公開戰績數字，資料不足、信心壓低，不宣稱有戰績數據分析。",
+        "trend": "預期得分 1.8:2.3（總分約 4.1），獨贏看艾倫.索特主勝（51.0%），大小分大分（門檻 4.0），讓分/受讓看萊恩.喬伊斯受讓。",
+        "reasoning": "GitHub 獨立運算：免費 API 查過 ESPN 公開 API、TheSportsDB，查不到可配對的公開戰績數字（萊恩.喬伊斯（Ryan Joyce）在查過的來源找不到可配對戰績；艾倫.索特（Alan Soutar）在查過的來源找不到可配對戰績），資料不足、信心壓低，不編造戰績。三方機率 客 49.0%／主 51.0%，預期得分 客 1.8／主 2.3，預計比分 0:2；大小分依預期總分 4.1 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
         "prob": 0.5102,
         "prob_away": 49.0,
         "prob_draw": null,
@@ -6619,13 +5163,29 @@
           "pick": "大分",
           "threshold": 4.0,
           "expected_total": 4.1,
-          "prob": 0.5125,
+          "prob": 0.5132,
           "note": "門檻為模型基準，非運彩官方盤口線"
         },
         "predicted_score": "0:2",
-        "expected_score": "1.7:2.4",
+        "expected_score": "1.8:2.3",
         "corners": null,
-        "basis": "資料基礎：僅台灣運彩賠率去水機率＋球類基準預期得分，未查戰績數據，不宣稱有數據分析。"
+        "basis": "資料基礎：台灣運彩賠率去水機率＋球類基準；免費 API 查過 ESPN 公開 API、TheSportsDB 無可配對戰績，資料不足。",
+        "data_sources": {
+          "status": "none",
+          "checked_sources": [
+            "ESPN 公開 API",
+            "TheSportsDB"
+          ],
+          "sources_used": [],
+          "away_en": "Ryan Joyce",
+          "home_en": "Alan Soutar",
+          "away": null,
+          "home": null,
+          "notes": [
+            "萊恩.喬伊斯（Ryan Joyce）在查過的來源找不到可配對戰績",
+            "艾倫.索特（Alan Soutar）在查過的來源找不到可配對戰績"
+          ]
+        }
       },
       "cross_analysis": {
         "status": "共識",
@@ -6651,6 +5211,9 @@
       "commence_time": "2027-01-01T22:30:00+08:00",
       "home_team": "蓋瑞.安德森",
       "away_team": "羅斯.史密斯",
+      "away_team_en": "Ross Smith",
+      "home_team_en": "Gary Anderson",
+      "league_key": "",
       "status": "未開賽",
       "batch": "中午12點批次",
       "odds_snapshot": {
@@ -6732,21 +5295,21 @@
         "pick": "蓋瑞.安德森主勝",
         "side": "home",
         "odds": 1.52,
-        "confidence": 56,
+        "confidence": 48,
         "period_scores": [
           {
             "label": "第1局",
-            "away": 1,
-            "home": 3
+            "away": 2,
+            "home": 2
           },
           {
             "label": "第2局",
-            "away": 1,
-            "home": 3
+            "away": 2,
+            "home": 2
           }
         ],
-        "trend": "預期得分 1.5:2.6（總分約 4.1），獨贏看蓋瑞.安德森主勝（56.1%），大小分大分（門檻 4.0），讓分/受讓看羅斯.史密斯受讓。",
-        "reasoning": "GitHub 獨立運算：運彩賠率去水後三方機率 客 43.9%／主 56.1%，依球類基準與機率差推估預期得分 客 1.5／主 2.6，預計比分 0:2；大小分依預期總分 4.1 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。資料基礎：僅運彩賠率去水機率＋球類基準，未查到可引用的公開戰績數字，資料不足、信心壓低，不宣稱有戰績數據分析。",
+        "trend": "預期得分 1.7:2.5（總分約 4.1），獨贏看蓋瑞.安德森主勝（56.1%），大小分大分（門檻 4.0），讓分/受讓看羅斯.史密斯受讓。",
+        "reasoning": "GitHub 獨立運算：免費 API 查過 ESPN 公開 API、TheSportsDB，查不到可配對的公開戰績數字（羅斯.史密斯（Ross Smith）在查過的來源找不到可配對戰績；蓋瑞.安德森（Gary Anderson）在查過的來源找不到可配對戰績），資料不足、信心壓低，不編造戰績。三方機率 客 43.9%／主 56.1%，預期得分 客 1.7／主 2.5，預計比分 0:2；大小分依預期總分 4.1 相對門檻選邊；讓分/受讓依預測分差方向（盤口線查不到，非官方線）。",
         "prob": 0.5607,
         "prob_away": 43.9,
         "prob_draw": null,
@@ -6760,13 +5323,29 @@
           "pick": "大分",
           "threshold": 4.0,
           "expected_total": 4.1,
-          "prob": 0.5125,
+          "prob": 0.5167,
           "note": "門檻為模型基準，非運彩官方盤口線"
         },
         "predicted_score": "0:2",
-        "expected_score": "1.5:2.6",
+        "expected_score": "1.7:2.5",
         "corners": null,
-        "basis": "資料基礎：僅台灣運彩賠率去水機率＋球類基準預期得分，未查戰績數據，不宣稱有數據分析。"
+        "basis": "資料基礎：台灣運彩賠率去水機率＋球類基準；免費 API 查過 ESPN 公開 API、TheSportsDB 無可配對戰績，資料不足。",
+        "data_sources": {
+          "status": "none",
+          "checked_sources": [
+            "ESPN 公開 API",
+            "TheSportsDB"
+          ],
+          "sources_used": [],
+          "away_en": "Ross Smith",
+          "home_en": "Gary Anderson",
+          "away": null,
+          "home": null,
+          "notes": [
+            "羅斯.史密斯（Ross Smith）在查過的來源找不到可配對戰績",
+            "蓋瑞.安德森（Gary Anderson）在查過的來源找不到可配對戰績"
+          ]
+        }
       },
       "cross_analysis": {
         "status": "共識",
