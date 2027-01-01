@@ -4,6 +4,8 @@ on:
   schedule:
     # UTC 04:00 = 台灣時間中午 12:00 自動執行
     - cron: "0 4 * * *"
+    # UTC 16:00 = 台灣時間凌晨 00:00 自動執行
+  - cron: "0 16 * * *"
   workflow_dispatch: {}
 
 permissions:
