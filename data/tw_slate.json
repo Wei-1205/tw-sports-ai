@@ -1,1 +1,468 @@
-{"batch_id":null,"date_filter_label":"今天","expected_count":0,"fetched_at":null,"matches":[],"schema_version":1,"source":"taiwan_sportslottery","source_url":"https://www.sportslottery.com.tw/sportsbook/daily-coupons","sports_present":[],"verified_date":null,"window":null}
+{
+  "schema_version": 1,
+  "source": "taiwan_sportslottery",
+  "source_url": "https://www.sportslottery.com.tw/sportsbook/daily-coupons",
+  "verified_date": "2027-01-01",
+  "date_filter_label": "今天",
+  "batch_id": "2027-01-01-noon-1253",
+  "window": "12:00-23:59",
+  "fetched_at": "2027-01-01T12:54:00+08:00",
+  "sports_present": [
+    "排球",
+    "足球",
+    "籃球",
+    "飛鏢",
+    "網球"
+  ],
+  "expected_count": 28,
+  "matches": [
+    {
+      "event_id": "1043",
+      "sport": "足球",
+      "league": "",
+      "country": "",
+      "home_team": "北區",
+      "away_team": "東方",
+      "commence_time": "2027-01-01T13:30:00+08:00",
+      "odds": {
+        "home": 1.6,
+        "draw": 3.3,
+        "away": 3.1
+      },
+      "spread": null,
+      "total": null
+    },
+    {
+      "event_id": "1046",
+      "sport": "足球",
+      "league": "",
+      "country": "",
+      "home_team": "傑志",
+      "away_team": "理文",
+      "commence_time": "2027-01-01T14:00:00+08:00",
+      "odds": {
+        "home": 1.65,
+        "draw": 3.5,
+        "away": 3.65
+      },
+      "spread": null,
+      "total": null
+    },
+    {
+      "event_id": "1049",
+      "sport": "足球",
+      "league": "",
+      "country": "",
+      "home_team": "大埔",
+      "away_team": "南華",
+      "commence_time": "2027-01-01T14:30:00+08:00",
+      "odds": {
+        "home": 1.17,
+        "draw": 5.1,
+        "away": 7.4
+      },
+      "spread": null,
+      "total": null
+    },
+    {
+      "event_id": "1069",
+      "sport": "足球",
+      "league": "",
+      "country": "",
+      "home_team": "傑志青年隊",
+      "away_team": "傑志青年隊(女)",
+      "commence_time": "2027-01-01T15:00:00+08:00",
+      "odds": {
+        "home": 1.01,
+        "draw": 8.6,
+        "away": 16.0
+      },
+      "spread": null,
+      "total": null
+    },
+    {
+      "event_id": "1072",
+      "sport": "足球",
+      "league": "",
+      "country": "",
+      "home_team": "重慶銅梁龍U17",
+      "away_team": "廣東廣州豹U17",
+      "commence_time": "2027-01-01T15:00:00+08:00",
+      "odds": {
+        "home": 1.42,
+        "draw": 3.75,
+        "away": 4.9
+      },
+      "spread": null,
+      "total": null
+    },
+    {
+      "event_id": "1075",
+      "sport": "足球",
+      "league": "",
+      "country": "",
+      "home_team": "浙江職業U17",
+      "away_team": "石家莊功夫U17",
+      "commence_time": "2027-01-01T15:00:00+08:00",
+      "odds": {
+        "home": 1.68,
+        "draw": 3.5,
+        "away": 3.55
+      },
+      "spread": null,
+      "total": null
+    },
+    {
+      "event_id": "1081",
+      "sport": "足球",
+      "league": "",
+      "country": "",
+      "home_team": "青島海牛U17",
+      "away_team": "大連英博U17",
+      "commence_time": "2027-01-01T15:00:00+08:00",
+      "odds": {
+        "home": 4.85,
+        "draw": 4.1,
+        "away": 1.4
+      },
+      "spread": null,
+      "total": null
+    },
+    {
+      "event_id": "1084",
+      "sport": "足球",
+      "league": "",
+      "country": "",
+      "home_team": "山東泰山U17",
+      "away_team": "河北隊U17",
+      "commence_time": "2027-01-01T15:00:00+08:00",
+      "odds": {
+        "home": 1.11,
+        "draw": 6.3,
+        "away": 9.2
+      },
+      "spread": null,
+      "total": null
+    },
+    {
+      "event_id": "1087",
+      "sport": "足球",
+      "league": "",
+      "country": "",
+      "home_team": "武漢三鎮U17",
+      "away_team": "河南隊U17",
+      "commence_time": "2027-01-01T15:00:00+08:00",
+      "odds": {
+        "home": 1.33,
+        "draw": 4.35,
+        "away": 5.9
+      },
+      "spread": null,
+      "total": null
+    },
+    {
+      "event_id": "1090",
+      "sport": "足球",
+      "league": "",
+      "country": "",
+      "home_team": "長春亞泰U17",
+      "away_team": "深圳新鵬城U17",
+      "commence_time": "2027-01-01T15:00:00+08:00",
+      "odds": {
+        "home": 3.8,
+        "draw": 3.95,
+        "away": 1.57
+      },
+      "spread": null,
+      "total": null
+    },
+    {
+      "event_id": "1093",
+      "sport": "足球",
+      "league": "",
+      "country": "",
+      "home_team": "上海申花U17",
+      "away_team": "天津津門虎U17",
+      "commence_time": "2027-01-01T15:00:00+08:00",
+      "odds": {
+        "home": 1.27,
+        "draw": 4.7,
+        "away": 6.4
+      },
+      "spread": null,
+      "total": null
+    },
+    {
+      "event_id": "1096",
+      "sport": "足球",
+      "league": "",
+      "country": "",
+      "home_team": "北京國安U17",
+      "away_team": "成都蓉城U17",
+      "commence_time": "2027-01-01T15:00:00+08:00",
+      "odds": {
+        "home": 2.3,
+        "draw": 3.4,
+        "away": 2.35
+      },
+      "spread": null,
+      "total": null
+    },
+    {
+      "event_id": "1099",
+      "sport": "足球",
+      "league": "",
+      "country": "",
+      "home_team": "上海海港U17",
+      "away_team": "青島西海岸U17",
+      "commence_time": "2027-01-01T15:00:00+08:00",
+      "odds": {
+        "home": 1.65,
+        "draw": 3.7,
+        "away": 3.55
+      },
+      "spread": null,
+      "total": null
+    },
+    {
+      "event_id": "1102",
+      "sport": "足球",
+      "league": "",
+      "country": "",
+      "home_team": "梅州客家U17",
+      "away_team": "陝西聯合U17",
+      "commence_time": "2027-01-01T15:00:00+08:00",
+      "odds": {
+        "home": 1.44,
+        "draw": 3.85,
+        "away": 4.85
+      },
+      "spread": null,
+      "total": null
+    },
+    {
+      "event_id": "1105",
+      "sport": "足球",
+      "league": "",
+      "country": "",
+      "home_team": "雲南玉昆U17",
+      "away_team": "遼寧鐵人U17",
+      "commence_time": "2027-01-01T15:00:00+08:00",
+      "odds": {
+        "home": 2.6,
+        "draw": 3.4,
+        "away": 2.1
+      },
+      "spread": null,
+      "total": null
+    },
+    {
+      "event_id": "1108",
+      "sport": "足球",
+      "league": "",
+      "country": "",
+      "home_team": "武漢江城U17",
+      "away_team": "南京城市U17",
+      "commence_time": "2027-01-01T15:00:00+08:00",
+      "odds": {
+        "home": 6.8,
+        "draw": 5.1,
+        "away": 1.22
+      },
+      "spread": null,
+      "total": null
+    },
+    {
+      "event_id": "1052",
+      "sport": "足球",
+      "league": "",
+      "country": "",
+      "home_team": "澳科精英",
+      "away_team": "澳門賓菲加",
+      "commence_time": "2027-01-01T15:30:00+08:00",
+      "odds": {
+        "home": 1.65,
+        "draw": 3.65,
+        "away": 3.6
+      },
+      "spread": null,
+      "total": null
+    },
+    {
+      "event_id": "1055",
+      "sport": "足球",
+      "league": "",
+      "country": "",
+      "home_team": "加義",
+      "away_team": "青鋒",
+      "commence_time": "2027-01-01T15:30:00+08:00",
+      "odds": {
+        "home": 6.5,
+        "draw": 4.9,
+        "away": 1.23
+      },
+      "spread": null,
+      "total": null
+    },
+    {
+      "event_id": "1058",
+      "sport": "足球",
+      "league": "",
+      "country": "",
+      "home_team": "銘傳大學",
+      "away_team": "新北航源FC",
+      "commence_time": "2027-01-01T18:30:00+08:00",
+      "odds": {
+        "home": 11.0,
+        "draw": 7.3,
+        "away": 1.08
+      },
+      "spread": null,
+      "total": null
+    },
+    {
+      "event_id": "1103",
+      "sport": "足球",
+      "league": "",
+      "country": "",
+      "home_team": "台北競技",
+      "away_team": "台中磐石",
+      "commence_time": "2027-01-01T18:30:00+08:00",
+      "odds": {
+        "home": 4.05,
+        "draw": 3.6,
+        "away": 1.57
+      },
+      "spread": null,
+      "total": null
+    },
+    {
+      "event_id": "310",
+      "sport": "籃球",
+      "league": "",
+      "country": "",
+      "home_team": "川崎雷霆勇者",
+      "away_team": "秋田北部喜悅",
+      "commence_time": "2027-01-01T14:05:00+08:00",
+      "odds": {
+        "home": 1.33,
+        "draw": null,
+        "away": 2.35
+      },
+      "spread": null,
+      "total": null
+    },
+    {
+      "event_id": "314",
+      "sport": "籃球",
+      "league": "",
+      "country": "",
+      "home_team": "蔚山現代太陽神",
+      "away_team": "首爾SK騎士",
+      "commence_time": "2027-01-01T15:30:00+08:00",
+      "odds": {
+        "home": 1.76,
+        "draw": null,
+        "away": 1.66
+      },
+      "spread": null,
+      "total": null
+    },
+    {
+      "event_id": "317",
+      "sport": "籃球",
+      "league": "",
+      "country": "",
+      "home_team": "東京電擊",
+      "away_team": "群馬雷鶴",
+      "commence_time": "2027-01-01T16:05:00+08:00",
+      "odds": {
+        "home": 1.45,
+        "draw": null,
+        "away": 2.07
+      },
+      "spread": null,
+      "total": null
+    },
+    {
+      "event_id": "326",
+      "sport": "籃球",
+      "league": "",
+      "country": "",
+      "home_team": "塔斯馬尼亞跳蟻",
+      "away_team": "伯斯野貓",
+      "commence_time": "2027-01-01T16:30:00+08:00",
+      "odds": {
+        "home": 1.33,
+        "draw": null,
+        "away": 2.35
+      },
+      "spread": null,
+      "total": null
+    },
+    {
+      "event_id": "3500",
+      "sport": "飛鏢",
+      "league": "",
+      "country": "",
+      "home_team": "艾倫.索特",
+      "away_team": "萊恩.喬伊斯",
+      "commence_time": "2027-01-01T20:45:00+08:00",
+      "odds": {
+        "home": 1.68,
+        "draw": null,
+        "away": 1.75
+      },
+      "spread": null,
+      "total": null
+    },
+    {
+      "event_id": "3501",
+      "sport": "飛鏢",
+      "league": "",
+      "country": "",
+      "home_team": "蓋瑞.安德森",
+      "away_team": "羅斯.史密斯",
+      "commence_time": "2027-01-01T22:30:00+08:00",
+      "odds": {
+        "home": 1.52,
+        "draw": null,
+        "away": 1.94
+      },
+      "spread": null,
+      "total": null
+    },
+    {
+      "event_id": "2004",
+      "sport": "網球",
+      "league": "",
+      "country": "",
+      "home_team": "M.赫瓦林斯卡",
+      "away_team": "B.班西琪",
+      "commence_time": "2027-01-01T17:00:00+08:00",
+      "odds": {
+        "home": 2.25,
+        "draw": null,
+        "away": 1.38
+      },
+      "spread": null,
+      "total": null
+    },
+    {
+      "event_id": "2005",
+      "sport": "網球",
+      "league": "",
+      "country": "",
+      "home_team": "胡卡奇",
+      "away_team": "傑羅姆.金姆",
+      "commence_time": "2027-01-01T18:10:00+08:00",
+      "odds": {
+        "home": 1.26,
+        "draw": null,
+        "away": 2.6
+      },
+      "spread": null,
+      "total": null
+    }
+  ]
+}
